@@ -114,7 +114,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   # ---------------------------------------------------------------------------
-  # Windows Build
+  # Windows Build (MSI / NSIS installer)
   # ---------------------------------------------------------------------------
   release-windows:
     runs-on: windows-latest
@@ -154,14 +154,79 @@ jobs:
           Get-ChildItem src-tauri/target/release/bundle/nsis/*.exe | Rename-Item -NewName "audion_${ver}_windows.exe"
           Get-ChildItem src-tauri/target/release/bundle/nsis/*.exe.sig | Rename-Item -NewName "audion_${ver}_windows.exe.sig"
 
+      - name: Upload to GitHub Release
+        uses: softprops/action-gh-release@v3.0.1
+        with:
+          tag_name: ${{ steps.info.outputs.tag_name }}
+          overwrite_files: ${{ inputs.overwrite }}
+          files: |
+            src-tauri/target/release/bundle/msi/audion_*_windows.msi
+            src-tauri/target/release/bundle/nsis/audion_*_windows.exe
+            src-tauri/target/release/bundle/nsis/audion_*_windows.exe.sig
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Discord notification
+        if: success()
+        shell: pwsh
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          VERSION: ${{ steps.info.outputs.version }}
+          TAG_NAME: ${{ steps.info.outputs.tag_name }}
+        run: |
+          if (-not $env:DISCORD_WEBHOOK_URL) { return }
+          $payload = @{
+            embeds = @(
+              @{
+                title = "🪟 Windows build $env:TAG_NAME"
+                description = "Windows release has been ${{ github.event_name == 'push' && 'created' || 'updated' }}"
+                color = 1947988
+                url = "https://github.com/${{ github.repository }}/releases/tag/v$env:VERSION"
+              }
+            )
+          } | ConvertTo-Json
+          Invoke-RestMethod -Uri $env:DISCORD_WEBHOOK_URL -Method Post -Body $payload -ContentType "application/json"
+
+  # ---------------------------------------------------------------------------
+  # Windows Build (MSIX, sideload/self-signed)
+  # ---------------------------------------------------------------------------
+  release-windows-msix:
+    runs-on: windows-latest
+    needs: create-release
+    if: |
+      github.event_name == 'push' || inputs.build_windows == true
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Setup (Node, Rust, cache, deps)
+        uses: ./.github/actions/setup
+        with:
+          platform: windows
+
+      - name: Set version and prerelease flags
+        id: info
+        shell: pwsh
+        run: |
+          echo "version=${{ needs.create-release.outputs.version }}" >> $env:GITHUB_OUTPUT
+          echo "prerelease=${{ needs.create-release.outputs.prerelease }}" >> $env:GITHUB_OUTPUT
+          echo "tag_name=${{ needs.create-release.outputs.tag_name }}" >> $env:GITHUB_OUTPUT
+
       - name: Decode MSIX signing cert
         shell: pwsh
         run: |
+          if ([string]::IsNullOrWhiteSpace("${{ secrets.MSIX_CERT_BASE64 }}")) {
+            Write-Error "MSIX_CERT_BASE64 secret is empty or not set for this repository."
+            exit 1
+          }
           $bytes = [Convert]::FromBase64String("${{ secrets.MSIX_CERT_BASE64 }}")
           [IO.File]::WriteAllBytes("audion-msix.pfx", $bytes)
+          Write-Host "Decoded pfx: $((Get-Item audion-msix.pfx).Length) bytes"
 
       - name: Build MSIX bundle (sideload, self-signed)
-        run: npm run tauri:windows:build
+        run: npm run tauri:windows:build -- --verbose
         env:
           MSIX_PFX_PASSWORD: ${{ secrets.MSIX_CERT_PASSWORD }}
 
@@ -170,6 +235,18 @@ jobs:
         run: |
           $ver = "${{ steps.info.outputs.version }}"
           Get-ChildItem src-tauri/target/msix/*.msix | Rename-Item -NewName "audion_${ver}_windows.msix"
+
+      - name: Verify MSIX is signed
+        shell: pwsh
+        run: |
+          $ver = "${{ steps.info.outputs.version }}"
+          $msix = Get-Item "src-tauri/target/msix/audion_${ver}_windows.msix"
+          $sig = Get-AuthenticodeSignature $msix.FullName
+          Write-Host "Signature status: $($sig.Status) - $($sig.StatusMessage)"
+          if ($sig.Status -eq 'NotSigned') {
+            Write-Error "MSIX package was not signed! Check the 'Build MSIX bundle' step output above for why msixbundle-cli skipped or failed signing (e.g. --pfx path not resolving, bad password)."
+            exit 1
+          }
 
       - name: Export public certificate (.cer) for sideload trust
         shell: pwsh
@@ -190,9 +267,6 @@ jobs:
           tag_name: ${{ steps.info.outputs.tag_name }}
           overwrite_files: ${{ inputs.overwrite }}
           files: |
-            src-tauri/target/release/bundle/msi/audion_*_windows.msi
-            src-tauri/target/release/bundle/nsis/audion_*_windows.exe
-            src-tauri/target/release/bundle/nsis/audion_*_windows.exe.sig
             src-tauri/target/msix/audion_*_windows.msix
             audion_*_windows.cer
         env:
@@ -210,8 +284,8 @@ jobs:
           $payload = @{
             embeds = @(
               @{
-                title = "🪟 Windows build $env:TAG_NAME"
-                description = "Windows release has been ${{ github.event_name == 'push' && 'created' || 'updated' }}"
+                title = "🪟 Windows MSIX build $env:TAG_NAME"
+                description = "Windows MSIX release has been ${{ github.event_name == 'push' && 'created' || 'updated' }}"
                 color = 1947988
                 url = "https://github.com/${{ github.repository }}/releases/tag/v$env:VERSION"
               }
