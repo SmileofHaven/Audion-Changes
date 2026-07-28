@@ -233,18 +233,20 @@ jobs:
       - name: Rename MSIX artifact
         shell: pwsh
         run: |
+          # msixbundle-cli signs the .msixbundle wrapper, NOT the inner per-arch
+          # .msix — ship the bundle, or the file that reaches users is unsigned.
           $ver = "${{ steps.info.outputs.version }}"
-          Get-ChildItem src-tauri/target/msix/*.msix | Rename-Item -NewName "audion_${ver}_windows.msix"
+          Get-ChildItem src-tauri/target/msix/*.msixbundle | Rename-Item -NewName "audion_${ver}_windows.msixbundle"
 
       - name: Verify MSIX is signed
         shell: pwsh
         run: |
           $ver = "${{ steps.info.outputs.version }}"
-          $msix = Get-Item "src-tauri/target/msix/audion_${ver}_windows.msix"
+          $msix = Get-Item "src-tauri/target/msix/audion_${ver}_windows.msixbundle"
           $sig = Get-AuthenticodeSignature $msix.FullName
           Write-Host "Signature status: $($sig.Status) - $($sig.StatusMessage)"
           if ($sig.Status -eq 'NotSigned') {
-            Write-Error "MSIX package was not signed! Check the 'Build MSIX bundle' step output above for why msixbundle-cli skipped or failed signing (e.g. --pfx path not resolving, bad password)."
+            Write-Error "MSIX bundle was not signed! Check the 'Build MSIX bundle' step output above for why msixbundle-cli skipped or failed signing (e.g. --pfx path not resolving, bad password)."
             exit 1
           }
 
@@ -267,7 +269,7 @@ jobs:
           tag_name: ${{ steps.info.outputs.tag_name }}
           overwrite_files: ${{ inputs.overwrite }}
           files: |
-            src-tauri/target/msix/audion_*_windows.msix
+            src-tauri/target/msix/audion_*_windows.msixbundle
             audion_*_windows.cer
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -624,8 +626,18 @@ jobs:
           set -e
           VER="${{ needs.create-release.outputs.version }}"
           TAG="${{ needs.create-release.outputs.tag_name }}"
-          gh release download "$TAG" --repo "${{ github.repository }}" \
-            --pattern "audion_${VER}_windows.exe.sig" --dir sigs --clobber
+          for attempt in 1 2 3 4 5; do
+            if gh release download "$TAG" --repo "${{ github.repository }}" \
+                 --pattern "audion_${VER}_windows.exe.sig" --dir sigs --clobber; then
+              break
+            fi
+            echo "Download attempt $attempt failed, retrying in $((attempt * 5))s..."
+            sleep $((attempt * 5))
+            if [ "$attempt" -eq 5 ]; then
+              echo "::error::Failed to download .sig after 5 attempts"
+              exit 1
+            fi
+          done
 
       - name: Merge into latest.json
         uses: ./.github/actions/update-manifest
@@ -657,8 +669,18 @@ jobs:
           set -e
           VER="${{ needs.create-release.outputs.version }}"
           TAG="${{ needs.create-release.outputs.tag_name }}"
-          gh release download "$TAG" --repo "${{ github.repository }}" \
-            --pattern "audion_${VER}_macos.app.tar.gz.sig" --dir sigs --clobber
+          for attempt in 1 2 3 4 5; do
+            if gh release download "$TAG" --repo "${{ github.repository }}" \
+                 --pattern "audion_${VER}_macos.app.tar.gz.sig" --dir sigs --clobber; then
+              break
+            fi
+            echo "Download attempt $attempt failed, retrying in $((attempt * 5))s..."
+            sleep $((attempt * 5))
+            if [ "$attempt" -eq 5 ]; then
+              echo "::error::Failed to download .sig after 5 attempts"
+              exit 1
+            fi
+          done
 
       - name: Merge into latest.json
         uses: ./.github/actions/update-manifest
@@ -690,8 +712,18 @@ jobs:
           set -e
           VER="${{ needs.create-release.outputs.version }}"
           TAG="${{ needs.create-release.outputs.tag_name }}"
-          gh release download "$TAG" --repo "${{ github.repository }}" \
-            --pattern "audion_${VER}_linux.AppImage.tar.gz.sig" --dir sigs --clobber
+          for attempt in 1 2 3 4 5; do
+            if gh release download "$TAG" --repo "${{ github.repository }}" \
+                 --pattern "audion_${VER}_linux.AppImage.tar.gz.sig" --dir sigs --clobber; then
+              break
+            fi
+            echo "Download attempt $attempt failed, retrying in $((attempt * 5))s..."
+            sleep $((attempt * 5))
+            if [ "$attempt" -eq 5 ]; then
+              echo "::error::Failed to download .sig after 5 attempts"
+              exit 1
+            fi
+          done
 
       - name: Merge into latest.json
         uses: ./.github/actions/update-manifest
