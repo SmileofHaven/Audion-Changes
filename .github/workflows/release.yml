@@ -171,6 +171,14 @@ jobs:
           $ver = "${{ steps.info.outputs.version }}"
           Get-ChildItem src-tauri/target/msix/*.msix | Rename-Item -NewName "audion_${ver}_windows.msix"
 
+      - name: Export public certificate (.cer) for sideload trust
+        shell: pwsh
+        run: |
+          $ver = "${{ steps.info.outputs.version }}"
+          $securePwd = ConvertTo-SecureString -String "${{ secrets.MSIX_CERT_PASSWORD }}" -Force -AsPlainText
+          $cert = Get-PfxCertificate -FilePath audion-msix.pfx -Password $securePwd
+          Export-Certificate -Cert $cert -FilePath "audion_${ver}_windows.cer" | Out-Null
+
       - name: Clean up cert from workspace
         if: always()
         shell: pwsh
@@ -186,6 +194,7 @@ jobs:
             src-tauri/target/release/bundle/nsis/audion_*_windows.exe
             src-tauri/target/release/bundle/nsis/audion_*_windows.exe.sig
             src-tauri/target/msix/audion_*_windows.msix
+            audion_*_windows.cer
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
