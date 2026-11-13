@@ -93,6 +93,12 @@
     let containerEl: HTMLDivElement;
     let tracklistHeaderEl: HTMLDivElement;
     let tracksSpacerEl: HTMLDivElement;
+    let navBarEl: HTMLDivElement;
+    let heroTitleEl: HTMLHeadingElement;
+    let heroHeaderEl: HTMLElement;
+    let coverEl: HTMLDivElement;
+    let actionBarEl: HTMLDivElement;
+
     let fileInputEl: HTMLInputElement;
     let editTitleInput: HTMLInputElement;
     let editTitleValue = "";
@@ -276,6 +282,94 @@
         scrollTop = (e.target as HTMLElement).scrollTop;
     }
 
+    // cover size at the end of phase 3 (matches the strip thumbnail)
+    const STRIP_COVER = 32;
+    // vertical padding above and below the final strip row
+    const STRIP_PAD = 8;
+    // phase 2 ends when the cover is half size
+    const PHASE2_END_SCALE = 0.5;
+
+    // offset of el inside root using layout offsets only, so transforms are ignored
+    function offsetIn(el: HTMLElement, root: HTMLElement) {
+        let x = 0;
+        let y = 0;
+        let n: HTMLElement | null = el;
+        while (n && n !== root) {
+            x += n.offsetLeft;
+            y += n.offsetTop;
+            n = n.offsetParent as HTMLElement | null;
+        }
+        return { x, y };
+    }
+
+    // measures the layout and writes the scroll ranges and distances used by the keyframes
+    function measureMorph() {
+        if (!containerEl || !heroHeaderEl || !coverEl || !navBarEl) return;
+        const s = containerEl.style;
+        const navH = navBarEl.offsetHeight;
+
+        // phase 1: action bar top edge to tracklist header top edge
+        const headerTop = tracklistHeaderEl
+            ? tracksTopOffset - tracklistHeaderEl.offsetHeight
+            : actionBarEl
+              ? actionBarEl.offsetTop + actionBarEl.offsetHeight
+              : heroHeaderEl.offsetTop + heroHeaderEl.offsetHeight;
+        const actionTop = actionBarEl ? actionBarEl.offsetTop : headerTop;
+        const p1 = Math.max(0, headerTop - actionTop);
+
+        // phases 2 and 3: cover shrinks 1px per px of scroll, so the tracklist header
+        // rises exactly as fast as the cover bottom edge
+        const coverW = coverEl.offsetWidth;
+        const coverH = coverEl.offsetHeight;
+        const total = Math.max(2, coverH - STRIP_COVER);
+        const r2 = Math.max(1, Math.min(total - 1, coverH * (1 - PHASE2_END_SCALE)));
+        const s3 = p1 + total;
+        const c = offsetIn(coverEl, containerEl);
+
+        s.setProperty("--p1", `${p1}px`);
+        s.setProperty("--r2", `${r2}px`);
+        s.setProperty("--s3", `${s3}px`);
+        s.setProperty("--cover-k", `${STRIP_COVER / coverW}`);
+        s.setProperty("--text-x", `${-(coverW - STRIP_COVER)}px`);
+
+        // title: measure unconstrained, then lock its box so layout never shifts mid animation
+        let rowTop = c.y;
+        let rowBottom = c.y + STRIP_COVER;
+        let textY = 0;
+        if (heroTitleEl) {
+            s.removeProperty("--title-w");
+            s.removeProperty("--title-h");
+            const cs = getComputedStyle(heroTitleEl);
+            const fs = parseFloat(cs.fontSize) || 16;
+            const lh = parseFloat(cs.lineHeight) || fs * 1.1;
+            const h = heroTitleEl.offsetHeight;
+            const lines = Math.max(1, Math.round(h / lh));
+            const t = offsetIn(heroTitleEl, containerEl);
+            // first line center lands on the final cover center
+            textY = c.y + STRIP_COVER / 2 - (t.y + lh / 2);
+            s.setProperty("--title-w", `${heroTitleEl.offsetWidth}px`);
+            s.setProperty("--title-h", `${h}px`);
+            s.setProperty("--title-lh", `${lh}px`);
+            s.setProperty("--title-fade", `${lh * 0.25}px`);
+            s.setProperty("--title-reveal-end", lines > 1 ? `${lh * 0.95}px` : `${h}px`);
+            rowTop = Math.min(rowTop, t.y + textY);
+            rowBottom = Math.max(rowBottom, t.y + textY + lh);
+        }
+        s.setProperty("--text-y", `${textY}px`);
+
+        // phase 4: the whole row rises (nothing shrinks) until it sits right below the nav bar
+        const r4 = Math.max(0, rowTop - (navH + STRIP_PAD));
+        const s4 = s3 + r4;
+        const stripH = rowBottom - rowTop + STRIP_PAD * 2;
+        const scrollMax = Math.max(0, containerEl.scrollHeight - containerEl.clientHeight);
+        s.setProperty("--s4", `${s4}px`);
+        s.setProperty("--hold-dist", `${Math.max(0, scrollMax - s4)}px`);
+        s.setProperty("--nav-h", `${navH}px`);
+        s.setProperty("--strip-h", `${stripH}px`);
+        // strip background in hero layout coordinates, lands at the nav bar bottom once held
+        s.setProperty("--strip-top", `${navH + r4 - heroHeaderEl.offsetTop}px`);
+    }
+
     function measureLayout() {
         if (!containerEl) return;
         containerHeight = containerEl.clientHeight;
@@ -286,6 +380,7 @@
                 containerEl.getBoundingClientRect().top +
                 containerEl.scrollTop;
         }
+        measureMorph();
     }
 
     onMount(() => {
@@ -302,6 +397,14 @@
     });
 
     // Re-measure layout when tracks, tabs, or activeTab changes
+    // hero only exists after loading, observe it once bound (observe is idempotent)
+    $: if (resizeObserver && heroHeaderEl) resizeObserver.observe(heroHeaderEl);
+    $: if (resizeObserver && actionBarEl) resizeObserver.observe(actionBarEl);
+
+    $: if (coverSrc || title || stats) {
+        tick().then(measureLayout);
+    }
+
     $: if (tracks || activeTab) {
         tick().then(measureLayout);
     }
@@ -437,7 +540,7 @@
         {/if}
 
         <!-- Top Navigation Bar (Back & Extra actions) -->
-        <div class="top-nav-bar" class:scrolled={scrollTop > 180}>
+        <div class="top-nav-bar" class:scrolled={scrollTop > 180} bind:this={navBarEl}>
             {#if onBack}
                 <button
                     class="nav-back-btn"
@@ -479,11 +582,13 @@
         <!-- Hero Header -->
         <header
             class="hero-header"
+            bind:this={heroHeaderEl}
             on:contextmenu={onHeaderContextMenu}
         >
             <!-- Cover / Avatar -->
             <div
                 class="hero-cover-container"
+                bind:this={coverEl}
                 class:circle={coverShape === "circle"}
                 on:mouseenter={() => (coverHovered = true)}
                 on:mouseleave={() => (coverHovered = false)}
@@ -543,7 +648,7 @@
             <!-- Hero Meta Details -->
             <div class="hero-info">
                 {#if type}
-                    <div class="hero-type-eyebrow">
+                    <div class="hero-type-eyebrow hero-fade">
                         {#if typeIcon}
                             <Icon name={typeIcon} size={14} />
                         {/if}
@@ -563,6 +668,7 @@
                 {:else}
                     <h1
                         class="hero-title"
+                        bind:this={heroTitleEl}
                         class:editable={editableTitle}
                         on:dblclick={startTitleEdit}
                         title={editableTitle ? "Double click to rename" : undefined}
@@ -572,13 +678,13 @@
                 {/if}
 
                 <!-- Subtitle / Artist slot -->
-                <div class="hero-subtitle">
+                <div class="hero-subtitle hero-fade">
                     <slot name="subtitle" />
                 </div>
 
                 <!-- Stats line (song count, duration, albums, etc.) -->
                 {#if stats.length > 0}
-                    <div class="hero-stats">
+                    <div class="hero-stats hero-fade">
                         {#each stats as stat, i}
                             {#if i > 0}
                                 <span class="stat-dot">•</span>
@@ -595,7 +701,7 @@
         </header>
 
         <!-- Main Actions Bar -->
-        <div class="action-bar">
+        <div class="action-bar" bind:this={actionBarEl}>
             {#if onPlayAll}
                 <button
                     class="btn-play-all"
@@ -1048,6 +1154,10 @@
         align-items: flex-end;
         gap: var(--spacing-xl);
         padding: var(--spacing-md) var(--spacing-xl) var(--spacing-lg);
+        /* hug cover + text so the tint does not span the full width */
+        width: fit-content;
+        max-width: 100%;
+        box-sizing: border-box;
     }
 
     /* faint dark tint around cover + text, fades out on all edges */
@@ -1056,9 +1166,14 @@
         position: absolute;
         top: -24px;
         bottom: -24px;
-        left: 0;
-        right: 0;
-        background: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.22) 55%, transparent 100%);
+        left: -40px;
+        right: -40px;
+        background: radial-gradient(
+            ellipse farthest-side at 50% 50%,
+            rgba(0, 0, 0, 0.22) 0%,
+            rgba(0, 0, 0, 0.22) 45%,
+            transparent 100%
+        );
         pointer-events: none;
         z-index: -1;
     }
@@ -1150,7 +1265,7 @@
         flex-direction: column;
         justify-content: flex-end;
         align-items: flex-start;
-        flex: 1;
+        flex: 0 1 auto;
         min-width: 0;
         gap: var(--spacing-xs);
     }
@@ -1734,62 +1849,170 @@
     }
 
     /* ──────────────────────────────────────────────
-       Scroll-driven collapse (native css)
-       unsupported engines keep the class based switch above
+       Scroll-driven hero phases (native css, desktop layout only)
+       distances come from measureMorph (--p1 --r2 --s3 --s4 ...)
+       1: hero held, buttons fade, tracklist header rises to meet it
+       2: cover shrinks from its fixed top left corner, info box follows left, other text fades
+       3: cover reaches strip size, title loses lower lines then ends in an ellipsis
+       4: whole row rises until it sits right below the nav bar, then holds as the strip
+       otherwise the top strip keeps the class based switch
        ────────────────────────────────────────────── */
-    @supports (animation-timeline: scroll()) {
-        .hero-cover-container,
-        .hero-info,
-        .action-bar,
-        .nav-scrolled-info,
-        .top-nav-bar {
-            animation-timing-function: linear;
-            animation-fill-mode: both;
-            animation-timeline: scroll(nearest block);
-        }
+    @property --title-reveal {
+        syntax: "<length>";
+        inherits: false;
+        initial-value: 9999px;
+    }
 
-        /* cover shrinks and fades away */
-        .hero-cover-container {
-            transform-origin: 50% 100%;
-            animation-name: dv-cover-shrink;
-            animation-range: 0px 240px;
-        }
+    @media (min-width: 769px) {
+        @supports (animation-timeline: scroll()) {
+            .hero-header,
+            .hero-header::before,
+            .hero-header::after,
+            .hero-cover-container,
+            .hero-info,
+            .hero-fade,
+            .hero-title,
+            .action-bar,
+            .nav-scrolled-info,
+            .top-nav-bar {
+                animation-timing-function: linear;
+                animation-fill-mode: both;
+                animation-timeline: scroll(nearest block);
+            }
 
-        /* title, subtitle and stats fade out */
-        .hero-info {
-            animation-name: dv-hero-fade;
-            animation-range: 0px 200px;
-        }
+            /* hero rides above the list, held on screen until the strip stage */
+            .hero-header {
+                z-index: 25;
+                pointer-events: none;
+                animation-name: dv-hero-pin, dv-hero-hold;
+                animation-range:
+                    0px var(--s3, 0px),
+                    var(--s4, 0px) 100%;
+            }
 
-        /* buttons fade before they slide under the bar */
-        .action-bar {
-            animation-name: dv-hero-fade;
-            animation-range: 100px 300px;
-        }
+            .hero-cover-container,
+            .hero-title,
+            .hero-title-input,
+            .hero-fade {
+                pointer-events: auto;
+            }
 
-        /* compact strip content fades in as the hero leaves */
-        .nav-scrolled-info {
-            transition: none;
-            animation-name: dv-strip-in;
-            animation-range: 140px 240px;
-        }
+            .action-bar {
+                animation-name: dv-hero-fade;
+                animation-range: 0px calc(var(--p1, 0px) * 0.6);
+            }
 
-        /* strip gets its bar background */
-        .top-nav-bar,
-        .top-nav-bar.scrolled {
-            transition: none;
-            background: transparent;
-            border-bottom: 1px solid transparent;
-            animation-name: dv-strip-bg;
-            animation-range: 120px 200px;
+            .hero-cover-container {
+                transform-origin: 0 0;
+                animation-name: dv-cover-shrink;
+                animation-range: var(--p1, 0px) var(--s3, 0px);
+            }
+
+            .hero-info {
+                animation-name: dv-text-shift;
+                animation-range: var(--p1, 0px) var(--s3, 0px);
+            }
+
+            .hero-fade {
+                animation-name: dv-hero-fade;
+                animation-range: var(--p1, 0px) calc(var(--p1, 0px) + var(--r2, 1px));
+            }
+
+            .hero-header::before {
+                animation-name: dv-hero-fade;
+                animation-range: var(--p1, 0px) var(--s3, 0px);
+            }
+
+            /* box is locked so the layout never shifts, lower lines fade through a moving mask */
+            .hero-title {
+                width: var(--title-w, auto);
+                height: var(--title-h, auto);
+                --title-reveal: var(--title-h, 9999px);
+                -webkit-mask-image: linear-gradient(
+                    to bottom,
+                    #000 0,
+                    #000 var(--title-reveal),
+                    transparent calc(var(--title-reveal) + var(--title-fade, 0px))
+                );
+                mask-image: linear-gradient(
+                    to bottom,
+                    #000 0,
+                    #000 var(--title-reveal),
+                    transparent calc(var(--title-reveal) + var(--title-fade, 0px))
+                );
+                animation-name: dv-title-reveal, dv-title-ellipsis;
+                animation-range:
+                    calc(var(--p1, 0px) + var(--r2, 1px)) var(--s3, 0px),
+                    calc(var(--s3, 0px) - 1px) var(--s3, 0px);
+            }
+
+            /* strip background under the held row, same fade as the nav bar */
+            .hero-header::after {
+                content: "";
+                position: absolute;
+                left: -100vw;
+                right: -100vw;
+                top: var(--strip-top, 0px);
+                height: var(--strip-h, 0px);
+                background: var(--bg-base);
+                border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+                opacity: 0;
+                z-index: -1;
+                pointer-events: none;
+                animation-name: dv-strip-in;
+                animation-range: var(--s3, 0px) calc(var(--s4, 0px) + 1px);
+            }
+
+            .top-nav-bar,
+            .top-nav-bar.scrolled {
+                transition: none;
+                background: transparent;
+                border-bottom: 1px solid transparent;
+                animation-name: dv-strip-bg;
+                animation-range: var(--s3, 0px) calc(var(--s4, 0px) + 1px);
+            }
+
+            /* old compact strip content is replaced by the held row, only the play pill stays */
+            .nav-scrolled-thumb,
+            .nav-scrolled-title {
+                display: none;
+            }
+
+            .nav-scrolled-info,
+            .nav-scrolled-info.visible {
+                transform: none;
+                transition: none;
+                animation-name: dv-strip-in;
+                animation-range: var(--s4, 0px) calc(var(--s4, 0px) + 24px);
+            }
+
+            .tracklist-header {
+                top: calc(var(--nav-h, 56px) + var(--strip-h, 0px));
+            }
+        }
+    }
+
+    @keyframes dv-hero-pin {
+        to {
+            translate: 0 var(--s3, 0px);
+        }
+    }
+
+    @keyframes dv-hero-hold {
+        to {
+            transform: translateY(var(--hold-dist, 0px));
         }
     }
 
     @keyframes dv-cover-shrink {
         to {
-            transform: scale(0.6);
-            opacity: 0;
-            visibility: hidden;
+            transform: scale(var(--cover-k, 1));
+        }
+    }
+
+    @keyframes dv-text-shift {
+        to {
+            transform: translate(var(--text-x, 0px), var(--text-y, 0px));
         }
     }
 
@@ -1797,17 +2020,34 @@
         to {
             opacity: 0;
             visibility: hidden;
+            pointer-events: none;
+        }
+    }
+
+    @keyframes dv-title-reveal {
+        to {
+            --title-reveal: var(--title-reveal-end, 9999px);
+        }
+    }
+
+    /* discrete flip at the end of phase 3 => single line with ellipsis, box size unchanged */
+    @keyframes dv-title-ellipsis {
+        to {
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            -webkit-mask-image: none;
+            mask-image: none;
+            pointer-events: none;
         }
     }
 
     @keyframes dv-strip-in {
         from {
             opacity: 0;
-            transform: translateY(6px);
         }
         to {
             opacity: 1;
-            transform: translateY(0);
         }
     }
 
@@ -1828,6 +2068,7 @@
             text-align: center;
             gap: var(--spacing-md);
             padding: var(--spacing-sm) var(--spacing-md);
+            margin-inline: auto;
         }
 
         .hero-cover-container {
