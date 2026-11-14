@@ -95,6 +95,7 @@
     let tracksSpacerEl: HTMLDivElement;
     let navBarEl: HTMLDivElement;
     let heroTitleEl: HTMLHeadingElement;
+    let heroInfoEl: HTMLDivElement;
     let heroHeaderEl: HTMLElement;
     let coverEl: HTMLDivElement;
     let actionBarEl: HTMLDivElement;
@@ -107,7 +108,9 @@
     let containerHeight = 600;
     let tracksTopOffset = 360;
     // header is transparent so the backdrop bleeds through, opaque once it sticks under the top bar
-    $: headerStuck = scrollTop + 56 >= tracksTopOffset - 38;
+    // where the tracklist header actually sticks (nav bar, plus the strip when it is active)
+    let stickyTop = 56;
+    $: headerStuck = scrollTop + stickyTop >= tracksTopOffset - 38;
     let resizeObserver: ResizeObserver | undefined;
 
     // backdrop color from the same rust palette extraction the player uses
@@ -282,12 +285,20 @@
         scrollTop = (e.target as HTMLElement).scrollTop;
     }
 
-    // cover size at the end of phase 3 (matches the strip thumbnail)
-    const STRIP_COVER = 32;
+    // cover size at the end of phase 3 when there is no title to match
+    const STRIP_COVER = 48;
+    // final cover size relative to one title line
+    const COVER_TO_LINE = 1.5;
+    // strip play button size and the gap to the title
+    const STRIP_PLAY = 36;
+    const STRIP_PLAY_GAP = 12;
     // vertical padding above and below the final strip row
     const STRIP_PAD = 8;
-    // phase 2 ends when the cover is half size
-    const PHASE2_END_SCALE = 0.5;
+    // soft band below the cover bottom edge where wiped text fades out
+    const EDGE_BAND = 6;
+
+    // the hero sits right below the nav bar in the flow
+    let heroNaturalTop = 56;
 
     // offset of el inside root using layout offsets only, so transforms are ignored
     function offsetIn(el: HTMLElement, root: HTMLElement) {
@@ -296,78 +307,142 @@
         let n: HTMLElement | null = el;
         while (n && n !== root) {
             x += n.offsetLeft;
-            y += n.offsetTop;
+            // the hero is sticky, its offsetTop includes the stuck shift => use the natural top
+            y += n === heroHeaderEl ? heroNaturalTop : n.offsetTop;
             n = n.offsetParent as HTMLElement | null;
         }
         return { x, y };
     }
 
     // measures the layout and writes the scroll ranges and distances used by the keyframes
-    function measureMorph() {
-        if (!containerEl || !heroHeaderEl || !coverEl || !navBarEl) return;
+    //
+    // rules while the cover shrinks 1px per px of scroll
+    // => nothing in the info box may sit below the cover bottom edge
+    // => the info box rises with that edge while its top item is still inside the cover (ua px)
+    // => after that the edge wipes through the box bottom up (tags, artist, lower title lines)
+    // => the cover stops at the height of one title line
+    function readMorph() {
+        if (!containerEl || !heroHeaderEl || !coverEl || !navBarEl || !heroInfoEl) return;
         const s = containerEl.style;
         const navH = navBarEl.offsetHeight;
+        heroNaturalTop = navH;
+        s.setProperty("--hero-top", `${navH}px`);
 
         // phase 1: action bar top edge to tracklist header top edge
         const headerTop = tracklistHeaderEl
             ? tracksTopOffset - tracklistHeaderEl.offsetHeight
             : actionBarEl
               ? actionBarEl.offsetTop + actionBarEl.offsetHeight
-              : heroHeaderEl.offsetTop + heroHeaderEl.offsetHeight;
+              : heroNaturalTop + heroHeaderEl.offsetHeight;
         const actionTop = actionBarEl ? actionBarEl.offsetTop : headerTop;
         const p1 = Math.max(0, headerTop - actionTop);
 
-        // phases 2 and 3: cover shrinks 1px per px of scroll, so the tracklist header
-        // rises exactly as fast as the cover bottom edge
         const coverW = coverEl.offsetWidth;
         const coverH = coverEl.offsetHeight;
-        const total = Math.max(2, coverH - STRIP_COVER);
-        const r2 = Math.max(1, Math.min(total - 1, coverH * (1 - PHASE2_END_SCALE)));
-        const s3 = p1 + total;
         const c = offsetIn(coverEl, containerEl);
-
-        s.setProperty("--p1", `${p1}px`);
-        s.setProperty("--r2", `${r2}px`);
-        s.setProperty("--s3", `${s3}px`);
-        s.setProperty("--cover-k", `${STRIP_COVER / coverW}`);
-        s.setProperty("--text-x", `${-(coverW - STRIP_COVER)}px`);
+        const info = offsetIn(heroInfoEl, containerEl);
 
         // title: measure unconstrained, then lock its box so layout never shifts mid animation
-        let rowTop = c.y;
-        let rowBottom = c.y + STRIP_COVER;
-        let textY = 0;
+        let lh = STRIP_COVER / COVER_TO_LINE;
+        let titleTop = c.y;
+        let titleLeft = info.x;
+        let titleW = 0;
+        let lines = 1;
         if (heroTitleEl) {
             s.removeProperty("--title-w");
             s.removeProperty("--title-h");
             const cs = getComputedStyle(heroTitleEl);
             const fs = parseFloat(cs.fontSize) || 16;
-            const lh = parseFloat(cs.lineHeight) || fs * 1.1;
-            const h = heroTitleEl.offsetHeight;
-            const lines = Math.max(1, Math.round(h / lh));
+            lh = parseFloat(cs.lineHeight) || fs * 1.1;
             const t = offsetIn(heroTitleEl, containerEl);
-            // first line center lands on the final cover center
-            textY = c.y + STRIP_COVER / 2 - (t.y + lh / 2);
-            s.setProperty("--title-w", `${heroTitleEl.offsetWidth}px`);
-            s.setProperty("--title-h", `${h}px`);
-            s.setProperty("--title-lh", `${lh}px`);
-            s.setProperty("--title-fade", `${lh * 0.25}px`);
-            s.setProperty("--title-reveal-end", lines > 1 ? `${lh * 0.95}px` : `${h}px`);
-            rowTop = Math.min(rowTop, t.y + textY);
-            rowBottom = Math.max(rowBottom, t.y + textY + lh);
+            titleTop = t.y;
+            titleLeft = t.x;
+            titleW = heroTitleEl.offsetWidth;
+            lines = Math.max(1, Math.round(heroTitleEl.offsetHeight / lh));
+            s.setProperty("--title-w", `${titleW}px`);
+            s.setProperty("--title-h", `${heroTitleEl.offsetHeight}px`);
         }
-        s.setProperty("--text-y", `${textY}px`);
+
+        // cover ends at 1.5 title lines, the title line is centered on it
+        const endSize = Math.min(lh * COVER_TO_LINE, coverH * 0.6);
+        const total = Math.max(2, coverH - endSize);
+        const s3 = p1 + total;
+        const titleEndTop = c.y + (endSize - lh) / 2;
+
+        // ua: scroll distance the info box can rise with the cover edge
+        // = gap between the final title top and the title top at rest
+        const ua = Math.min(total - 1, Math.max(0, titleTop - titleEndTop));
+        const xEnd = -(coverW - endSize);
+
+        s.setProperty("--p1", `${p1}px`);
+        s.setProperty("--s3", `${s3}px`);
+        s.setProperty("--ua", `${ua}px`);
+        // tags, artist and album label are gone by the time the box can no longer rise
+        s.setProperty("--fade-len", `${Math.max(ua, 24)}px`);
+        s.setProperty("--cover-k", `${endSize / coverW}`);
+        s.setProperty("--info-x-end", `${xEnd}px`);
+        s.setProperty("--info-y-end", `${-ua}px`);
+
+        // wipe edge in info box coordinates, never lower than the cover bottom edge
+        // it ends at the bottom of the first title line (a bit more than the cover bottom allows)
+        s.setProperty("--edge-base", `${c.y + coverH - info.y}px`);
+        s.setProperty("--edge-end", `${titleEndTop + lh + 4 + ua - info.y}px`);
+
+        // last part of the title row is freed for the play button
+        const titleLeftEnd = titleLeft + xEnd;
+        const availRight = containerEl.clientWidth - 24;
+        const reserve = STRIP_PLAY + STRIP_PLAY_GAP;
+        const endW = Math.max(
+            60,
+            lines > 1
+                ? titleW - reserve
+                : Math.min(titleW, availRight - titleLeftEnd - reserve),
+        );
+        s.setProperty("--title-w-end", `${endW}px`);
+
+        // the button sits in the duration column, right aligned with the clock and runtimes
+        const durEl = tracklistHeaderEl
+            ? (tracklistHeaderEl.querySelector(".col-duration") as HTMLElement | null)
+            : null;
+        const durRight = durEl
+            ? offsetIn(durEl, containerEl).x + durEl.offsetWidth
+            : availRight;
+        s.setProperty(
+            "--play-left",
+            `${durRight - STRIP_PLAY - heroHeaderEl.offsetLeft}px`,
+        );
+        s.setProperty(
+            "--play-top",
+            `${c.y + (endSize - STRIP_PLAY) / 2 - heroNaturalTop}px`,
+        );
 
         // phase 4: the whole row rises (nothing shrinks) until it sits right below the nav bar
-        const r4 = Math.max(0, rowTop - (navH + STRIP_PAD));
+        const r4 = Math.max(0, c.y - (navH + STRIP_PAD));
         const s4 = s3 + r4;
-        const stripH = rowBottom - rowTop + STRIP_PAD * 2;
-        const scrollMax = Math.max(0, containerEl.scrollHeight - containerEl.clientHeight);
+        // whole pixels so the nav bar, strip and tracklist header meet without seams
+        const stripH = Math.ceil(endSize) + STRIP_PAD * 2;
+        const stripActive =
+            window.matchMedia("(min-width: 769px)").matches &&
+            CSS.supports("animation-timeline: scroll()");
+        stickyTop = stripActive ? navH + stripH : navH;
         s.setProperty("--s4", `${s4}px`);
-        s.setProperty("--hold-dist", `${Math.max(0, scrollMax - s4)}px`);
+        s.setProperty("--r4", `${r4}px`);
         s.setProperty("--nav-h", `${navH}px`);
         s.setProperty("--strip-h", `${stripH}px`);
         // strip background in hero layout coordinates, lands at the nav bar bottom once held
-        s.setProperty("--strip-top", `${navH + r4 - heroHeaderEl.offsetTop}px`);
+        s.setProperty("--strip-top", `${navH + r4 - heroNaturalTop}px`);
+    }
+
+    // animations are switched off while measuring, otherwise a scroll past the end of phase 3
+    // would read the single line ellipsis state and lock the title to the wrong size
+    function measureMorph() {
+        if (!containerEl) return;
+        containerEl.classList.add("measuring");
+        try {
+            readMorph();
+        } finally {
+            containerEl.classList.remove("measuring");
+        }
     }
 
     function measureLayout() {
@@ -646,7 +721,7 @@
             </div>
 
             <!-- Hero Meta Details -->
-            <div class="hero-info">
+            <div class="hero-info" bind:this={heroInfoEl}>
                 {#if type}
                     <div class="hero-type-eyebrow hero-fade">
                         {#if typeIcon}
@@ -698,6 +773,18 @@
                 <!-- Extra Info Bar (e.g. MusicBrainz release tags) -->
                 <slot name="info-bar" />
             </div>
+
+            <!-- play button that sits at the right end of the title once the strip is formed -->
+            {#if onPlayAll}
+                <button
+                    class="nav-play-pill strip-play"
+                    on:click={onPlayAll}
+                    disabled={playAllDisabled}
+                    aria-label={$_("common.play") || "Play"}
+                >
+                    <Icon name={isPlayingThis ? "pause" : "play"} size={18} />
+                </button>
+            {/if}
         </header>
 
         <!-- Main Actions Bar -->
@@ -1134,6 +1221,10 @@
         flex-shrink: 0;
     }
 
+    .strip-play {
+        display: none;
+    }
+
     .nav-play-pill:hover {
         transform: scale(1.1);
     }
@@ -1477,7 +1568,6 @@
         gap: var(--spacing-md);
         height: 38px;
         padding: 0 var(--spacing-md);
-        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
         color: var(--text-subdued);
         font-size: var(--font-size-xs);
         font-weight: var(--font-weight-semibold);
@@ -1489,6 +1579,19 @@
 
     .tracklist-header.stuck {
         background: var(--bg-base);
+    }
+
+    /* same background out to both edges, the container has side padding */
+    .tracklist-header::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: -100vw;
+        right: -100vw;
+        background: inherit;
+        z-index: -1;
+        pointer-events: none;
     }
 
     .col-header-btn {
@@ -1504,9 +1607,21 @@
         display: flex;
         align-items: center;
         gap: 4px;
+        height: 100%;
+        line-height: 1;
         transition: color var(--transition-fast);
         user-select: none;
         min-width: 0;
+    }
+
+    .col-header-btn span {
+        display: block;
+        line-height: 1;
+    }
+
+    .col-header-btn :global(svg) {
+        display: block;
+        flex-shrink: 0;
     }
 
     .col-header-btn:hover {
@@ -1850,14 +1965,36 @@
 
     /* ──────────────────────────────────────────────
        Scroll-driven hero phases (native css, desktop layout only)
-       distances come from measureMorph (--p1 --r2 --s3 --s4 ...)
+       distances come from measureMorph (--p1 --ua --s3 --s4 ...)
        1: hero held, buttons fade, tracklist header rises to meet it
-       2: cover shrinks from its fixed top left corner, info box follows left, other text fades
-       3: cover reaches strip size, title loses lower lines then ends in an ellipsis
+       2: cover shrinks from its fixed top left corner, info box follows left and rises with the
+          cover bottom edge, album label, artist and tags fade before the box would overflow
+       3: the cover edge wipes through the box from the bottom (second title line last),
+          cover stops at one title line height, title ends in an ellipsis
        4: whole row rises until it sits right below the nav bar, then holds as the strip
        otherwise the top strip keeps the class based switch
        ────────────────────────────────────────────── */
-    @property --title-reveal {
+    .detail-view:global(.measuring) .hero-header,
+    .detail-view:global(.measuring) .hero-cover-container,
+    .detail-view:global(.measuring) .hero-info,
+    .detail-view:global(.measuring) .hero-title,
+    .detail-view:global(.measuring) .hero-fade {
+        animation: none !important;
+    }
+
+    @property --info-x {
+        syntax: "<length>";
+        inherits: false;
+        initial-value: 0px;
+    }
+
+    @property --info-y {
+        syntax: "<length>";
+        inherits: false;
+        initial-value: 0px;
+    }
+
+    @property --info-edge {
         syntax: "<length>";
         inherits: false;
         initial-value: 9999px;
@@ -1868,6 +2005,8 @@
             .hero-header,
             .hero-header::before,
             .hero-header::after,
+            .hero-backdrop,
+            .strip-play,
             .hero-cover-container,
             .hero-info,
             .hero-fade,
@@ -1880,14 +2019,15 @@
                 animation-timeline: scroll(nearest block);
             }
 
-            /* hero rides above the list, held on screen until the strip stage */
+            /* hero is sticky: the browser keeps it stationary, no counter motion
+               the only scroll driven move left is the rise of phase 4 */
             .hero-header {
+                position: sticky;
+                top: var(--hero-top, 56px);
                 z-index: 25;
                 pointer-events: none;
-                animation-name: dv-hero-pin, dv-hero-hold;
-                animation-range:
-                    0px var(--s3, 0px),
-                    var(--s4, 0px) 100%;
+                animation-name: dv-hero-rise;
+                animation-range: var(--s3, 0px) calc(var(--s4, 0px) + 1px);
             }
 
             .hero-cover-container,
@@ -1908,14 +2048,33 @@
                 animation-range: var(--p1, 0px) var(--s3, 0px);
             }
 
+            /* box follows the cover right edge (x) and rises with the bottom edge (y)
+               the mask edge is the cover bottom edge, nothing below it is visible */
             .hero-info {
-                animation-name: dv-text-shift;
-                animation-range: var(--p1, 0px) var(--s3, 0px);
+                --info-edge: var(--edge-base, 9999px);
+                transform: translate(var(--info-x), var(--info-y));
+                -webkit-mask-image: linear-gradient(
+                    to bottom,
+                    #000 0,
+                    #000 var(--info-edge),
+                    transparent calc(var(--info-edge) + 6px)
+                );
+                mask-image: linear-gradient(
+                    to bottom,
+                    #000 0,
+                    #000 var(--info-edge),
+                    transparent calc(var(--info-edge) + 6px)
+                );
+                animation-name: dv-info-x, dv-info-y, dv-info-edge;
+                animation-range:
+                    var(--p1, 0px) var(--s3, 0px),
+                    var(--p1, 0px) calc(var(--p1, 0px) + var(--ua, 0px) + 1px),
+                    calc(var(--p1, 0px) + var(--ua, 0px)) var(--s3, 0px);
             }
 
             .hero-fade {
                 animation-name: dv-hero-fade;
-                animation-range: var(--p1, 0px) calc(var(--p1, 0px) + var(--r2, 1px));
+                animation-range: var(--p1, 0px) calc(var(--p1, 0px) + var(--fade-len, 24px));
             }
 
             .hero-header::before {
@@ -1923,27 +2082,12 @@
                 animation-range: var(--p1, 0px) var(--s3, 0px);
             }
 
-            /* box is locked so the layout never shifts, lower lines fade through a moving mask */
+            /* box is locked so the layout never shifts, the last step swaps to a single ellipsis line */
             .hero-title {
                 width: var(--title-w, auto);
                 height: var(--title-h, auto);
-                --title-reveal: var(--title-h, 9999px);
-                -webkit-mask-image: linear-gradient(
-                    to bottom,
-                    #000 0,
-                    #000 var(--title-reveal),
-                    transparent calc(var(--title-reveal) + var(--title-fade, 0px))
-                );
-                mask-image: linear-gradient(
-                    to bottom,
-                    #000 0,
-                    #000 var(--title-reveal),
-                    transparent calc(var(--title-reveal) + var(--title-fade, 0px))
-                );
-                animation-name: dv-title-reveal, dv-title-ellipsis;
-                animation-range:
-                    calc(var(--p1, 0px) + var(--r2, 1px)) var(--s3, 0px),
-                    calc(var(--s3, 0px) - 1px) var(--s3, 0px);
+                animation-name: dv-title-ellipsis;
+                animation-range: calc(var(--s3, 0px) - 1px) var(--s3, 0px);
             }
 
             /* strip background under the held row, same fade as the nav bar */
@@ -1952,10 +2096,10 @@
                 position: absolute;
                 left: -100vw;
                 right: -100vw;
-                top: var(--strip-top, 0px);
-                height: var(--strip-h, 0px);
+                /* 1px overlap on both sides hides subpixel seams */
+                top: calc(var(--strip-top, 0px) - 1px);
+                height: calc(var(--strip-h, 0px) + 2px);
                 background: var(--bg-base);
-                border-bottom: 1px solid rgba(255, 255, 255, 0.08);
                 opacity: 0;
                 z-index: -1;
                 pointer-events: none;
@@ -1967,23 +2111,36 @@
             .top-nav-bar.scrolled {
                 transition: none;
                 background: transparent;
-                border-bottom: 1px solid transparent;
+                border-bottom: none;
                 animation-name: dv-strip-bg;
                 animation-range: var(--s3, 0px) calc(var(--s4, 0px) + 1px);
             }
 
-            /* old compact strip content is replaced by the held row, only the play pill stays */
-            .nav-scrolled-thumb,
-            .nav-scrolled-title {
+            /* old compact strip is replaced by the held row */
+            .nav-scrolled-info {
                 display: none;
             }
 
-            .nav-scrolled-info,
-            .nav-scrolled-info.visible {
-                transform: none;
-                transition: none;
-                animation-name: dv-strip-in;
-                animation-range: var(--s4, 0px) calc(var(--s4, 0px) + 24px);
+            /* play button at the right end of the title, appears when the strip is formed */
+            .strip-play {
+                display: flex;
+                position: absolute;
+                left: var(--play-left, 0px);
+                top: var(--play-top, 0px);
+                width: 36px;
+                height: 36px;
+                opacity: 0;
+                pointer-events: none;
+                animation-name: dv-play-in;
+                animation-range: var(--s3, 0px) calc(var(--s3, 0px) + 32px);
+            }
+
+            /* tint stays behind the held hero and turns into the base color slowly */
+            .hero-backdrop {
+                animation-name: dv-hero-pin, dv-backdrop-fade;
+                animation-range:
+                    0px var(--s3, 0px),
+                    0px calc(var(--s4, 0px) + 200px);
             }
 
             .tracklist-header {
@@ -1998,9 +2155,9 @@
         }
     }
 
-    @keyframes dv-hero-hold {
+    @keyframes dv-hero-rise {
         to {
-            transform: translateY(var(--hold-dist, 0px));
+            translate: 0 calc(var(--r4, 0px) * -1);
         }
     }
 
@@ -2010,9 +2167,21 @@
         }
     }
 
-    @keyframes dv-text-shift {
+    @keyframes dv-info-x {
         to {
-            transform: translate(var(--text-x, 0px), var(--text-y, 0px));
+            --info-x: var(--info-x-end, 0px);
+        }
+    }
+
+    @keyframes dv-info-y {
+        to {
+            --info-y: var(--info-y-end, 0px);
+        }
+    }
+
+    @keyframes dv-info-edge {
+        to {
+            --info-edge: var(--edge-end, 9999px);
         }
     }
 
@@ -2024,21 +2193,27 @@
         }
     }
 
-    @keyframes dv-title-reveal {
-        to {
-            --title-reveal: var(--title-reveal-end, 9999px);
-        }
-    }
-
     /* discrete flip at the end of phase 3 => single line with ellipsis, box size unchanged */
     @keyframes dv-title-ellipsis {
         to {
             white-space: nowrap;
             overflow: hidden;
             text-overflow: ellipsis;
-            -webkit-mask-image: none;
-            mask-image: none;
+            width: var(--title-w-end, auto);
             pointer-events: none;
+        }
+    }
+
+    @keyframes dv-play-in {
+        to {
+            opacity: 1;
+            pointer-events: auto;
+        }
+    }
+
+    @keyframes dv-backdrop-fade {
+        to {
+            opacity: 0;
         }
     }
 
@@ -2054,7 +2229,6 @@
     @keyframes dv-strip-bg {
         to {
             background-color: var(--bg-base);
-            border-bottom-color: rgba(255, 255, 255, 0.08);
         }
     }
 
