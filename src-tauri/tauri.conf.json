@@ -58,7 +58,16 @@
     },
     "linux": {
       "deb": {
-        "desktopTemplate": "../packaging/linux/audion.desktop.hbs"
+        "desktopTemplate": "../packaging/linux/audion.desktop.hbs",
+        "files": {
+          "/usr/share/mime/packages/audion.xml": "../packaging/linux/audion-mime.xml"
+        },
+        "postInstallScript": "../packaging/linux/deb-postinst.sh"
+      },
+      "appimage": {
+        "files": {
+          "/usr/share/mime/packages/audion.xml": "../packaging/linux/audion-mime.xml"
+        }
       }
     },
     "macOS": {

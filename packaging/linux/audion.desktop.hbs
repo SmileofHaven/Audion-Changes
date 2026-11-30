@@ -6,7 +6,8 @@ Icon={{icon}}
 Name={{name}}
 Terminal=false
 Type=Application
-Actions=Play;Pause;Next;Previous;
+{{#if mime_type}}MimeType={{mime_type}}
+{{/if}}Actions=Play;Pause;Next;Previous;
 
 [Desktop Action Play]
 Name=Play

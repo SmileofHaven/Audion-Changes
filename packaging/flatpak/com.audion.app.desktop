@@ -7,6 +7,7 @@ Icon=com.audion.app
 Terminal=false
 Categories=AudioVideo;Audio;Player;
 StartupNotify=true
+MimeType=audio/mpeg;audio/flac;audio/vnd.wave;audio/ogg;audio/mp4;audio/aac;audio/x-alac;x-scheme-handler/audion;
 Actions=Play;Pause;Next;Previous;
 
 [Desktop Action Play]
