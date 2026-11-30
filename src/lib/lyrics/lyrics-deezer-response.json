@@ -1,0 +1,4 @@
+{
+  "error": "Request failed after 3 retries: Server error '500 Internal Server Error' for url 'https://paxsenix-deezer-api.deno.dev/music/lyrics?id=1093313332'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500",
+  "isError": true
+}

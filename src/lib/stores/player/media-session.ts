@@ -245,54 +245,79 @@ export function updateMediaSessionPosition(): void {
 let smtcInitialized = false;
 let _unlistenSmtc: (() => void) | null = null;
 
+// Shared with the widget cold-start path below: a widget transport button
+// can COM-activate/launch the app, and OnActionInvoked's emit fires before
+// this file's listener is attached -- same silent-drop problem the jump
+// list has (see get_pending_play_track in +page.svelte). Both the live
+// listener and the pending-widget-action pull route through this one
+// function so there's exactly one place that knows what each event type
+// does.
+function dispatchSmtcEvent(payload: { type: string; data?: any }): void {
+    switch (payload.type) {
+        case 'Play':
+            void _onSmtcResume();
+            break;
+        case 'Pause':
+            void _onSmtcPause();
+            break;
+        case 'Toggle':
+            void _onSmtcTogglePlay();
+            break;
+        case 'Next':
+            _onSmtcNext();
+            break;
+        case 'Previous':
+            void _onSmtcPrevious();
+            break;
+        case 'Stop':
+            void _onSmtcPause();
+            break;
+        case 'SeekForward':
+            _smtcSeekRelative(10);
+            break;
+        case 'SeekBackward':
+            _smtcSeekRelative(-10);
+            break;
+        case 'SeekByForward':
+            _smtcSeekRelative(payload.data.secs);
+            break;
+        case 'SeekByBackward':
+            _smtcSeekRelative(-payload.data.secs);
+            break;
+        case 'SetPosition': {
+            const dur = get(duration);
+            if (dur > 0) void _onSmtcSeek(payload.data.secs / dur);
+            break;
+        }
+        case 'SetVolume':
+            void _smtcApplyVolume(payload.data.level);
+            break;
+    }
+}
+
 export async function initSmtcIntegration(): Promise<void> {
     if (smtcInitialized) return;
 
     try {
         _unlistenSmtc = await listen<{ type: string; data?: any }>('smtc://event', ({ payload }) => {
-            switch (payload.type) {
-                case 'Play':
-                    void _onSmtcResume();
-                    break;
-                case 'Pause':
-                    void _onSmtcPause();
-                    break;
-                case 'Toggle':
-                    void _onSmtcTogglePlay();
-                    break;
-                case 'Next':
-                    _onSmtcNext();
-                    break;
-                case 'Previous':
-                    void _onSmtcPrevious();
-                    break;
-                case 'Stop':
-                    void _onSmtcPause();
-                    break;
-                case 'SeekForward':
-                    _smtcSeekRelative(10);
-                    break;
-                case 'SeekBackward':
-                    _smtcSeekRelative(-10);
-                    break;
-                case 'SeekByForward':
-                    _smtcSeekRelative(payload.data.secs);
-                    break;
-                case 'SeekByBackward':
-                    _smtcSeekRelative(-payload.data.secs);
-                    break;
-                case 'SetPosition': {
-                    const dur = get(duration);
-                    if (dur > 0) void _onSmtcSeek(payload.data.secs / dur);
-                    break;
-                }
-                case 'SetVolume':
-                    void _smtcApplyVolume(payload.data.level);
-                    break;
-            }
+            dispatchSmtcEvent(payload);
         });
         smtcInitialized = true;
         console.log('[Player] SMTC integration initialized');
+
+        // Cold-start widget action (see PendingWidgetAction in lib.rs / the
+        // OnActionInvoked stash in widget_provider.rs). If a widget
+        // transport button is what launched the app, its emit landed
+        // before the listener above existed -- pull it once now that
+        // we're actually live, same pattern as get_pending_play_track.
+        try {
+            const pendingType = await invoke<string | null>('get_pending_widget_action');
+            if (pendingType) {
+                dispatchSmtcEvent({ type: pendingType });
+            }
+        } catch (err) {
+            console.debug('[Player] get_pending_widget_action check failed:', err);
+        }
     } catch (err) {
         console.warn('[Player] SMTC init failed:', err);
     }

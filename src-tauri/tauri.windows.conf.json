@@ -1,0 +1,11 @@
+{
+    "$schema": "https://schema.tauri.app/config/2",
+    "identifier": "com.audion.app",
+    "bundle": {
+      "resources": {
+        "gen/windows/ProviderAssets/WidgetIcon.png": "ProviderAssets/WidgetIcon.png",
+        "gen/windows/ProviderAssets/WidgetIconSmall.png": "ProviderAssets/WidgetIconSmall.png",
+        "gen/windows/ProviderAssets/WidgetScreenshot.png": "ProviderAssets/WidgetScreenshot.png"
+      }
+    }
+  }

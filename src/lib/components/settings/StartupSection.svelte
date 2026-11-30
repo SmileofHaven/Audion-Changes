@@ -1,7 +1,7 @@
 <script lang="ts">
   import { _ } from "svelte-i18n";
   import { appSettings, type StartupPage } from "$lib/stores/settings";
-  import { isAndroid, getAutostartEnabled, setAutostartEnabled } from "$lib/api/tauri";
+  import { isAndroid, getAutostartEnabled, setAutostartEnabled, widgetGetStatus, widgetSetEnabled } from "$lib/api/tauri";
   import Icon from "$lib/components/Icon.svelte";
   import { slide } from "svelte/transition";
   import { createEventDispatcher, onMount } from "svelte";
@@ -86,6 +86,38 @@
         .then((enabled) => (autostartEnabled = enabled))
         .catch((e) => console.error("Failed to read launch on startup state:", e));
     }
+  });
+
+  // ---------------------------------------------------------------------
+  // Windows Widgets Board provider => windows only
+  // widgetGetStatus/widgetSetEnabled already resolve to false/no-op off
+  // Windows (see $lib/api/tauri.ts), so this section can render unconditionally
+  // and just won't do anything on other platforms. Swap `showWidgetToggle`
+  // for a proper isWindows() check once that helper is exported, if hiding
+  // the row entirely off-Windows is preferred over a silent no-op.
+  // ---------------------------------------------------------------------
+  let widgetEnabled = false;
+  let widgetPending = false;
+
+  async function toggleWidget() {
+    if (widgetPending) return;
+    widgetPending = true;
+    const next = !widgetEnabled;
+    widgetEnabled = next; // optimistic
+    try {
+      await widgetSetEnabled(next);
+    } catch (e) {
+      widgetEnabled = !next; // revert on failure
+      console.error("Failed to update Widgets Board provider:", e);
+    } finally {
+      widgetPending = false;
+    }
+  }
+
+  onMount(() => {
+    widgetGetStatus()
+      .then((enabled) => (widgetEnabled = enabled))
+      .catch((e) => console.error("Failed to read widget provider status:", e));
   });
 </script>
 
@@ -196,6 +228,25 @@
               role="switch"
               aria-checked={autostartEnabled}
               aria-label="Toggle Launch on Startup"
+            >
+              <div class="toggle-handle"></div>
+            </button>
+          </div>
+
+          <div class="divider"></div>
+          <div class="toggle-container">
+            <div class="toggle-info">
+              <span class="setting-title">{$_('settings.widgetsBoard', { default: 'Windows Widgets Board' })}</span>
+              <span class="setting-description">{$_('settings.widgetsBoardDesc', { default: 'Show a Now Playing widget while Audion is running (Windows only)' })}</span>
+            </div>
+            <button
+              class="toggle-btn"
+              class:active={widgetEnabled}
+              on:click={toggleWidget}
+              disabled={widgetPending}
+              role="switch"
+              aria-checked={widgetEnabled}
+              aria-label="Toggle Windows Widgets Board provider"
             >
               <div class="toggle-handle"></div>
             </button>

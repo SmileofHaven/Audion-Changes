@@ -1,0 +1,3667 @@
+{
+  "creator": "@PaxSenix",
+  "ok": true,
+  "message": "I hope you love my work!",
+  "type": "Syllable",
+  "metadata": {
+    "songwriters": [
+      "Bob Gaudio",
+      "Peggy Farina"
+    ]
+  },
+  "content": [
+    {
+      "timestamp": 167,
+      "endtime": 10253,
+      "duration": 10086,
+      "structure": "Intro",
+      "text": [
+        {
+          "text": "Put",
+          "timestamp": 167,
+          "endtime": 1249,
+          "duration": 1082,
+          "part": false
+        },
+        {
+          "text": "your",
+          "timestamp": 1249,
+          "endtime": 1879,
+          "duration": 630,
+          "part": false
+        },
+        {
+          "text": "lovin'",
+          "timestamp": 1879,
+          "endtime": 3260,
+          "duration": 1381,
+          "part": false
+        },
+        {
+          "text": "hand",
+          "timestamp": 3260,
+          "endtime": 5354,
+          "duration": 2094,
+          "part": false
+        },
+        {
+          "text": "out,",
+          "timestamp": 5354,
+          "endtime": 7406,
+          "duration": 2052,
+          "part": false
+        },
+        {
+          "text": "ba",
+          "timestamp": 7406,
+          "endtime": 8155,
+          "duration": 749,
+          "part": true
+        },
+        {
+          "text": "by",
+          "timestamp": 8155,
+          "endtime": 10253,
+          "duration": 2098,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 11809,
+      "endtime": 17417,
+      "duration": 5608,
+      "structure": "Intro",
+      "text": [
+        {
+          "text": "'Cause",
+          "timestamp": 11809,
+          "endtime": 12193,
+          "duration": 384,
+          "part": false
+        },
+        {
+          "text": "I'm",
+          "timestamp": 12193,
+          "endtime": 13114,
+          "duration": 921,
+          "part": false
+        },
+        {
+          "text": "beggin'",
+          "timestamp": 13114,
+          "endtime": 17417,
+          "duration": 4303,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 25114,
+      "endtime": 28418,
+      "duration": 3304,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "I'm",
+          "timestamp": 25114,
+          "endtime": 25415,
+          "duration": 301,
+          "part": false
+        },
+        {
+          "text": "beggin',",
+          "timestamp": 25415,
+          "endtime": 26469,
+          "duration": 1054,
+          "part": false
+        },
+        {
+          "text": "beggin'",
+          "timestamp": 26549,
+          "endtime": 27215,
+          "duration": 666,
+          "part": false
+        },
+        {
+          "text": "you",
+          "timestamp": 27215,
+          "endtime": 28418,
+          "duration": 1203,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 28618,
+      "endtime": 32223,
+      "duration": 3605,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "So",
+          "timestamp": 28618,
+          "endtime": 28975,
+          "duration": 357,
+          "part": false
+        },
+        {
+          "text": "put",
+          "timestamp": 28975,
+          "endtime": 29257,
+          "duration": 282,
+          "part": false
+        },
+        {
+          "text": "your",
+          "timestamp": 29257,
+          "endtime": 29463,
+          "duration": 206,
+          "part": false
+        },
+        {
+          "text": "lovin'",
+          "timestamp": 29463,
+          "endtime": 29892,
+          "duration": 429,
+          "part": false
+        },
+        {
+          "text": "hand",
+          "timestamp": 29892,
+          "endtime": 30359,
+          "duration": 467,
+          "part": false
+        },
+        {
+          "text": "out,",
+          "timestamp": 30359,
+          "endtime": 30791,
+          "duration": 432,
+          "part": false
+        },
+        {
+          "text": "baby",
+          "timestamp": 30791,
+          "endtime": 32223,
+          "duration": 1432,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 32250,
+      "endtime": 35634,
+      "duration": 3384,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "I'm",
+          "timestamp": 32250,
+          "endtime": 32537,
+          "duration": 287,
+          "part": false
+        },
+        {
+          "text": "beggin',",
+          "timestamp": 32537,
+          "endtime": 33509,
+          "duration": 972,
+          "part": false
+        },
+        {
+          "text": "beggin'",
+          "timestamp": 33687,
+          "endtime": 34303,
+          "duration": 616,
+          "part": false
+        },
+        {
+          "text": "you",
+          "timestamp": 34303,
+          "endtime": 35634,
+          "duration": 1331,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 35782,
+      "endtime": 39023,
+      "duration": 3241,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "So",
+          "timestamp": 35782,
+          "endtime": 36137,
+          "duration": 355,
+          "part": false
+        },
+        {
+          "text": "put",
+          "timestamp": 36137,
+          "endtime": 36385,
+          "duration": 248,
+          "part": false
+        },
+        {
+          "text": "your",
+          "timestamp": 36385,
+          "endtime": 36620,
+          "duration": 235,
+          "part": false
+        },
+        {
+          "text": "lovin'",
+          "timestamp": 36620,
+          "endtime": 37055,
+          "duration": 435,
+          "part": false
+        },
+        {
+          "text": "hand",
+          "timestamp": 37055,
+          "endtime": 37420,
+          "duration": 365,
+          "part": false
+        },
+        {
+          "text": "out,",
+          "timestamp": 37420,
+          "endtime": 37919,
+          "duration": 499,
+          "part": false
+        },
+        {
+          "text": "darlin'",
+          "timestamp": 37919,
+          "endtime": 39023,
+          "duration": 1104,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 39511,
+      "endtime": 42493,
+      "duration": 2982,
+      "structure": "Verse",
+      "text": [
+        {
+          "text": "Ridin'",
+          "timestamp": 39511,
+          "endtime": 40095,
+          "duration": 584,
+          "part": false
+        },
+        {
+          "text": "high,",
+          "timestamp": 40095,
+          "endtime": 40646,
+          "duration": 551,
+          "part": false
+        },
+        {
+          "text": "when",
+          "timestamp": 41189,
+          "endtime": 41422,
+          "duration": 233,
+          "part": false
+        },
+        {
+          "text": "I",
+          "timestamp": 41422,
+          "endtime": 41706,
+          "duration": 284,
+          "part": false
+        },
+        {
+          "text": "was",
+          "timestamp": 41706,
+          "endtime": 41973,
+          "duration": 267,
+          "part": false
+        },
+        {
+          "text": "king",
+          "timestamp": 41973,
+          "endtime": 42493,
+          "duration": 520,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 42945,
+      "endtime": 46025,
+      "duration": 3080,
+      "structure": "Verse",
+      "text": [
+        {
+          "text": "I",
+          "timestamp": 42945,
+          "endtime": 43128,
+          "duration": 183,
+          "part": false
+        },
+        {
+          "text": "played",
+          "timestamp": 43128,
+          "endtime": 43515,
+          "duration": 387,
+          "part": false
+        },
+        {
+          "text": "it",
+          "timestamp": 43515,
+          "endtime": 43711,
+          "duration": 196,
+          "part": false
+        },
+        {
+          "text": "hard",
+          "timestamp": 43711,
+          "endtime": 43991,
+          "duration": 280,
+          "part": false
+        },
+        {
+          "text": "and",
+          "timestamp": 43991,
+          "endtime": 44158,
+          "duration": 167,
+          "part": false
+        },
+        {
+          "text": "fast,",
+          "timestamp": 44158,
+          "endtime": 44657,
+          "duration": 499,
+          "part": false
+        },
+        {
+          "text": "'cause",
+          "timestamp": 44657,
+          "endtime": 44805,
+          "duration": 148,
+          "part": false
+        },
+        {
+          "text": "I",
+          "timestamp": 44805,
+          "endtime": 44996,
+          "duration": 191,
+          "part": false
+        },
+        {
+          "text": "had",
+          "timestamp": 44996,
+          "endtime": 45143,
+          "duration": 147,
+          "part": false
+        },
+        {
+          "text": "everything",
+          "timestamp": 45143,
+          "endtime": 46025,
+          "duration": 882,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 46572,
+      "endtime": 49631,
+      "duration": 3059,
+      "structure": "Verse",
+      "text": [
+        {
+          "text": "I",
+          "timestamp": 46572,
+          "endtime": 46768,
+          "duration": 196,
+          "part": false
+        },
+        {
+          "text": "walked",
+          "timestamp": 46768,
+          "endtime": 47152,
+          "duration": 384,
+          "part": false
+        },
+        {
+          "text": "away,",
+          "timestamp": 47152,
+          "endtime": 47778,
+          "duration": 626,
+          "part": false
+        },
+        {
+          "text": "you",
+          "timestamp": 48334,
+          "endtime": 48467,
+          "duration": 133,
+          "part": false
+        },
+        {
+          "text": "warned",
+          "timestamp": 48467,
+          "endtime": 48883,
+          "duration": 416,
+          "part": false
+        },
+        {
+          "text": "me",
+          "timestamp": 48883,
+          "endtime": 49168,
+          "duration": 285,
+          "part": false
+        },
+        {
+          "text": "then",
+          "timestamp": 49168,
+          "endtime": 49631,
+          "duration": 463,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 50121,
+      "endtime": 52931,
+      "duration": 2810,
+      "structure": "Verse",
+      "text": [
+        {
+          "text": "But",
+          "timestamp": 50121,
+          "endtime": 50394,
+          "duration": 273,
+          "part": false
+        },
+        {
+          "text": "easy",
+          "timestamp": 50394,
+          "endtime": 50927,
+          "duration": 533,
+          "part": false
+        },
+        {
+          "text": "come,",
+          "timestamp": 50927,
+          "endtime": 51316,
+          "duration": 389,
+          "part": false
+        },
+        {
+          "text": "and",
+          "timestamp": 51316,
+          "endtime": 51447,
+          "duration": 131,
+          "part": false
+        },
+        {
+          "text": "easy",
+          "timestamp": 51447,
+          "endtime": 51810,
+          "duration": 363,
+          "part": false
+        },
+        {
+          "text": "go,",
+          "timestamp": 51810,
+          "endtime": 52107,
+          "duration": 297,
+          "part": false
+        },
+        {
+          "text": "and",
+          "timestamp": 52107,
+          "endtime": 52262,
+          "duration": 155,
+          "part": false
+        },
+        {
+          "text": "it",
+          "timestamp": 52262,
+          "endtime": 52535,
+          "duration": 273,
+          "part": false
+        },
+        {
+          "text": "would",
+          "timestamp": 52535,
+          "endtime": 52762,
+          "duration": 227,
+          "part": false
+        },
+        {
+          "text": "end",
+          "timestamp": 52762,
+          "endtime": 52931,
+          "duration": 169,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 52940,
+      "endtime": 54657,
+      "duration": 1717,
+      "structure": "PreChorus",
+      "text": [
+        {
+          "text": "So,",
+          "timestamp": 52940,
+          "endtime": 53207,
+          "duration": 267,
+          "part": false
+        },
+        {
+          "text": "any",
+          "timestamp": 53207,
+          "endtime": 53427,
+          "duration": 220,
+          "part": false
+        },
+        {
+          "text": "time",
+          "timestamp": 53427,
+          "endtime": 53582,
+          "duration": 155,
+          "part": false
+        },
+        {
+          "text": "I",
+          "timestamp": 53582,
+          "endtime": 53778,
+          "duration": 196,
+          "part": false
+        },
+        {
+          "text": "bleed,",
+          "timestamp": 53778,
+          "endtime": 53974,
+          "duration": 196,
+          "part": false
+        },
+        {
+          "text": "ya",
+          "timestamp": 53974,
+          "endtime": 54075,
+          "duration": 101,
+          "part": false
+        },
+        {
+          "text": "let",
+          "timestamp": 54075,
+          "endtime": 54254,
+          "duration": 179,
+          "part": false
+        },
+        {
+          "text": "me",
+          "timestamp": 54254,
+          "endtime": 54354,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "go",
+          "timestamp": 54354,
+          "endtime": 54657,
+          "duration": 303,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 54657,
+      "endtime": 56432,
+      "duration": 1775,
+      "structure": "PreChorus",
+      "text": [
+        {
+          "text": "Yah,",
+          "timestamp": 54657,
+          "endtime": 54951,
+          "duration": 294,
+          "part": false
+        },
+        {
+          "text": "any",
+          "timestamp": 54951,
+          "endtime": 55151,
+          "duration": 200,
+          "part": false
+        },
+        {
+          "text": "time",
+          "timestamp": 55151,
+          "endtime": 55363,
+          "duration": 212,
+          "part": false
+        },
+        {
+          "text": "I",
+          "timestamp": 55363,
+          "endtime": 55514,
+          "duration": 151,
+          "part": false
+        },
+        {
+          "text": "feed,",
+          "timestamp": 55514,
+          "endtime": 55767,
+          "duration": 253,
+          "part": false
+        },
+        {
+          "text": "you",
+          "timestamp": 55767,
+          "endtime": 55928,
+          "duration": 161,
+          "part": false
+        },
+        {
+          "text": "get",
+          "timestamp": 55928,
+          "endtime": 56142,
+          "duration": 214,
+          "part": false
+        },
+        {
+          "text": "me,",
+          "timestamp": 56142,
+          "endtime": 56261,
+          "duration": 119,
+          "part": false
+        },
+        {
+          "text": "no",
+          "timestamp": 56261,
+          "endtime": 56432,
+          "duration": 171,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 56614,
+      "endtime": 58265,
+      "duration": 1651,
+      "structure": "PreChorus",
+      "text": [
+        {
+          "text": "Any",
+          "timestamp": 56614,
+          "endtime": 56845,
+          "duration": 231,
+          "part": false
+        },
+        {
+          "text": "time",
+          "timestamp": 56845,
+          "endtime": 57006,
+          "duration": 161,
+          "part": false
+        },
+        {
+          "text": "I",
+          "timestamp": 57006,
+          "endtime": 57220,
+          "duration": 214,
+          "part": false
+        },
+        {
+          "text": "seek,",
+          "timestamp": 57220,
+          "endtime": 57422,
+          "duration": 202,
+          "part": false
+        },
+        {
+          "text": "you",
+          "timestamp": 57422,
+          "endtime": 57541,
+          "duration": 119,
+          "part": false
+        },
+        {
+          "text": "let",
+          "timestamp": 57541,
+          "endtime": 57785,
+          "duration": 244,
+          "part": false
+        },
+        {
+          "text": "me",
+          "timestamp": 57785,
+          "endtime": 57981,
+          "duration": 196,
+          "part": false
+        },
+        {
+          "text": "know",
+          "timestamp": 57981,
+          "endtime": 58265,
+          "duration": 284,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 58275,
+      "endtime": 60016,
+      "duration": 1741,
+      "structure": "PreChorus",
+      "text": [
+        {
+          "text": "But",
+          "timestamp": 58275,
+          "endtime": 58375,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "I",
+          "timestamp": 58375,
+          "endtime": 58486,
+          "duration": 111,
+          "part": false
+        },
+        {
+          "text": "plan",
+          "timestamp": 58486,
+          "endtime": 58712,
+          "duration": 226,
+          "part": false
+        },
+        {
+          "text": "and",
+          "timestamp": 58712,
+          "endtime": 58879,
+          "duration": 167,
+          "part": false
+        },
+        {
+          "text": "see,",
+          "timestamp": 58879,
+          "endtime": 59164,
+          "duration": 285,
+          "part": false
+        },
+        {
+          "text": "just",
+          "timestamp": 59164,
+          "endtime": 59408,
+          "duration": 244,
+          "part": false
+        },
+        {
+          "text": "let",
+          "timestamp": 59408,
+          "endtime": 59616,
+          "duration": 208,
+          "part": false
+        },
+        {
+          "text": "me",
+          "timestamp": 59616,
+          "endtime": 59771,
+          "duration": 155,
+          "part": false
+        },
+        {
+          "text": "go",
+          "timestamp": 59771,
+          "endtime": 60016,
+          "duration": 245,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 60025,
+      "endtime": 61873,
+      "duration": 1848,
+      "structure": "PreChorus",
+      "text": [
+        {
+          "text": "I'm",
+          "timestamp": 60025,
+          "endtime": 60333,
+          "duration": 308,
+          "part": false
+        },
+        {
+          "text": "on",
+          "timestamp": 60333,
+          "endtime": 60518,
+          "duration": 185,
+          "part": false
+        },
+        {
+          "text": "my",
+          "timestamp": 60518,
+          "endtime": 60618,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "knees",
+          "timestamp": 60618,
+          "endtime": 60887,
+          "duration": 269,
+          "part": false
+        },
+        {
+          "text": "when",
+          "timestamp": 60887,
+          "endtime": 61018,
+          "duration": 131,
+          "part": false
+        },
+        {
+          "text": "I'm",
+          "timestamp": 61018,
+          "endtime": 61232,
+          "duration": 214,
+          "part": false
+        },
+        {
+          "text": "beggin'",
+          "timestamp": 61232,
+          "endtime": 61873,
+          "duration": 641,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 61983,
+      "endtime": 64594,
+      "duration": 2611,
+      "structure": "PreChorus",
+      "text": [
+        {
+          "text": "'Cause",
+          "timestamp": 61983,
+          "endtime": 62190,
+          "duration": 207,
+          "part": false
+        },
+        {
+          "text": "I",
+          "timestamp": 62190,
+          "endtime": 62357,
+          "duration": 167,
+          "part": false
+        },
+        {
+          "text": "don't",
+          "timestamp": 62357,
+          "endtime": 62494,
+          "duration": 137,
+          "part": false
+        },
+        {
+          "text": "want",
+          "timestamp": 62494,
+          "endtime": 62720,
+          "duration": 226,
+          "part": false
+        },
+        {
+          "text": "to",
+          "timestamp": 62720,
+          "endtime": 62845,
+          "duration": 125,
+          "part": false
+        },
+        {
+          "text": "lose",
+          "timestamp": 62845,
+          "endtime": 63100,
+          "duration": 255,
+          "part": false
+        },
+        {
+          "text": "you",
+          "timestamp": 63100,
+          "endtime": 64594,
+          "duration": 1494,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 64961,
+      "endtime": 68043,
+      "duration": 3082,
+      "structure": "PreChorus",
+      "text": [
+        {
+          "text": "Hey,",
+          "timestamp": 64961,
+          "endtime": 65406,
+          "duration": 445,
+          "part": false
+        },
+        {
+          "text": "yeah,",
+          "timestamp": 65406,
+          "endtime": 66655,
+          "duration": 1249,
+          "part": false
+        },
+        {
+          "text": "ra-",
+          "timestamp": 66655,
+          "endtime": 66951,
+          "duration": 296,
+          "part": true
+        },
+        {
+          "text": "ta-",
+          "timestamp": 66951,
+          "endtime": 67196,
+          "duration": 245,
+          "part": true
+        },
+        {
+          "text": "ta-",
+          "timestamp": 67196,
+          "endtime": 67486,
+          "duration": 290,
+          "part": true
+        },
+        {
+          "text": "ta",
+          "timestamp": 67486,
+          "endtime": 68043,
+          "duration": 557,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 68065,
+      "endtime": 71355,
+      "duration": 3290,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "'Cause",
+          "timestamp": 68065,
+          "endtime": 68222,
+          "duration": 157,
+          "part": false
+        },
+        {
+          "text": "I'm",
+          "timestamp": 68222,
+          "endtime": 68438,
+          "duration": 216,
+          "part": false
+        },
+        {
+          "text": "beggin',",
+          "timestamp": 68438,
+          "endtime": 69359,
+          "duration": 921,
+          "part": false
+        },
+        {
+          "text": "beggin'",
+          "timestamp": 69520,
+          "endtime": 70104,
+          "duration": 584,
+          "part": false
+        },
+        {
+          "text": "you",
+          "timestamp": 70104,
+          "endtime": 71355,
+          "duration": 1251,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 71612,
+      "endtime": 75224,
+      "duration": 3612,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "Uh,",
+          "timestamp": 71612,
+          "endtime": 71939,
+          "duration": 327,
+          "part": false
+        },
+        {
+          "text": "put",
+          "timestamp": 71939,
+          "endtime": 72265,
+          "duration": 326,
+          "part": false
+        },
+        {
+          "text": "your",
+          "timestamp": 72265,
+          "endtime": 72497,
+          "duration": 232,
+          "part": false
+        },
+        {
+          "text": "lovin'",
+          "timestamp": 72497,
+          "endtime": 72706,
+          "duration": 209,
+          "part": false
+        },
+        {
+          "text": "hand",
+          "timestamp": 72706,
+          "endtime": 73241,
+          "duration": 535,
+          "part": false
+        },
+        {
+          "text": "out,",
+          "timestamp": 73241,
+          "endtime": 73729,
+          "duration": 488,
+          "part": false
+        },
+        {
+          "text": "baby",
+          "timestamp": 73729,
+          "endtime": 75224,
+          "duration": 1495,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 75281,
+      "endtime": 78561,
+      "duration": 3280,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "I'm",
+          "timestamp": 75281,
+          "endtime": 75524,
+          "duration": 243,
+          "part": false
+        },
+        {
+          "text": "beggin',",
+          "timestamp": 75524,
+          "endtime": 76593,
+          "duration": 1069,
+          "part": false
+        },
+        {
+          "text": "beggin'",
+          "timestamp": 76666,
+          "endtime": 77374,
+          "duration": 708,
+          "part": false
+        },
+        {
+          "text": "you",
+          "timestamp": 77374,
+          "endtime": 78561,
+          "duration": 1187,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 78827,
+      "endtime": 81970,
+      "duration": 3143,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "And",
+          "timestamp": 78827,
+          "endtime": 79165,
+          "duration": 338,
+          "part": false
+        },
+        {
+          "text": "put",
+          "timestamp": 79165,
+          "endtime": 79421,
+          "duration": 256,
+          "part": false
+        },
+        {
+          "text": "your",
+          "timestamp": 79421,
+          "endtime": 79641,
+          "duration": 220,
+          "part": false
+        },
+        {
+          "text": "lovin'",
+          "timestamp": 79641,
+          "endtime": 79944,
+          "duration": 303,
+          "part": false
+        },
+        {
+          "text": "hand",
+          "timestamp": 79944,
+          "endtime": 80331,
+          "duration": 387,
+          "part": false
+        },
+        {
+          "text": "out,",
+          "timestamp": 80331,
+          "endtime": 80807,
+          "duration": 476,
+          "part": false
+        },
+        {
+          "text": "darlin'",
+          "timestamp": 80807,
+          "endtime": 81970,
+          "duration": 1163,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 81971,
+      "endtime": 84906,
+      "duration": 2935,
+      "structure": "Verse",
+      "text": [
+        {
+          "text": "I",
+          "timestamp": 81971,
+          "endtime": 82339,
+          "duration": 368,
+          "part": false
+        },
+        {
+          "text": "need",
+          "timestamp": 82339,
+          "endtime": 82758,
+          "duration": 419,
+          "part": false
+        },
+        {
+          "text": "you",
+          "timestamp": 82758,
+          "endtime": 83120,
+          "duration": 362,
+          "part": false
+        },
+        {
+          "text": "to",
+          "timestamp": 83323,
+          "endtime": 83640,
+          "duration": 317,
+          "part": false
+        },
+        {
+          "text": "understand",
+          "timestamp": 83640,
+          "endtime": 84906,
+          "duration": 1266,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 85437,
+      "endtime": 88986,
+      "duration": 3549,
+      "structure": "Verse",
+      "text": [
+        {
+          "text": "Tried",
+          "timestamp": 85437,
+          "endtime": 86025,
+          "duration": 588,
+          "part": false
+        },
+        {
+          "text": "so",
+          "timestamp": 86025,
+          "endtime": 86346,
+          "duration": 321,
+          "part": false
+        },
+        {
+          "text": "hard",
+          "timestamp": 86346,
+          "endtime": 87007,
+          "duration": 661,
+          "part": false
+        },
+        {
+          "text": "to",
+          "timestamp": 87007,
+          "endtime": 87268,
+          "duration": 261,
+          "part": false
+        },
+        {
+          "text": "be",
+          "timestamp": 87268,
+          "endtime": 87643,
+          "duration": 375,
+          "part": false
+        },
+        {
+          "text": "your",
+          "timestamp": 87643,
+          "endtime": 87901,
+          "duration": 258,
+          "part": false
+        },
+        {
+          "text": "man",
+          "timestamp": 87901,
+          "endtime": 88986,
+          "duration": 1085,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 89197,
+      "endtime": 91987,
+      "duration": 2790,
+      "structure": "Verse",
+      "text": [
+        {
+          "text": "The",
+          "timestamp": 89197,
+          "endtime": 89426,
+          "duration": 229,
+          "part": false
+        },
+        {
+          "text": "kind",
+          "timestamp": 89426,
+          "endtime": 89666,
+          "duration": 240,
+          "part": false
+        },
+        {
+          "text": "of",
+          "timestamp": 89666,
+          "endtime": 89879,
+          "duration": 213,
+          "part": false
+        },
+        {
+          "text": "man",
+          "timestamp": 89879,
+          "endtime": 90492,
+          "duration": 613,
+          "part": false
+        },
+        {
+          "text": "you",
+          "timestamp": 90492,
+          "endtime": 90802,
+          "duration": 310,
+          "part": false
+        },
+        {
+          "text": "want",
+          "timestamp": 90802,
+          "endtime": 91015,
+          "duration": 213,
+          "part": false
+        },
+        {
+          "text": "in",
+          "timestamp": 91015,
+          "endtime": 91252,
+          "duration": 237,
+          "part": false
+        },
+        {
+          "text": "the",
+          "timestamp": 91252,
+          "endtime": 91466,
+          "duration": 214,
+          "part": false
+        },
+        {
+          "text": "end",
+          "timestamp": 91466,
+          "endtime": 91987,
+          "duration": 521,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 91994,
+      "endtime": 96010,
+      "duration": 4016,
+      "structure": "Verse",
+      "text": [
+        {
+          "text": "Only",
+          "timestamp": 91994,
+          "endtime": 92540,
+          "duration": 546,
+          "part": false
+        },
+        {
+          "text": "then",
+          "timestamp": 92540,
+          "endtime": 92939,
+          "duration": 399,
+          "part": false
+        },
+        {
+          "text": "can",
+          "timestamp": 92939,
+          "endtime": 93290,
+          "duration": 351,
+          "part": false
+        },
+        {
+          "text": "I",
+          "timestamp": 93290,
+          "endtime": 93742,
+          "duration": 452,
+          "part": false
+        },
+        {
+          "text": "begin",
+          "timestamp": 93742,
+          "endtime": 94170,
+          "duration": 428,
+          "part": false
+        },
+        {
+          "text": "to",
+          "timestamp": 94170,
+          "endtime": 94402,
+          "duration": 232,
+          "part": false
+        },
+        {
+          "text": "live",
+          "timestamp": 94402,
+          "endtime": 94884,
+          "duration": 482,
+          "part": false
+        },
+        {
+          "text": "again",
+          "timestamp": 94884,
+          "endtime": 96010,
+          "duration": 1126,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 96698,
+      "endtime": 99673,
+      "duration": 2975,
+      "structure": "Verse",
+      "text": [
+        {
+          "text": "An",
+          "timestamp": 96698,
+          "endtime": 96798,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "empty",
+          "timestamp": 96798,
+          "endtime": 97334,
+          "duration": 536,
+          "part": false
+        },
+        {
+          "text": "shell,",
+          "timestamp": 97334,
+          "endtime": 98073,
+          "duration": 739,
+          "part": false
+        },
+        {
+          "text": "I",
+          "timestamp": 98529,
+          "endtime": 98690,
+          "duration": 161,
+          "part": false
+        },
+        {
+          "text": "used",
+          "timestamp": 98690,
+          "endtime": 99023,
+          "duration": 333,
+          "part": false
+        },
+        {
+          "text": "to",
+          "timestamp": 99023,
+          "endtime": 99273,
+          "duration": 250,
+          "part": false
+        },
+        {
+          "text": "be",
+          "timestamp": 99273,
+          "endtime": 99673,
+          "duration": 400,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 100224,
+      "endtime": 103310,
+      "duration": 3086,
+      "structure": "Verse",
+      "text": [
+        {
+          "text": "The",
+          "timestamp": 100224,
+          "endtime": 100460,
+          "duration": 236,
+          "part": false
+        },
+        {
+          "text": "shadow",
+          "timestamp": 100460,
+          "endtime": 100988,
+          "duration": 528,
+          "part": false
+        },
+        {
+          "text": "of",
+          "timestamp": 100988,
+          "endtime": 101353,
+          "duration": 365,
+          "part": false
+        },
+        {
+          "text": "my",
+          "timestamp": 101353,
+          "endtime": 101532,
+          "duration": 179,
+          "part": false
+        },
+        {
+          "text": "life",
+          "timestamp": 101532,
+          "endtime": 101925,
+          "duration": 393,
+          "part": false
+        },
+        {
+          "text": "was",
+          "timestamp": 101925,
+          "endtime": 102139,
+          "duration": 214,
+          "part": false
+        },
+        {
+          "text": "hangin'",
+          "timestamp": 102139,
+          "endtime": 102457,
+          "duration": 318,
+          "part": false
+        },
+        {
+          "text": "over",
+          "timestamp": 102457,
+          "endtime": 102885,
+          "duration": 428,
+          "part": false
+        },
+        {
+          "text": "me",
+          "timestamp": 102885,
+          "endtime": 103310,
+          "duration": 425,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 103754,
+      "endtime": 106938,
+      "duration": 3184,
+      "structure": "Verse",
+      "text": [
+        {
+          "text": "A",
+          "timestamp": 103754,
+          "endtime": 103988,
+          "duration": 234,
+          "part": false
+        },
+        {
+          "text": "broken",
+          "timestamp": 103988,
+          "endtime": 104572,
+          "duration": 584,
+          "part": false
+        },
+        {
+          "text": "man",
+          "timestamp": 104572,
+          "endtime": 105299,
+          "duration": 727,
+          "part": false
+        },
+        {
+          "text": "that",
+          "timestamp": 105699,
+          "endtime": 105942,
+          "duration": 243,
+          "part": false
+        },
+        {
+          "text": "I",
+          "timestamp": 105942,
+          "endtime": 106145,
+          "duration": 203,
+          "part": false
+        },
+        {
+          "text": "don't",
+          "timestamp": 106145,
+          "endtime": 106360,
+          "duration": 215,
+          "part": false
+        },
+        {
+          "text": "know",
+          "timestamp": 106360,
+          "endtime": 106938,
+          "duration": 578,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 107472,
+      "endtime": 110152,
+      "duration": 2680,
+      "structure": "Verse",
+      "text": [
+        {
+          "text": "Won't",
+          "timestamp": 107472,
+          "endtime": 107639,
+          "duration": 167,
+          "part": false
+        },
+        {
+          "text": "even",
+          "timestamp": 107639,
+          "endtime": 108204,
+          "duration": 565,
+          "part": false
+        },
+        {
+          "text": "stand",
+          "timestamp": 108204,
+          "endtime": 108468,
+          "duration": 264,
+          "part": false
+        },
+        {
+          "text": "the",
+          "timestamp": 108468,
+          "endtime": 108745,
+          "duration": 277,
+          "part": false
+        },
+        {
+          "text": "devil's",
+          "timestamp": 108745,
+          "endtime": 109103,
+          "duration": 358,
+          "part": false
+        },
+        {
+          "text": "dance",
+          "timestamp": 109103,
+          "endtime": 109351,
+          "duration": 248,
+          "part": false
+        },
+        {
+          "text": "to",
+          "timestamp": 109351,
+          "endtime": 109607,
+          "duration": 256,
+          "part": false
+        },
+        {
+          "text": "win",
+          "timestamp": 109607,
+          "endtime": 109809,
+          "duration": 202,
+          "part": false
+        },
+        {
+          "text": "my",
+          "timestamp": 109809,
+          "endtime": 109958,
+          "duration": 149,
+          "part": false
+        },
+        {
+          "text": "soul",
+          "timestamp": 109958,
+          "endtime": 110152,
+          "duration": 194,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 110179,
+      "endtime": 111811,
+      "duration": 1632,
+      "structure": "Bridge",
+      "text": [
+        {
+          "text": "What",
+          "timestamp": 110179,
+          "endtime": 110392,
+          "duration": 213,
+          "part": false
+        },
+        {
+          "text": "we",
+          "timestamp": 110392,
+          "endtime": 110527,
+          "duration": 135,
+          "part": false
+        },
+        {
+          "text": "doin'?",
+          "timestamp": 110527,
+          "endtime": 110878,
+          "duration": 351,
+          "part": false
+        },
+        {
+          "text": "What",
+          "timestamp": 111003,
+          "endtime": 111241,
+          "duration": 238,
+          "part": false
+        },
+        {
+          "text": "we",
+          "timestamp": 111241,
+          "endtime": 111391,
+          "duration": 150,
+          "part": false
+        },
+        {
+          "text": "chasin'?",
+          "timestamp": 111391,
+          "endtime": 111811,
+          "duration": 420,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 111947,
+      "endtime": 113705,
+      "duration": 1758,
+      "structure": "Bridge",
+      "text": [
+        {
+          "text": "Why",
+          "timestamp": 111947,
+          "endtime": 112200,
+          "duration": 253,
+          "part": false
+        },
+        {
+          "text": "the",
+          "timestamp": 112200,
+          "endtime": 112300,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "bottom?",
+          "timestamp": 112300,
+          "endtime": 112662,
+          "duration": 362,
+          "part": false
+        },
+        {
+          "text": "Why",
+          "timestamp": 112815,
+          "endtime": 112981,
+          "duration": 166,
+          "part": false
+        },
+        {
+          "text": "the",
+          "timestamp": 112981,
+          "endtime": 113112,
+          "duration": 131,
+          "part": false
+        },
+        {
+          "text": "basement?",
+          "timestamp": 113112,
+          "endtime": 113705,
+          "duration": 593,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 113737,
+      "endtime": 115393,
+      "duration": 1656,
+      "structure": "Bridge",
+      "text": [
+        {
+          "text": "Why",
+          "timestamp": 113737,
+          "endtime": 113897,
+          "duration": 160,
+          "part": false
+        },
+        {
+          "text": "we",
+          "timestamp": 113897,
+          "endtime": 114016,
+          "duration": 119,
+          "part": false
+        },
+        {
+          "text": "got",
+          "timestamp": 114016,
+          "endtime": 114236,
+          "duration": 220,
+          "part": false
+        },
+        {
+          "text": "good",
+          "timestamp": 114236,
+          "endtime": 114402,
+          "duration": 166,
+          "part": false
+        },
+        {
+          "text": "shit,",
+          "timestamp": 114402,
+          "endtime": 114658,
+          "duration": 256,
+          "part": false
+        },
+        {
+          "text": "don't",
+          "timestamp": 114658,
+          "endtime": 114789,
+          "duration": 131,
+          "part": false
+        },
+        {
+          "text": "embrace",
+          "timestamp": 114789,
+          "endtime": 115200,
+          "duration": 411,
+          "part": false
+        },
+        {
+          "text": "it?",
+          "timestamp": 115200,
+          "endtime": 115393,
+          "duration": 193,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 115523,
+      "endtime": 117170,
+      "duration": 1647,
+      "structure": "Bridge",
+      "text": [
+        {
+          "text": "Why",
+          "timestamp": 115523,
+          "endtime": 115683,
+          "duration": 160,
+          "part": false
+        },
+        {
+          "text": "the",
+          "timestamp": 115683,
+          "endtime": 115783,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "feel",
+          "timestamp": 115783,
+          "endtime": 116004,
+          "duration": 221,
+          "part": false
+        },
+        {
+          "text": "for",
+          "timestamp": 116004,
+          "endtime": 116147,
+          "duration": 143,
+          "part": false
+        },
+        {
+          "text": "the",
+          "timestamp": 116147,
+          "endtime": 116266,
+          "duration": 119,
+          "part": false
+        },
+        {
+          "text": "need",
+          "timestamp": 116266,
+          "endtime": 116480,
+          "duration": 214,
+          "part": false
+        },
+        {
+          "text": "to",
+          "timestamp": 116480,
+          "endtime": 116593,
+          "duration": 113,
+          "part": false
+        },
+        {
+          "text": "replace",
+          "timestamp": 116593,
+          "endtime": 116991,
+          "duration": 398,
+          "part": false
+        },
+        {
+          "text": "me?",
+          "timestamp": 116991,
+          "endtime": 117170,
+          "duration": 179,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 117291,
+      "endtime": 118723,
+      "duration": 1432,
+      "structure": "Bridge",
+      "text": [
+        {
+          "text": "You're",
+          "timestamp": 117291,
+          "endtime": 117480,
+          "duration": 189,
+          "part": false
+        },
+        {
+          "text": "the",
+          "timestamp": 117480,
+          "endtime": 117611,
+          "duration": 131,
+          "part": false
+        },
+        {
+          "text": "wrong",
+          "timestamp": 117611,
+          "endtime": 117867,
+          "duration": 256,
+          "part": false
+        },
+        {
+          "text": "way",
+          "timestamp": 117867,
+          "endtime": 117980,
+          "duration": 113,
+          "part": false
+        },
+        {
+          "text": "track",
+          "timestamp": 117980,
+          "endtime": 118319,
+          "duration": 339,
+          "part": false
+        },
+        {
+          "text": "from",
+          "timestamp": 118319,
+          "endtime": 118438,
+          "duration": 119,
+          "part": false
+        },
+        {
+          "text": "the",
+          "timestamp": 118438,
+          "endtime": 118563,
+          "duration": 125,
+          "part": false
+        },
+        {
+          "text": "good",
+          "timestamp": 118563,
+          "endtime": 118723,
+          "duration": 160,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 118896,
+      "endtime": 120914,
+      "duration": 2018,
+      "structure": "Bridge",
+      "text": [
+        {
+          "text": "I",
+          "timestamp": 118896,
+          "endtime": 119032,
+          "duration": 136,
+          "part": false
+        },
+        {
+          "text": "want",
+          "timestamp": 119032,
+          "endtime": 119132,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "to",
+          "timestamp": 119132,
+          "endtime": 119264,
+          "duration": 132,
+          "part": false
+        },
+        {
+          "text": "paint",
+          "timestamp": 119264,
+          "endtime": 119383,
+          "duration": 119,
+          "part": false
+        },
+        {
+          "text": "a",
+          "timestamp": 119383,
+          "endtime": 119508,
+          "duration": 125,
+          "part": false
+        },
+        {
+          "text": "picture",
+          "timestamp": 119508,
+          "endtime": 119816,
+          "duration": 308,
+          "part": false
+        },
+        {
+          "text": "tellin'",
+          "timestamp": 119816,
+          "endtime": 120015,
+          "duration": 199,
+          "part": false
+        },
+        {
+          "text": "where",
+          "timestamp": 120015,
+          "endtime": 120230,
+          "duration": 215,
+          "part": false
+        },
+        {
+          "text": "we",
+          "timestamp": 120230,
+          "endtime": 120391,
+          "duration": 161,
+          "part": false
+        },
+        {
+          "text": "could",
+          "timestamp": 120391,
+          "endtime": 120567,
+          "duration": 176,
+          "part": false
+        },
+        {
+          "text": "be",
+          "timestamp": 120567,
+          "endtime": 120751,
+          "duration": 184,
+          "part": false
+        },
+        {
+          "text": "at",
+          "timestamp": 120751,
+          "endtime": 120914,
+          "duration": 163,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 120920,
+      "endtime": 122336,
+      "duration": 1416,
+      "structure": "Bridge",
+      "text": [
+        {
+          "text": "Like",
+          "timestamp": 120920,
+          "endtime": 121044,
+          "duration": 124,
+          "part": false
+        },
+        {
+          "text": "a",
+          "timestamp": 121044,
+          "endtime": 121144,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "heart",
+          "timestamp": 121144,
+          "endtime": 121365,
+          "duration": 221,
+          "part": false
+        },
+        {
+          "text": "in",
+          "timestamp": 121365,
+          "endtime": 121465,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "the",
+          "timestamp": 121465,
+          "endtime": 121597,
+          "duration": 132,
+          "part": false
+        },
+        {
+          "text": "best",
+          "timestamp": 121597,
+          "endtime": 121835,
+          "duration": 238,
+          "part": false
+        },
+        {
+          "text": "way",
+          "timestamp": 121835,
+          "endtime": 122032,
+          "duration": 197,
+          "part": false
+        },
+        {
+          "text": "should",
+          "timestamp": 122032,
+          "endtime": 122336,
+          "duration": 304,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 122472,
+      "endtime": 124500,
+      "duration": 2028,
+      "structure": "Bridge",
+      "text": [
+        {
+          "text": "You",
+          "timestamp": 122472,
+          "endtime": 122572,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "can",
+          "timestamp": 122572,
+          "endtime": 122672,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "give",
+          "timestamp": 122672,
+          "endtime": 122772,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "it",
+          "timestamp": 122772,
+          "endtime": 122872,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "away,",
+          "timestamp": 122872,
+          "endtime": 123179,
+          "duration": 307,
+          "part": false
+        },
+        {
+          "text": "ya'",
+          "timestamp": 123179,
+          "endtime": 123316,
+          "duration": 137,
+          "part": false
+        },
+        {
+          "text": "had",
+          "timestamp": 123316,
+          "endtime": 123542,
+          "duration": 226,
+          "part": false
+        },
+        {
+          "text": "it",
+          "timestamp": 123542,
+          "endtime": 123642,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "and",
+          "timestamp": 123642,
+          "endtime": 123742,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "you",
+          "timestamp": 123742,
+          "endtime": 123893,
+          "duration": 151,
+          "part": false
+        },
+        {
+          "text": "took",
+          "timestamp": 123893,
+          "endtime": 124095,
+          "duration": 202,
+          "part": false
+        },
+        {
+          "text": "the",
+          "timestamp": 124095,
+          "endtime": 124244,
+          "duration": 149,
+          "part": false
+        },
+        {
+          "text": "pay",
+          "timestamp": 124244,
+          "endtime": 124500,
+          "duration": 256,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 124539,
+      "endtime": 126729,
+      "duration": 2190,
+      "structure": "Bridge",
+      "text": [
+        {
+          "text": "But",
+          "timestamp": 124539,
+          "endtime": 124693,
+          "duration": 154,
+          "part": false
+        },
+        {
+          "text": "I",
+          "timestamp": 124693,
+          "endtime": 124919,
+          "duration": 226,
+          "part": false
+        },
+        {
+          "text": "keep",
+          "timestamp": 124919,
+          "endtime": 125270,
+          "duration": 351,
+          "part": false
+        },
+        {
+          "text": "walkin'",
+          "timestamp": 125270,
+          "endtime": 125609,
+          "duration": 339,
+          "part": false
+        },
+        {
+          "text": "on,",
+          "timestamp": 125609,
+          "endtime": 125759,
+          "duration": 150,
+          "part": false
+        },
+        {
+          "text": "keep",
+          "timestamp": 125848,
+          "endtime": 126061,
+          "duration": 213,
+          "part": false
+        },
+        {
+          "text": "openin'",
+          "timestamp": 126061,
+          "endtime": 126501,
+          "duration": 440,
+          "part": false
+        },
+        {
+          "text": "doors",
+          "timestamp": 126501,
+          "endtime": 126729,
+          "duration": 228,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 126737,
+      "endtime": 128417,
+      "duration": 1680,
+      "structure": "Bridge",
+      "text": [
+        {
+          "text": "Keep",
+          "timestamp": 126737,
+          "endtime": 127022,
+          "duration": 285,
+          "part": false
+        },
+        {
+          "text": "hopin'",
+          "timestamp": 127022,
+          "endtime": 127337,
+          "duration": 315,
+          "part": false
+        },
+        {
+          "text": "for,",
+          "timestamp": 127337,
+          "endtime": 127581,
+          "duration": 244,
+          "part": false
+        },
+        {
+          "text": "now",
+          "timestamp": 127678,
+          "endtime": 127799,
+          "duration": 121,
+          "part": false
+        },
+        {
+          "text": "the",
+          "timestamp": 127799,
+          "endtime": 127931,
+          "duration": 132,
+          "part": false
+        },
+        {
+          "text": "door",
+          "timestamp": 127931,
+          "endtime": 128126,
+          "duration": 195,
+          "part": false
+        },
+        {
+          "text": "is",
+          "timestamp": 128126,
+          "endtime": 128252,
+          "duration": 126,
+          "part": false
+        },
+        {
+          "text": "yours",
+          "timestamp": 128252,
+          "endtime": 128417,
+          "duration": 165,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 128513,
+      "endtime": 129365,
+      "duration": 852,
+      "structure": "Bridge",
+      "text": [
+        {
+          "text": "Keep",
+          "timestamp": 128513,
+          "endtime": 128726,
+          "duration": 213,
+          "part": false
+        },
+        {
+          "text": "also",
+          "timestamp": 128726,
+          "endtime": 129089,
+          "duration": 363,
+          "part": false
+        },
+        {
+          "text": "home",
+          "timestamp": 129089,
+          "endtime": 129365,
+          "duration": 276,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 129565,
+      "endtime": 132009,
+      "duration": 2444,
+      "structure": "Bridge",
+      "text": [
+        {
+          "text": "'Cause",
+          "timestamp": 129565,
+          "endtime": 129665,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "I",
+          "timestamp": 129665,
+          "endtime": 129765,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "don't",
+          "timestamp": 129765,
+          "endtime": 129865,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "want",
+          "timestamp": 129865,
+          "endtime": 129965,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "to",
+          "timestamp": 129965,
+          "endtime": 130082,
+          "duration": 117,
+          "part": false
+        },
+        {
+          "text": "live",
+          "timestamp": 130082,
+          "endtime": 130320,
+          "duration": 238,
+          "part": false
+        },
+        {
+          "text": "in",
+          "timestamp": 130320,
+          "endtime": 130420,
+          "duration": 100,
+          "part": false
+        },
+        {
+          "text": "a",
+          "timestamp": 130420,
+          "endtime": 130546,
+          "duration": 126,
+          "part": false
+        },
+        {
+          "text": "broken",
+          "timestamp": 130546,
+          "endtime": 130909,
+          "duration": 363,
+          "part": false
+        },
+        {
+          "text": "home,",
+          "timestamp": 130909,
+          "endtime": 131164,
+          "duration": 255,
+          "part": false
+        },
+        {
+          "text": "girl,",
+          "timestamp": 131164,
+          "endtime": 131331,
+          "duration": 167,
+          "part": false
+        },
+        {
+          "text": "I'm",
+          "timestamp": 131331,
+          "endtime": 131474,
+          "duration": 143,
+          "part": false
+        },
+        {
+          "text": "beggin'",
+          "timestamp": 131474,
+          "endtime": 132009,
+          "duration": 535,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 132888,
+      "endtime": 137739,
+      "duration": 4851,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "Mmm,",
+          "timestamp": 132888,
+          "endtime": 133292,
+          "duration": 404,
+          "part": false
+        },
+        {
+          "text": "yeah-yeah,",
+          "timestamp": 133292,
+          "endtime": 134047,
+          "duration": 755,
+          "part": false
+        },
+        {
+          "text": "yeah,",
+          "timestamp": 134047,
+          "endtime": 134414,
+          "duration": 367,
+          "part": false
+        },
+        {
+          "text": "I'm",
+          "timestamp": 134414,
+          "endtime": 134638,
+          "duration": 224,
+          "part": false
+        },
+        {
+          "text": "beggin',",
+          "timestamp": 134638,
+          "endtime": 135519,
+          "duration": 881,
+          "part": false
+        },
+        {
+          "text": "beggin'",
+          "timestamp": 135709,
+          "endtime": 136358,
+          "duration": 649,
+          "part": false
+        },
+        {
+          "text": "you",
+          "timestamp": 136358,
+          "endtime": 137739,
+          "duration": 1381,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 137894,
+      "endtime": 141324,
+      "duration": 3430,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "So",
+          "timestamp": 137894,
+          "endtime": 138161,
+          "duration": 267,
+          "part": false
+        },
+        {
+          "text": "put",
+          "timestamp": 138161,
+          "endtime": 138405,
+          "duration": 244,
+          "part": false
+        },
+        {
+          "text": "your",
+          "timestamp": 138405,
+          "endtime": 138607,
+          "duration": 202,
+          "part": false
+        },
+        {
+          "text": "lovin'",
+          "timestamp": 138607,
+          "endtime": 139006,
+          "duration": 399,
+          "part": false
+        },
+        {
+          "text": "hand",
+          "timestamp": 139006,
+          "endtime": 139565,
+          "duration": 559,
+          "part": false
+        },
+        {
+          "text": "out,",
+          "timestamp": 139565,
+          "endtime": 140005,
+          "duration": 440,
+          "part": false
+        },
+        {
+          "text": "baby",
+          "timestamp": 140005,
+          "endtime": 141324,
+          "duration": 1319,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 141470,
+      "endtime": 144950,
+      "duration": 3480,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "I'm",
+          "timestamp": 141470,
+          "endtime": 141820,
+          "duration": 350,
+          "part": false
+        },
+        {
+          "text": "beggin',",
+          "timestamp": 141820,
+          "endtime": 142707,
+          "duration": 887,
+          "part": false
+        },
+        {
+          "text": "beggin'",
+          "timestamp": 142823,
+          "endtime": 143582,
+          "duration": 759,
+          "part": false
+        },
+        {
+          "text": "you",
+          "timestamp": 143582,
+          "endtime": 144950,
+          "duration": 1368,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 145059,
+      "endtime": 147985,
+      "duration": 2926,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "So",
+          "timestamp": 145059,
+          "endtime": 145314,
+          "duration": 255,
+          "part": false
+        },
+        {
+          "text": "put",
+          "timestamp": 145314,
+          "endtime": 145540,
+          "duration": 226,
+          "part": false
+        },
+        {
+          "text": "your",
+          "timestamp": 145540,
+          "endtime": 145736,
+          "duration": 196,
+          "part": false
+        },
+        {
+          "text": "lovin'",
+          "timestamp": 145736,
+          "endtime": 146212,
+          "duration": 476,
+          "part": false
+        },
+        {
+          "text": "hand",
+          "timestamp": 146212,
+          "endtime": 146724,
+          "duration": 512,
+          "part": false
+        },
+        {
+          "text": "out,",
+          "timestamp": 146724,
+          "endtime": 147152,
+          "duration": 428,
+          "part": false
+        },
+        {
+          "text": "darlin'",
+          "timestamp": 147152,
+          "endtime": 147985,
+          "duration": 833,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 148118,
+      "endtime": 151156,
+      "duration": 3038,
+      "structure": "Verse",
+      "text": [
+        {
+          "text": "I'm",
+          "timestamp": 148118,
+          "endtime": 148409,
+          "duration": 291,
+          "part": false
+        },
+        {
+          "text": "fightin'",
+          "timestamp": 148409,
+          "endtime": 148938,
+          "duration": 529,
+          "part": false
+        },
+        {
+          "text": "hard",
+          "timestamp": 148938,
+          "endtime": 149557,
+          "duration": 619,
+          "part": false
+        },
+        {
+          "text": "to",
+          "timestamp": 149557,
+          "endtime": 149902,
+          "duration": 345,
+          "part": false
+        },
+        {
+          "text": "hold",
+          "timestamp": 149902,
+          "endtime": 150366,
+          "duration": 464,
+          "part": false
+        },
+        {
+          "text": "my",
+          "timestamp": 150366,
+          "endtime": 150574,
+          "duration": 208,
+          "part": false
+        },
+        {
+          "text": "own",
+          "timestamp": 150574,
+          "endtime": 151156,
+          "duration": 582,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 151726,
+      "endtime": 155158,
+      "duration": 3432,
+      "structure": "Verse",
+      "text": [
+        {
+          "text": "Just",
+          "timestamp": 151726,
+          "endtime": 152250,
+          "duration": 524,
+          "part": false
+        },
+        {
+          "text": "can't",
+          "timestamp": 152250,
+          "endtime": 152629,
+          "duration": 379,
+          "part": false
+        },
+        {
+          "text": "make",
+          "timestamp": 152629,
+          "endtime": 152921,
+          "duration": 292,
+          "part": false
+        },
+        {
+          "text": "it",
+          "timestamp": 152921,
+          "endtime": 153417,
+          "duration": 496,
+          "part": false
+        },
+        {
+          "text": "all",
+          "timestamp": 153529,
+          "endtime": 153902,
+          "duration": 373,
+          "part": false
+        },
+        {
+          "text": "alone",
+          "timestamp": 153902,
+          "endtime": 155158,
+          "duration": 1256,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 155382,
+      "endtime": 158350,
+      "duration": 2968,
+      "structure": "Verse",
+      "text": [
+        {
+          "text": "I'm",
+          "timestamp": 155382,
+          "endtime": 155655,
+          "duration": 273,
+          "part": false
+        },
+        {
+          "text": "holdin'",
+          "timestamp": 155655,
+          "endtime": 156154,
+          "duration": 499,
+          "part": false
+        },
+        {
+          "text": "on,",
+          "timestamp": 156154,
+          "endtime": 156688,
+          "duration": 534,
+          "part": false
+        },
+        {
+          "text": "I",
+          "timestamp": 156839,
+          "endtime": 157053,
+          "duration": 214,
+          "part": false
+        },
+        {
+          "text": "can't",
+          "timestamp": 157053,
+          "endtime": 157511,
+          "duration": 458,
+          "part": false
+        },
+        {
+          "text": "fall",
+          "timestamp": 157511,
+          "endtime": 157755,
+          "duration": 244,
+          "part": false
+        },
+        {
+          "text": "back",
+          "timestamp": 157755,
+          "endtime": 158350,
+          "duration": 595,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 158412,
+      "endtime": 162318,
+      "duration": 3906,
+      "structure": "Verse",
+      "text": [
+        {
+          "text": "I'm",
+          "timestamp": 158412,
+          "endtime": 158812,
+          "duration": 400,
+          "part": false
+        },
+        {
+          "text": "just",
+          "timestamp": 158812,
+          "endtime": 159303,
+          "duration": 491,
+          "part": false
+        },
+        {
+          "text": "a",
+          "timestamp": 159303,
+          "endtime": 159553,
+          "duration": 250,
+          "part": false
+        },
+        {
+          "text": "calm",
+          "timestamp": 159553,
+          "endtime": 160146,
+          "duration": 593,
+          "part": false
+        },
+        {
+          "text": "'bout",
+          "timestamp": 160146,
+          "endtime": 160373,
+          "duration": 227,
+          "part": false
+        },
+        {
+          "text": "to",
+          "timestamp": 160373,
+          "endtime": 160505,
+          "duration": 132,
+          "part": false
+        },
+        {
+          "text": "fade",
+          "timestamp": 160505,
+          "endtime": 161041,
+          "duration": 536,
+          "part": false
+        },
+        {
+          "text": "to",
+          "timestamp": 161041,
+          "endtime": 161219,
+          "duration": 178,
+          "part": false
+        },
+        {
+          "text": "black",
+          "timestamp": 161219,
+          "endtime": 162318,
+          "duration": 1099,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 163071,
+      "endtime": 166343,
+      "duration": 3272,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "I'm",
+          "timestamp": 163071,
+          "endtime": 163278,
+          "duration": 207,
+          "part": false
+        },
+        {
+          "text": "beggin',",
+          "timestamp": 163278,
+          "endtime": 164248,
+          "duration": 970,
+          "part": false
+        },
+        {
+          "text": "beggin'",
+          "timestamp": 164357,
+          "endtime": 165152,
+          "duration": 795,
+          "part": false
+        },
+        {
+          "text": "you",
+          "timestamp": 165152,
+          "endtime": 166343,
+          "duration": 1191,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 166782,
+      "endtime": 170016,
+      "duration": 3234,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "Put",
+          "timestamp": 166782,
+          "endtime": 167109,
+          "duration": 327,
+          "part": false
+        },
+        {
+          "text": "your",
+          "timestamp": 167109,
+          "endtime": 167287,
+          "duration": 178,
+          "part": false
+        },
+        {
+          "text": "loving",
+          "timestamp": 167287,
+          "endtime": 167773,
+          "duration": 486,
+          "part": false
+        },
+        {
+          "text": "hand",
+          "timestamp": 167906,
+          "endtime": 168443,
+          "duration": 537,
+          "part": false
+        },
+        {
+          "text": "out,",
+          "timestamp": 168443,
+          "endtime": 168645,
+          "duration": 202,
+          "part": false
+        },
+        {
+          "text": "baby",
+          "timestamp": 168645,
+          "endtime": 170016,
+          "duration": 1371,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 170164,
+      "endtime": 173500,
+      "duration": 3336,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "I'm",
+          "timestamp": 170164,
+          "endtime": 170407,
+          "duration": 243,
+          "part": false
+        },
+        {
+          "text": "beggin',",
+          "timestamp": 170407,
+          "endtime": 171316,
+          "duration": 909,
+          "part": false
+        },
+        {
+          "text": "beggin'",
+          "timestamp": 171483,
+          "endtime": 172245,
+          "duration": 762,
+          "part": false
+        },
+        {
+          "text": "you",
+          "timestamp": 172245,
+          "endtime": 173500,
+          "duration": 1255,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 173682,
+      "endtime": 177189,
+      "duration": 3507,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "So",
+          "timestamp": 173682,
+          "endtime": 174003,
+          "duration": 321,
+          "part": false
+        },
+        {
+          "text": "put",
+          "timestamp": 174003,
+          "endtime": 174306,
+          "duration": 303,
+          "part": false
+        },
+        {
+          "text": "your",
+          "timestamp": 174306,
+          "endtime": 174520,
+          "duration": 214,
+          "part": false
+        },
+        {
+          "text": "loving",
+          "timestamp": 174520,
+          "endtime": 174918,
+          "duration": 398,
+          "part": false
+        },
+        {
+          "text": "hand",
+          "timestamp": 175075,
+          "endtime": 175587,
+          "duration": 512,
+          "part": false
+        },
+        {
+          "text": "out,",
+          "timestamp": 175587,
+          "endtime": 175873,
+          "duration": 286,
+          "part": false
+        },
+        {
+          "text": "darlin'",
+          "timestamp": 175873,
+          "endtime": 177189,
+          "duration": 1316,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 177306,
+      "endtime": 180718,
+      "duration": 3412,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "I'm",
+          "timestamp": 177306,
+          "endtime": 177537,
+          "duration": 231,
+          "part": false
+        },
+        {
+          "text": "beggin',",
+          "timestamp": 177537,
+          "endtime": 178661,
+          "duration": 1124,
+          "part": false
+        },
+        {
+          "text": "beggin'",
+          "timestamp": 178661,
+          "endtime": 179393,
+          "duration": 732,
+          "part": false
+        },
+        {
+          "text": "you",
+          "timestamp": 179393,
+          "endtime": 180718,
+          "duration": 1325,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 180876,
+      "endtime": 184299,
+      "duration": 3423,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "So",
+          "timestamp": 180876,
+          "endtime": 181214,
+          "duration": 338,
+          "part": false
+        },
+        {
+          "text": "put",
+          "timestamp": 181214,
+          "endtime": 181446,
+          "duration": 232,
+          "part": false
+        },
+        {
+          "text": "your",
+          "timestamp": 181446,
+          "endtime": 181642,
+          "duration": 196,
+          "part": false
+        },
+        {
+          "text": "lovin'",
+          "timestamp": 181642,
+          "endtime": 182071,
+          "duration": 429,
+          "part": false
+        },
+        {
+          "text": "hand",
+          "timestamp": 182071,
+          "endtime": 182588,
+          "duration": 517,
+          "part": false
+        },
+        {
+          "text": "out,",
+          "timestamp": 182588,
+          "endtime": 183035,
+          "duration": 447,
+          "part": false
+        },
+        {
+          "text": "baby",
+          "timestamp": 183035,
+          "endtime": 184299,
+          "duration": 1264,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 184532,
+      "endtime": 187952,
+      "duration": 3420,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "I'm",
+          "timestamp": 184532,
+          "endtime": 184900,
+          "duration": 368,
+          "part": false
+        },
+        {
+          "text": "beggin',",
+          "timestamp": 184900,
+          "endtime": 185846,
+          "duration": 946,
+          "part": false
+        },
+        {
+          "text": "beggin'",
+          "timestamp": 185846,
+          "endtime": 186542,
+          "duration": 696,
+          "part": false
+        },
+        {
+          "text": "you",
+          "timestamp": 186542,
+          "endtime": 187952,
+          "duration": 1410,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 188041,
+      "endtime": 191359,
+      "duration": 3318,
+      "structure": "Chorus",
+      "text": [
+        {
+          "text": "So",
+          "timestamp": 188041,
+          "endtime": 188355,
+          "duration": 314,
+          "part": false
+        },
+        {
+          "text": "put",
+          "timestamp": 188355,
+          "endtime": 188575,
+          "duration": 220,
+          "part": false
+        },
+        {
+          "text": "your",
+          "timestamp": 188575,
+          "endtime": 188796,
+          "duration": 221,
+          "part": false
+        },
+        {
+          "text": "loving",
+          "timestamp": 188796,
+          "endtime": 189129,
+          "duration": 333,
+          "part": false
+        },
+        {
+          "text": "hand",
+          "timestamp": 189129,
+          "endtime": 189747,
+          "duration": 618,
+          "part": false
+        },
+        {
+          "text": "out,",
+          "timestamp": 189747,
+          "endtime": 190182,
+          "duration": 435,
+          "part": false
+        },
+        {
+          "text": "darlin'",
+          "timestamp": 190182,
+          "endtime": 191359,
+          "duration": 1177,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 191659,
+      "endtime": 195131,
+      "duration": 3472,
+      "structure": "Outro",
+      "text": [
+        {
+          "text": "I'm",
+          "timestamp": 191659,
+          "endtime": 191938,
+          "duration": 279,
+          "part": false
+        },
+        {
+          "text": "beggin',",
+          "timestamp": 191938,
+          "endtime": 192893,
+          "duration": 955,
+          "part": false
+        },
+        {
+          "text": "beggin'",
+          "timestamp": 193047,
+          "endtime": 193705,
+          "duration": 658,
+          "part": false
+        },
+        {
+          "text": "you",
+          "timestamp": 193705,
+          "endtime": 195131,
+          "duration": 1426,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 195280,
+      "endtime": 198696,
+      "duration": 3416,
+      "structure": "Outro",
+      "text": [
+        {
+          "text": "So",
+          "timestamp": 195280,
+          "endtime": 195529,
+          "duration": 249,
+          "part": false
+        },
+        {
+          "text": "put",
+          "timestamp": 195529,
+          "endtime": 195761,
+          "duration": 232,
+          "part": false
+        },
+        {
+          "text": "your",
+          "timestamp": 195761,
+          "endtime": 195963,
+          "duration": 202,
+          "part": false
+        },
+        {
+          "text": "loving",
+          "timestamp": 195963,
+          "endtime": 196308,
+          "duration": 345,
+          "part": false
+        },
+        {
+          "text": "hand",
+          "timestamp": 196308,
+          "endtime": 196921,
+          "duration": 613,
+          "part": false
+        },
+        {
+          "text": "out,",
+          "timestamp": 196921,
+          "endtime": 197349,
+          "duration": 428,
+          "part": false
+        },
+        {
+          "text": "baby",
+          "timestamp": 197349,
+          "endtime": 198696,
+          "duration": 1347,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 198878,
+      "endtime": 202246,
+      "duration": 3368,
+      "structure": "Outro",
+      "text": [
+        {
+          "text": "I'm",
+          "timestamp": 198878,
+          "endtime": 199143,
+          "duration": 265,
+          "part": false
+        },
+        {
+          "text": "beggin',",
+          "timestamp": 199143,
+          "endtime": 200099,
+          "duration": 956,
+          "part": false
+        },
+        {
+          "text": "beggin'",
+          "timestamp": 200227,
+          "endtime": 200982,
+          "duration": 755,
+          "part": false
+        },
+        {
+          "text": "you",
+          "timestamp": 200982,
+          "endtime": 202246,
+          "duration": 1264,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    },
+    {
+      "timestamp": 202393,
+      "endtime": 206071,
+      "duration": 3678,
+      "structure": "Outro",
+      "text": [
+        {
+          "text": "So",
+          "timestamp": 202393,
+          "endtime": 202642,
+          "duration": 249,
+          "part": false
+        },
+        {
+          "text": "put",
+          "timestamp": 202642,
+          "endtime": 203035,
+          "duration": 393,
+          "part": false
+        },
+        {
+          "text": "your",
+          "timestamp": 203035,
+          "endtime": 203362,
+          "duration": 327,
+          "part": false
+        },
+        {
+          "text": "loving",
+          "timestamp": 203362,
+          "endtime": 204254,
+          "duration": 892,
+          "part": false
+        },
+        {
+          "text": "hand",
+          "timestamp": 204254,
+          "endtime": 204748,
+          "duration": 494,
+          "part": false
+        },
+        {
+          "text": "out",
+          "timestamp": 204748,
+          "endtime": 206071,
+          "duration": 1323,
+          "part": false
+        }
+      ],
+      "background": false,
+      "backgroundText": [],
+      "oppositeTurn": false
+    }
+  ],
+  "lrc": "[00:00.167]Put your lovin' hand out, baby\n[00:11.809]'Cause I'm beggin'\n[00:25.114]I'm beggin', beggin' you\n[00:28.618]So put your lovin' hand out, baby\n[00:32.250]I'm beggin', beggin' you\n[00:35.782]So put your lovin' hand out, darlin'\n[00:39.511]Ridin' high, when I was king\n[00:42.945]I played it hard and fast, 'cause I had everything\n[00:46.572]I walked away, you warned me then\n[00:50.121]But easy come, and easy go, and it would end\n[00:52.940]So, any time I bleed, ya let me go\n[00:54.657]Yah, any time I feed, you get me, no\n[00:56.614]Any time I seek, you let me know\n[00:58.275]But I plan and see, just let me go\n[01:00.025]I'm on my knees when I'm beggin'\n[01:01.983]'Cause I don't want to lose you\n[01:04.961]Hey, yeah, ra-ta-ta-ta\n[01:08.065]'Cause I'm beggin', beggin' you\n[01:11.612]Uh, put your lovin' hand out, baby\n[01:15.281]I'm beggin', beggin' you\n[01:18.827]And put your lovin' hand out, darlin'\n[01:21.971]I need you to understand\n[01:25.437]Tried so hard to be your man\n[01:29.197]The kind of man you want in the end\n[01:31.994]Only then can I begin to live again\n[01:36.698]An empty shell, I used to be\n[01:40.224]The shadow of my life was hangin' over me\n[01:43.754]A broken man that I don't know\n[01:47.472]Won't even stand the devil's dance to win my soul\n[01:50.179]What we doin'? What we chasin'?\n[01:51.947]Why the bottom? Why the basement?\n[01:53.737]Why we got good shit, don't embrace it?\n[01:55.523]Why the feel for the need to replace me?\n[01:57.291]You're the wrong way track from the good\n[01:58.896]I want to paint a picture tellin' where we could be at\n[02:00.920]Like a heart in the best way should\n[02:02.472]You can give it away, ya' had it and you took the pay\n[02:04.539]But I keep walkin' on, keep openin' doors\n[02:06.737]Keep hopin' for, now the door is yours\n[02:08.513]Keep also home\n[02:09.565]'Cause I don't want to live in a broken home, girl, I'm beggin'\n[02:12.888]Mmm, yeah-yeah, yeah, I'm beggin', beggin' you\n[02:17.894]So put your lovin' hand out, baby\n[02:21.470]I'm beggin', beggin' you\n[02:25.059]So put your lovin' hand out, darlin'\n[02:28.118]I'm fightin' hard to hold my own\n[02:31.726]Just can't make it all alone\n[02:35.382]I'm holdin' on, I can't fall back\n[02:38.412]I'm just a calm 'bout to fade to black\n[02:43.071]I'm beggin', beggin' you\n[02:46.782]Put your loving hand out, baby\n[02:50.164]I'm beggin', beggin' you\n[02:53.682]So put your loving hand out, darlin'\n[02:57.306]I'm beggin', beggin' you\n[03:00.876]So put your lovin' hand out, baby\n[03:04.532]I'm beggin', beggin' you\n[03:08.041]So put your loving hand out, darlin'\n[03:11.659]I'm beggin', beggin' you\n[03:15.280]So put your loving hand out, baby\n[03:18.878]I'm beggin', beggin' you\n[03:22.393]So put your loving hand out",
+  "elrc": "[00:00.167]<00:00.167>Put <00:01.249>your <00:01.879>lovin' <00:03.260>hand <00:05.354>out, <00:07.406>ba<00:08.155>by<00:10.253>\n[00:11.809]<00:11.809>'Cause <00:12.193>I'm <00:13.114>beggin'<00:17.417>\n[00:25.114]<00:25.114>I'm <00:25.415>beggin', <00:26.549>beggin' <00:27.215>you<00:28.418>\n[00:28.618]<00:28.618>So <00:28.975>put <00:29.257>your <00:29.463>lovin' <00:29.892>hand <00:30.359>out, <00:30.791>baby<00:32.223>\n[00:32.250]<00:32.250>I'm <00:32.537>beggin', <00:33.687>beggin' <00:34.303>you<00:35.634>\n[00:35.782]<00:35.782>So <00:36.137>put <00:36.385>your <00:36.620>lovin' <00:37.055>hand <00:37.420>out, <00:37.919>darlin'<00:39.023>\n[00:39.511]<00:39.511>Ridin' <00:40.095>high, <00:41.189>when <00:41.422>I <00:41.706>was <00:41.973>king<00:42.493>\n[00:42.945]<00:42.945>I <00:43.128>played <00:43.515>it <00:43.711>hard <00:43.991>and <00:44.158>fast, <00:44.657>'cause <00:44.805>I <00:44.996>had <00:45.143>everything<00:46.025>\n[00:46.572]<00:46.572>I <00:46.768>walked <00:47.152>away, <00:48.334>you <00:48.467>warned <00:48.883>me <00:49.168>then<00:49.631>\n[00:50.121]<00:50.121>But <00:50.394>easy <00:50.927>come, <00:51.316>and <00:51.447>easy <00:51.810>go, <00:52.107>and <00:52.262>it <00:52.535>would <00:52.762>end<00:52.931>\n[00:52.940]<00:52.940>So, <00:53.207>any <00:53.427>time <00:53.582>I <00:53.778>bleed, <00:53.974>ya <00:54.075>let <00:54.254>me <00:54.354>go<00:54.657>\n[00:54.657]<00:54.657>Yah, <00:54.951>any <00:55.151>time <00:55.363>I <00:55.514>feed, <00:55.767>you <00:55.928>get <00:56.142>me, <00:56.261>no<00:56.432>\n[00:56.614]<00:56.614>Any <00:56.845>time <00:57.006>I <00:57.220>seek, <00:57.422>you <00:57.541>let <00:57.785>me <00:57.981>know<00:58.265>\n[00:58.275]<00:58.275>But <00:58.375>I <00:58.486>plan <00:58.712>and <00:58.879>see, <00:59.164>just <00:59.408>let <00:59.616>me <00:59.771>go<01:00.016>\n[01:00.025]<01:00.025>I'm <01:00.333>on <01:00.518>my <01:00.618>knees <01:00.887>when <01:01.018>I'm <01:01.232>beggin'<01:01.873>\n[01:01.983]<01:01.983>'Cause <01:02.190>I <01:02.357>don't <01:02.494>want <01:02.720>to <01:02.845>lose <01:03.100>you<01:04.594>\n[01:04.961]<01:04.961>Hey, <01:05.406>yeah, <01:06.655>ra-<01:06.951>ta-<01:07.196>ta-<01:07.486>ta<01:08.043>\n[01:08.065]<01:08.065>'Cause <01:08.222>I'm <01:08.438>beggin', <01:09.520>beggin' <01:10.104>you<01:11.355>\n[01:11.612]<01:11.612>Uh, <01:11.939>put <01:12.265>your <01:12.497>lovin' <01:12.706>hand <01:13.241>out, <01:13.729>baby<01:15.224>\n[01:15.281]<01:15.281>I'm <01:15.524>beggin', <01:16.666>beggin' <01:17.374>you<01:18.561>\n[01:18.827]<01:18.827>And <01:19.165>put <01:19.421>your <01:19.641>lovin' <01:19.944>hand <01:20.331>out, <01:20.807>darlin'<01:21.970>\n[01:21.971]<01:21.971>I <01:22.339>need <01:22.758>you <01:23.323>to <01:23.640>understand<01:24.906>\n[01:25.437]<01:25.437>Tried <01:26.025>so <01:26.346>hard <01:27.007>to <01:27.268>be <01:27.643>your <01:27.901>man<01:28.986>\n[01:29.197]<01:29.197>The <01:29.426>kind <01:29.666>of <01:29.879>man <01:30.492>you <01:30.802>want <01:31.015>in <01:31.252>the <01:31.466>end<01:31.987>\n[01:31.994]<01:31.994>Only <01:32.540>then <01:32.939>can <01:33.290>I <01:33.742>begin <01:34.170>to <01:34.402>live <01:34.884>again<01:36.010>\n[01:36.698]<01:36.698>An <01:36.798>empty <01:37.334>shell, <01:38.529>I <01:38.690>used <01:39.023>to <01:39.273>be<01:39.673>\n[01:40.224]<01:40.224>The <01:40.460>shadow <01:40.988>of <01:41.353>my <01:41.532>life <01:41.925>was <01:42.139>hangin' <01:42.457>over <01:42.885>me<01:43.310>\n[01:43.754]<01:43.754>A <01:43.988>broken <01:44.572>man <01:45.699>that <01:45.942>I <01:46.145>don't <01:46.360>know<01:46.938>\n[01:47.472]<01:47.472>Won't <01:47.639>even <01:48.204>stand <01:48.468>the <01:48.745>devil's <01:49.103>dance <01:49.351>to <01:49.607>win <01:49.809>my <01:49.958>soul<01:50.152>\n[01:50.179]<01:50.179>What <01:50.392>we <01:50.527>doin'? <01:51.003>What <01:51.241>we <01:51.391>chasin'?<01:51.811>\n[01:51.947]<01:51.947>Why <01:52.200>the <01:52.300>bottom? <01:52.815>Why <01:52.981>the <01:53.112>basement?<01:53.705>\n[01:53.737]<01:53.737>Why <01:53.897>we <01:54.016>got <01:54.236>good <01:54.402>shit, <01:54.658>don't <01:54.789>embrace <01:55.200>it?<01:55.393>\n[01:55.523]<01:55.523>Why <01:55.683>the <01:55.783>feel <01:56.004>for <01:56.147>the <01:56.266>need <01:56.480>to <01:56.593>replace <01:56.991>me?<01:57.170>\n[01:57.291]<01:57.291>You're <01:57.480>the <01:57.611>wrong <01:57.867>way <01:57.980>track <01:58.319>from <01:58.438>the <01:58.563>good<01:58.723>\n[01:58.896]<01:58.896>I <01:59.032>want <01:59.132>to <01:59.264>paint <01:59.383>a <01:59.508>picture <01:59.816>tellin' <02:00.015>where <02:00.230>we <02:00.391>could <02:00.567>be <02:00.751>at<02:00.914>\n[02:00.920]<02:00.920>Like <02:01.044>a <02:01.144>heart <02:01.365>in <02:01.465>the <02:01.597>best <02:01.835>way <02:02.032>should<02:02.336>\n[02:02.472]<02:02.472>You <02:02.572>can <02:02.672>give <02:02.772>it <02:02.872>away, <02:03.179>ya' <02:03.316>had <02:03.542>it <02:03.642>and <02:03.742>you <02:03.893>took <02:04.095>the <02:04.244>pay<02:04.500>\n[02:04.539]<02:04.539>But <02:04.693>I <02:04.919>keep <02:05.270>walkin' <02:05.609>on, <02:05.848>keep <02:06.061>openin' <02:06.501>doors<02:06.729>\n[02:06.737]<02:06.737>Keep <02:07.022>hopin' <02:07.337>for, <02:07.678>now <02:07.799>the <02:07.931>door <02:08.126>is <02:08.252>yours<02:08.417>\n[02:08.513]<02:08.513>Keep <02:08.726>also <02:09.089>home<02:09.365>\n[02:09.565]<02:09.565>'Cause <02:09.665>I <02:09.765>don't <02:09.865>want <02:09.965>to <02:10.082>live <02:10.320>in <02:10.420>a <02:10.546>broken <02:10.909>home, <02:11.164>girl, <02:11.331>I'm <02:11.474>beggin'<02:12.009>\n[02:12.888]<02:12.888>Mmm, <02:13.292>yeah-yeah, <02:14.047>yeah, <02:14.414>I'm <02:14.638>beggin', <02:15.709>beggin' <02:16.358>you<02:17.739>\n[02:17.894]<02:17.894>So <02:18.161>put <02:18.405>your <02:18.607>lovin' <02:19.006>hand <02:19.565>out, <02:20.005>baby<02:21.324>\n[02:21.470]<02:21.470>I'm <02:21.820>beggin', <02:22.823>beggin' <02:23.582>you<02:24.950>\n[02:25.059]<02:25.059>So <02:25.314>put <02:25.540>your <02:25.736>lovin' <02:26.212>hand <02:26.724>out, <02:27.152>darlin'<02:27.985>\n[02:28.118]<02:28.118>I'm <02:28.409>fightin' <02:28.938>hard <02:29.557>to <02:29.902>hold <02:30.366>my <02:30.574>own<02:31.156>\n[02:31.726]<02:31.726>Just <02:32.250>can't <02:32.629>make <02:32.921>it <02:33.529>all <02:33.902>alone<02:35.158>\n[02:35.382]<02:35.382>I'm <02:35.655>holdin' <02:36.154>on, <02:36.839>I <02:37.053>can't <02:37.511>fall <02:37.755>back<02:38.350>\n[02:38.412]<02:38.412>I'm <02:38.812>just <02:39.303>a <02:39.553>calm <02:40.146>'bout <02:40.373>to <02:40.505>fade <02:41.041>to <02:41.219>black<02:42.318>\n[02:43.071]<02:43.071>I'm <02:43.278>beggin', <02:44.357>beggin' <02:45.152>you<02:46.343>\n[02:46.782]<02:46.782>Put <02:47.109>your <02:47.287>loving <02:47.906>hand <02:48.443>out, <02:48.645>baby<02:50.016>\n[02:50.164]<02:50.164>I'm <02:50.407>beggin', <02:51.483>beggin' <02:52.245>you<02:53.500>\n[02:53.682]<02:53.682>So <02:54.003>put <02:54.306>your <02:54.520>loving <02:55.075>hand <02:55.587>out, <02:55.873>darlin'<02:57.189>\n[02:57.306]<02:57.306>I'm <02:57.537>beggin', <02:58.661>beggin' <02:59.393>you<03:00.718>\n[03:00.876]<03:00.876>So <03:01.214>put <03:01.446>your <03:01.642>lovin' <03:02.071>hand <03:02.588>out, <03:03.035>baby<03:04.299>\n[03:04.532]<03:04.532>I'm <03:04.900>beggin', <03:05.846>beggin' <03:06.542>you<03:07.952>\n[03:08.041]<03:08.041>So <03:08.355>put <03:08.575>your <03:08.796>loving <03:09.129>hand <03:09.747>out, <03:10.182>darlin'<03:11.359>\n[03:11.659]<03:11.659>I'm <03:11.938>beggin', <03:13.047>beggin' <03:13.705>you<03:15.131>\n[03:15.280]<03:15.280>So <03:15.529>put <03:15.761>your <03:15.963>loving <03:16.308>hand <03:16.921>out, <03:17.349>baby<03:18.696>\n[03:18.878]<03:18.878>I'm <03:19.143>beggin', <03:20.227>beggin' <03:20.982>you<03:22.246>\n[03:22.393]<03:22.393>So <03:22.642>put <03:23.035>your <03:23.362>loving <03:24.254>hand <03:24.748>out<03:26.071>",
+  "elrcMultiPerson": "[00:00.167]v1: <00:00.167>Put <00:01.249>your <00:01.879>lovin' <00:03.260>hand <00:05.354>out, <00:07.406>ba<00:08.155>by<00:10.253>\n[00:11.809]v1: <00:11.809>'Cause <00:12.193>I'm <00:13.114>beggin'<00:17.417>\n[00:25.114]v1: <00:25.114>I'm <00:25.415>beggin', <00:26.549>beggin' <00:27.215>you<00:28.418>\n[00:28.618]v1: <00:28.618>So <00:28.975>put <00:29.257>your <00:29.463>lovin' <00:29.892>hand <00:30.359>out, <00:30.791>baby<00:32.223>\n[00:32.250]v1: <00:32.250>I'm <00:32.537>beggin', <00:33.687>beggin' <00:34.303>you<00:35.634>\n[00:35.782]v1: <00:35.782>So <00:36.137>put <00:36.385>your <00:36.620>lovin' <00:37.055>hand <00:37.420>out, <00:37.919>darlin'<00:39.023>\n[00:39.511]v1: <00:39.511>Ridin' <00:40.095>high, <00:41.189>when <00:41.422>I <00:41.706>was <00:41.973>king<00:42.493>\n[00:42.945]v1: <00:42.945>I <00:43.128>played <00:43.515>it <00:43.711>hard <00:43.991>and <00:44.158>fast, <00:44.657>'cause <00:44.805>I <00:44.996>had <00:45.143>everything<00:46.025>\n[00:46.572]v1: <00:46.572>I <00:46.768>walked <00:47.152>away, <00:48.334>you <00:48.467>warned <00:48.883>me <00:49.168>then<00:49.631>\n[00:50.121]v1: <00:50.121>But <00:50.394>easy <00:50.927>come, <00:51.316>and <00:51.447>easy <00:51.810>go, <00:52.107>and <00:52.262>it <00:52.535>would <00:52.762>end<00:52.931>\n[00:52.940]v1: <00:52.940>So, <00:53.207>any <00:53.427>time <00:53.582>I <00:53.778>bleed, <00:53.974>ya <00:54.075>let <00:54.254>me <00:54.354>go<00:54.657>\n[00:54.657]v1: <00:54.657>Yah, <00:54.951>any <00:55.151>time <00:55.363>I <00:55.514>feed, <00:55.767>you <00:55.928>get <00:56.142>me, <00:56.261>no<00:56.432>\n[00:56.614]v1: <00:56.614>Any <00:56.845>time <00:57.006>I <00:57.220>seek, <00:57.422>you <00:57.541>let <00:57.785>me <00:57.981>know<00:58.265>\n[00:58.275]v1: <00:58.275>But <00:58.375>I <00:58.486>plan <00:58.712>and <00:58.879>see, <00:59.164>just <00:59.408>let <00:59.616>me <00:59.771>go<01:00.016>\n[01:00.025]v1: <01:00.025>I'm <01:00.333>on <01:00.518>my <01:00.618>knees <01:00.887>when <01:01.018>I'm <01:01.232>beggin'<01:01.873>\n[01:01.983]v1: <01:01.983>'Cause <01:02.190>I <01:02.357>don't <01:02.494>want <01:02.720>to <01:02.845>lose <01:03.100>you<01:04.594>\n[01:04.961]v1: <01:04.961>Hey, <01:05.406>yeah, <01:06.655>ra-<01:06.951>ta-<01:07.196>ta-<01:07.486>ta<01:08.043>\n[01:08.065]v1: <01:08.065>'Cause <01:08.222>I'm <01:08.438>beggin', <01:09.520>beggin' <01:10.104>you<01:11.355>\n[01:11.612]v1: <01:11.612>Uh, <01:11.939>put <01:12.265>your <01:12.497>lovin' <01:12.706>hand <01:13.241>out, <01:13.729>baby<01:15.224>\n[01:15.281]v1: <01:15.281>I'm <01:15.524>beggin', <01:16.666>beggin' <01:17.374>you<01:18.561>\n[01:18.827]v1: <01:18.827>And <01:19.165>put <01:19.421>your <01:19.641>lovin' <01:19.944>hand <01:20.331>out, <01:20.807>darlin'<01:21.970>\n[01:21.971]v1: <01:21.971>I <01:22.339>need <01:22.758>you <01:23.323>to <01:23.640>understand<01:24.906>\n[01:25.437]v1: <01:25.437>Tried <01:26.025>so <01:26.346>hard <01:27.007>to <01:27.268>be <01:27.643>your <01:27.901>man<01:28.986>\n[01:29.197]v1: <01:29.197>The <01:29.426>kind <01:29.666>of <01:29.879>man <01:30.492>you <01:30.802>want <01:31.015>in <01:31.252>the <01:31.466>end<01:31.987>\n[01:31.994]v1: <01:31.994>Only <01:32.540>then <01:32.939>can <01:33.290>I <01:33.742>begin <01:34.170>to <01:34.402>live <01:34.884>again<01:36.010>\n[01:36.698]v1: <01:36.698>An <01:36.798>empty <01:37.334>shell, <01:38.529>I <01:38.690>used <01:39.023>to <01:39.273>be<01:39.673>\n[01:40.224]v1: <01:40.224>The <01:40.460>shadow <01:40.988>of <01:41.353>my <01:41.532>life <01:41.925>was <01:42.139>hangin' <01:42.457>over <01:42.885>me<01:43.310>\n[01:43.754]v1: <01:43.754>A <01:43.988>broken <01:44.572>man <01:45.699>that <01:45.942>I <01:46.145>don't <01:46.360>know<01:46.938>\n[01:47.472]v1: <01:47.472>Won't <01:47.639>even <01:48.204>stand <01:48.468>the <01:48.745>devil's <01:49.103>dance <01:49.351>to <01:49.607>win <01:49.809>my <01:49.958>soul<01:50.152>\n[01:50.179]v1: <01:50.179>What <01:50.392>we <01:50.527>doin'? <01:51.003>What <01:51.241>we <01:51.391>chasin'?<01:51.811>\n[01:51.947]v1: <01:51.947>Why <01:52.200>the <01:52.300>bottom? <01:52.815>Why <01:52.981>the <01:53.112>basement?<01:53.705>\n[01:53.737]v1: <01:53.737>Why <01:53.897>we <01:54.016>got <01:54.236>good <01:54.402>shit, <01:54.658>don't <01:54.789>embrace <01:55.200>it?<01:55.393>\n[01:55.523]v1: <01:55.523>Why <01:55.683>the <01:55.783>feel <01:56.004>for <01:56.147>the <01:56.266>need <01:56.480>to <01:56.593>replace <01:56.991>me?<01:57.170>\n[01:57.291]v1: <01:57.291>You're <01:57.480>the <01:57.611>wrong <01:57.867>way <01:57.980>track <01:58.319>from <01:58.438>the <01:58.563>good<01:58.723>\n[01:58.896]v1: <01:58.896>I <01:59.032>want <01:59.132>to <01:59.264>paint <01:59.383>a <01:59.508>picture <01:59.816>tellin' <02:00.015>where <02:00.230>we <02:00.391>could <02:00.567>be <02:00.751>at<02:00.914>\n[02:00.920]v1: <02:00.920>Like <02:01.044>a <02:01.144>heart <02:01.365>in <02:01.465>the <02:01.597>best <02:01.835>way <02:02.032>should<02:02.336>\n[02:02.472]v1: <02:02.472>You <02:02.572>can <02:02.672>give <02:02.772>it <02:02.872>away, <02:03.179>ya' <02:03.316>had <02:03.542>it <02:03.642>and <02:03.742>you <02:03.893>took <02:04.095>the <02:04.244>pay<02:04.500>\n[02:04.539]v1: <02:04.539>But <02:04.693>I <02:04.919>keep <02:05.270>walkin' <02:05.609>on, <02:05.848>keep <02:06.061>openin' <02:06.501>doors<02:06.729>\n[02:06.737]v1: <02:06.737>Keep <02:07.022>hopin' <02:07.337>for, <02:07.678>now <02:07.799>the <02:07.931>door <02:08.126>is <02:08.252>yours<02:08.417>\n[02:08.513]v1: <02:08.513>Keep <02:08.726>also <02:09.089>home<02:09.365>\n[02:09.565]v1: <02:09.565>'Cause <02:09.665>I <02:09.765>don't <02:09.865>want <02:09.965>to <02:10.082>live <02:10.320>in <02:10.420>a <02:10.546>broken <02:10.909>home, <02:11.164>girl, <02:11.331>I'm <02:11.474>beggin'<02:12.009>\n[02:12.888]v1: <02:12.888>Mmm, <02:13.292>yeah-yeah, <02:14.047>yeah, <02:14.414>I'm <02:14.638>beggin', <02:15.709>beggin' <02:16.358>you<02:17.739>\n[02:17.894]v1: <02:17.894>So <02:18.161>put <02:18.405>your <02:18.607>lovin' <02:19.006>hand <02:19.565>out, <02:20.005>baby<02:21.324>\n[02:21.470]v1: <02:21.470>I'm <02:21.820>beggin', <02:22.823>beggin' <02:23.582>you<02:24.950>\n[02:25.059]v1: <02:25.059>So <02:25.314>put <02:25.540>your <02:25.736>lovin' <02:26.212>hand <02:26.724>out, <02:27.152>darlin'<02:27.985>\n[02:28.118]v1: <02:28.118>I'm <02:28.409>fightin' <02:28.938>hard <02:29.557>to <02:29.902>hold <02:30.366>my <02:30.574>own<02:31.156>\n[02:31.726]v1: <02:31.726>Just <02:32.250>can't <02:32.629>make <02:32.921>it <02:33.529>all <02:33.902>alone<02:35.158>\n[02:35.382]v1: <02:35.382>I'm <02:35.655>holdin' <02:36.154>on, <02:36.839>I <02:37.053>can't <02:37.511>fall <02:37.755>back<02:38.350>\n[02:38.412]v1: <02:38.412>I'm <02:38.812>just <02:39.303>a <02:39.553>calm <02:40.146>'bout <02:40.373>to <02:40.505>fade <02:41.041>to <02:41.219>black<02:42.318>\n[02:43.071]v1: <02:43.071>I'm <02:43.278>beggin', <02:44.357>beggin' <02:45.152>you<02:46.343>\n[02:46.782]v1: <02:46.782>Put <02:47.109>your <02:47.287>loving <02:47.906>hand <02:48.443>out, <02:48.645>baby<02:50.016>\n[02:50.164]v1: <02:50.164>I'm <02:50.407>beggin', <02:51.483>beggin' <02:52.245>you<02:53.500>\n[02:53.682]v1: <02:53.682>So <02:54.003>put <02:54.306>your <02:54.520>loving <02:55.075>hand <02:55.587>out, <02:55.873>darlin'<02:57.189>\n[02:57.306]v1: <02:57.306>I'm <02:57.537>beggin', <02:58.661>beggin' <02:59.393>you<03:00.718>\n[03:00.876]v1: <03:00.876>So <03:01.214>put <03:01.446>your <03:01.642>lovin' <03:02.071>hand <03:02.588>out, <03:03.035>baby<03:04.299>\n[03:04.532]v1: <03:04.532>I'm <03:04.900>beggin', <03:05.846>beggin' <03:06.542>you<03:07.952>\n[03:08.041]v1: <03:08.041>So <03:08.355>put <03:08.575>your <03:08.796>loving <03:09.129>hand <03:09.747>out, <03:10.182>darlin'<03:11.359>\n[03:11.659]v1: <03:11.659>I'm <03:11.938>beggin', <03:13.047>beggin' <03:13.705>you<03:15.131>\n[03:15.280]v1: <03:15.280>So <03:15.529>put <03:15.761>your <03:15.963>loving <03:16.308>hand <03:16.921>out, <03:17.349>baby<03:18.696>\n[03:18.878]v1: <03:18.878>I'm <03:19.143>beggin', <03:20.227>beggin' <03:20.982>you<03:22.246>\n[03:22.393]v1: <03:22.393>So <03:22.642>put <03:23.035>your <03:23.362>loving <03:24.254>hand <03:24.748>out<03:26.071>",
+  "plain": "[Intro]\nPut your lovin' hand out, baby\n'Cause I'm beggin'\n\n[Chorus]\nI'm beggin', beggin' you\nSo put your lovin' hand out, baby\nI'm beggin', beggin' you\nSo put your lovin' hand out, darlin'\n\n[Verse]\nRidin' high, when I was king\nI played it hard and fast, 'cause I had everything\nI walked away, you warned me then\nBut easy come, and easy go, and it would end\n\n[PreChorus]\nSo, any time I bleed, ya let me go\nYah, any time I feed, you get me, no\nAny time I seek, you let me know\nBut I plan and see, just let me go\nI'm on my knees when I'm beggin'\n'Cause I don't want to lose you\nHey, yeah, ra-ta-ta-ta\n\n[Chorus]\n'Cause I'm beggin', beggin' you\nUh, put your lovin' hand out, baby\nI'm beggin', beggin' you\nAnd put your lovin' hand out, darlin'\n\n[Verse]\nI need you to understand\nTried so hard to be your man\nThe kind of man you want in the end\nOnly then can I begin to live again\nAn empty shell, I used to be\nThe shadow of my life was hangin' over me\nA broken man that I don't know\nWon't even stand the devil's dance to win my soul\n\n[Bridge]\nWhat we doin'? What we chasin'?\nWhy the bottom? Why the basement?\nWhy we got good shit, don't embrace it?\nWhy the feel for the need to replace me?\nYou're the wrong way track from the good\nI want to paint a picture tellin' where we could be at\nLike a heart in the best way should\nYou can give it away, ya' had it and you took the pay\nBut I keep walkin' on, keep openin' doors\nKeep hopin' for, now the door is yours\nKeep also home\n'Cause I don't want to live in a broken home, girl, I'm beggin'\n\n[Chorus]\nMmm, yeah-yeah, yeah, I'm beggin', beggin' you\nSo put your lovin' hand out, baby\nI'm beggin', beggin' you\nSo put your lovin' hand out, darlin'\n\n[Verse]\nI'm fightin' hard to hold my own\nJust can't make it all alone\nI'm holdin' on, I can't fall back\nI'm just a calm 'bout to fade to black\n\n[Chorus]\nI'm beggin', beggin' you\nPut your loving hand out, baby\nI'm beggin', beggin' you\nSo put your loving hand out, darlin'\nI'm beggin', beggin' you\nSo put your lovin' hand out, baby\nI'm beggin', beggin' you\nSo put your loving hand out, darlin'\n\n[Outro]\nI'm beggin', beggin' you\nSo put your loving hand out, baby\nI'm beggin', beggin' you\nSo put your loving hand out",
+  "ttmlContent": "<?xml version='1.0' encoding='utf-8'?>\n<tt xmlns=\"http://www.w3.org/ns/ttml\" xmlns:itunes=\"http://music.apple.com/lyric-ttml-internal\" xmlns:ttm=\"http://www.w3.org/ns/ttml#metadata\" itunes:timing=\"Word\" xml:lang=\"en\">\n  <head>\n    <metadata>\n      <ttm:agent type=\"person\" xml:id=\"v1\">\n        <ttm:name type=\"full\">Måneskin</ttm:name>\n      </ttm:agent>\n      <iTunesMetadata xmlns=\"http://music.apple.com/lyric-ttml-internal\" leadingSilence=\"0.120\">\n        <translations/>\n        <songwriters>\n          <songwriter>Bob Gaudio</songwriter>\n          <songwriter>Peggy Farina</songwriter>\n        </songwriters>\n      </iTunesMetadata>\n    </metadata>\n  </head>\n  <body dur=\"3:31.560\">\n    <div begin=\"0.167\" end=\"17.417\" itunes:songPart=\"Intro\">\n      <p begin=\"0.167\" end=\"10.253\" itunes:key=\"L1\" ttm:agent=\"v1\"><span begin=\"0.167\" end=\"1.249\">Put</span> <span begin=\"1.249\" end=\"1.879\">your</span> <span begin=\"1.879\" end=\"3.260\">lovin'</span> <span begin=\"3.260\" end=\"5.354\">hand</span> <span begin=\"5.354\" end=\"7.406\">out,</span> <span begin=\"7.406\" end=\"8.155\">ba</span><span begin=\"8.155\" end=\"10.253\">by</span></p>\n      <p begin=\"11.809\" end=\"17.417\" itunes:key=\"L2\" ttm:agent=\"v1\"><span begin=\"11.809\" end=\"12.193\">'Cause</span> <span begin=\"12.193\" end=\"13.114\">I'm</span> <span begin=\"13.114\" end=\"17.417\">beggin'</span></p>\n    </div>\n    <div begin=\"25.114\" end=\"39.023\" itunes:songPart=\"Chorus\">\n      <p begin=\"25.114\" end=\"28.418\" itunes:key=\"L3\" ttm:agent=\"v1\"><span begin=\"25.114\" end=\"25.415\">I'm</span> <span begin=\"25.415\" end=\"26.469\">beggin',</span> <span begin=\"26.549\" end=\"27.215\">beggin'</span> <span begin=\"27.215\" end=\"28.418\">you</span></p>\n      <p begin=\"28.618\" end=\"32.223\" itunes:key=\"L4\" ttm:agent=\"v1\"><span begin=\"28.618\" end=\"28.975\">So</span> <span begin=\"28.975\" end=\"29.257\">put</span> <span begin=\"29.257\" end=\"29.463\">your</span> <span begin=\"29.463\" end=\"29.892\">lovin'</span> <span begin=\"29.892\" end=\"30.359\">hand</span> <span begin=\"30.359\" end=\"30.791\">out,</span> <span begin=\"30.791\" end=\"32.223\">baby</span></p>\n      <p begin=\"32.250\" end=\"35.634\" itunes:key=\"L5\" ttm:agent=\"v1\"><span begin=\"32.250\" end=\"32.537\">I'm</span> <span begin=\"32.537\" end=\"33.509\">beggin',</span> <span begin=\"33.687\" end=\"34.303\">beggin'</span> <span begin=\"34.303\" end=\"35.634\">you</span></p>\n      <p begin=\"35.782\" end=\"39.023\" itunes:key=\"L6\" ttm:agent=\"v1\"><span begin=\"35.782\" end=\"36.137\">So</span> <span begin=\"36.137\" end=\"36.385\">put</span> <span begin=\"36.385\" end=\"36.620\">your</span> <span begin=\"36.620\" end=\"37.055\">lovin'</span> <span begin=\"37.055\" end=\"37.420\">hand</span> <span begin=\"37.420\" end=\"37.919\">out,</span> <span begin=\"37.919\" end=\"39.023\">darlin'</span></p>\n    </div>\n    <div begin=\"39.511\" end=\"52.931\" itunes:songPart=\"Verse\">\n      <p begin=\"39.511\" end=\"42.493\" itunes:key=\"L7\" ttm:agent=\"v1\"><span begin=\"39.511\" end=\"40.095\">Ridin'</span> <span begin=\"40.095\" end=\"40.646\">high,</span> <span begin=\"41.189\" end=\"41.422\">when</span> <span begin=\"41.422\" end=\"41.706\">I</span> <span begin=\"41.706\" end=\"41.973\">was</span> <span begin=\"41.973\" end=\"42.493\">king</span></p>\n      <p begin=\"42.945\" end=\"46.025\" itunes:key=\"L8\" ttm:agent=\"v1\"><span begin=\"42.945\" end=\"43.128\">I</span> <span begin=\"43.128\" end=\"43.515\">played</span> <span begin=\"43.515\" end=\"43.711\">it</span> <span begin=\"43.711\" end=\"43.991\">hard</span> <span begin=\"43.991\" end=\"44.158\">and</span> <span begin=\"44.158\" end=\"44.657\">fast,</span> <span begin=\"44.657\" end=\"44.805\">'cause</span> <span begin=\"44.805\" end=\"44.996\">I</span> <span begin=\"44.996\" end=\"45.143\">had</span> <span begin=\"45.143\" end=\"46.025\">everything</span></p>\n      <p begin=\"46.572\" end=\"49.631\" itunes:key=\"L9\" ttm:agent=\"v1\"><span begin=\"46.572\" end=\"46.768\">I</span> <span begin=\"46.768\" end=\"47.152\">walked</span> <span begin=\"47.152\" end=\"47.778\">away,</span> <span begin=\"48.334\" end=\"48.467\">you</span> <span begin=\"48.467\" end=\"48.883\">warned</span> <span begin=\"48.883\" end=\"49.168\">me</span> <span begin=\"49.168\" end=\"49.631\">then</span></p>\n      <p begin=\"50.121\" end=\"52.931\" itunes:key=\"L10\" ttm:agent=\"v1\"><span begin=\"50.121\" end=\"50.394\">But</span> <span begin=\"50.394\" end=\"50.927\">easy</span> <span begin=\"50.927\" end=\"51.316\">come,</span> <span begin=\"51.316\" end=\"51.447\">and</span> <span begin=\"51.447\" end=\"51.810\">easy</span> <span begin=\"51.810\" end=\"52.107\">go,</span> <span begin=\"52.107\" end=\"52.262\">and</span> <span begin=\"52.262\" end=\"52.535\">it</span> <span begin=\"52.535\" end=\"52.762\">would</span> <span begin=\"52.762\" end=\"52.931\">end</span></p>\n    </div>\n    <div begin=\"52.940\" end=\"1:08.043\" itunes:songPart=\"PreChorus\">\n      <p begin=\"52.940\" end=\"54.657\" itunes:key=\"L11\" ttm:agent=\"v1\"><span begin=\"52.940\" end=\"53.207\">So,</span> <span begin=\"53.207\" end=\"53.427\">any</span> <span begin=\"53.427\" end=\"53.582\">time</span> <span begin=\"53.582\" end=\"53.778\">I</span> <span begin=\"53.778\" end=\"53.974\">bleed,</span> <span begin=\"53.974\" end=\"54.075\">ya</span> <span begin=\"54.075\" end=\"54.254\">let</span> <span begin=\"54.254\" end=\"54.354\">me</span> <span begin=\"54.354\" end=\"54.657\">go</span></p>\n      <p begin=\"54.657\" end=\"56.432\" itunes:key=\"L12\" ttm:agent=\"v1\"><span begin=\"54.657\" end=\"54.951\">Yah,</span> <span begin=\"54.951\" end=\"55.151\">any</span> <span begin=\"55.151\" end=\"55.363\">time</span> <span begin=\"55.363\" end=\"55.514\">I</span> <span begin=\"55.514\" end=\"55.767\">feed,</span> <span begin=\"55.767\" end=\"55.928\">you</span> <span begin=\"55.928\" end=\"56.142\">get</span> <span begin=\"56.142\" end=\"56.261\">me,</span> <span begin=\"56.261\" end=\"56.432\">no</span></p>\n      <p begin=\"56.614\" end=\"58.265\" itunes:key=\"L13\" ttm:agent=\"v1\"><span begin=\"56.614\" end=\"56.845\">Any</span> <span begin=\"56.845\" end=\"57.006\">time</span> <span begin=\"57.006\" end=\"57.220\">I</span> <span begin=\"57.220\" end=\"57.422\">seek,</span> <span begin=\"57.422\" end=\"57.541\">you</span> <span begin=\"57.541\" end=\"57.785\">let</span> <span begin=\"57.785\" end=\"57.981\">me</span> <span begin=\"57.981\" end=\"58.265\">know</span></p>\n      <p begin=\"58.275\" end=\"1:00.016\" itunes:key=\"L14\" ttm:agent=\"v1\"><span begin=\"58.275\" end=\"58.375\">But</span> <span begin=\"58.375\" end=\"58.486\">I</span> <span begin=\"58.486\" end=\"58.712\">plan</span> <span begin=\"58.712\" end=\"58.879\">and</span> <span begin=\"58.879\" end=\"59.164\">see,</span> <span begin=\"59.164\" end=\"59.408\">just</span> <span begin=\"59.408\" end=\"59.616\">let</span> <span begin=\"59.616\" end=\"59.771\">me</span> <span begin=\"59.771\" end=\"1:00.016\">go</span></p>\n      <p begin=\"1:00.025\" end=\"1:01.873\" itunes:key=\"L15\" ttm:agent=\"v1\"><span begin=\"1:00.025\" end=\"1:00.333\">I'm</span> <span begin=\"1:00.333\" end=\"1:00.518\">on</span> <span begin=\"1:00.518\" end=\"1:00.618\">my</span> <span begin=\"1:00.618\" end=\"1:00.887\">knees</span> <span begin=\"1:00.887\" end=\"1:01.018\">when</span> <span begin=\"1:01.018\" end=\"1:01.232\">I'm</span> <span begin=\"1:01.232\" end=\"1:01.873\">beggin'</span></p>\n      <p begin=\"1:01.983\" end=\"1:04.594\" itunes:key=\"L16\" ttm:agent=\"v1\"><span begin=\"1:01.983\" end=\"1:02.190\">'Cause</span> <span begin=\"1:02.190\" end=\"1:02.357\">I</span> <span begin=\"1:02.357\" end=\"1:02.494\">don't</span> <span begin=\"1:02.494\" end=\"1:02.720\">want</span> <span begin=\"1:02.720\" end=\"1:02.845\">to</span> <span begin=\"1:02.845\" end=\"1:03.100\">lose</span> <span begin=\"1:03.100\" end=\"1:04.594\">you</span></p>\n      <p begin=\"1:04.961\" end=\"1:08.043\" itunes:key=\"L17\" ttm:agent=\"v1\"><span begin=\"1:04.961\" end=\"1:05.406\">Hey,</span> <span begin=\"1:05.406\" end=\"1:06.655\">yeah,</span> <span begin=\"1:06.655\" end=\"1:06.951\">ra-</span><span begin=\"1:06.951\" end=\"1:07.196\">ta-</span><span begin=\"1:07.196\" end=\"1:07.486\">ta-</span><span begin=\"1:07.486\" end=\"1:08.043\">ta</span></p>\n    </div>\n    <div begin=\"1:08.065\" end=\"1:21.970\" itunes:songPart=\"Chorus\">\n      <p begin=\"1:08.065\" end=\"1:11.355\" itunes:key=\"L18\" ttm:agent=\"v1\"><span begin=\"1:08.065\" end=\"1:08.222\">'Cause</span> <span begin=\"1:08.222\" end=\"1:08.438\">I'm</span> <span begin=\"1:08.438\" end=\"1:09.359\">beggin',</span> <span begin=\"1:09.520\" end=\"1:10.104\">beggin'</span> <span begin=\"1:10.104\" end=\"1:11.355\">you</span></p>\n      <p begin=\"1:11.612\" end=\"1:15.224\" itunes:key=\"L19\" ttm:agent=\"v1\"><span begin=\"1:11.612\" end=\"1:11.939\">Uh,</span> <span begin=\"1:11.939\" end=\"1:12.265\">put</span> <span begin=\"1:12.265\" end=\"1:12.497\">your</span> <span begin=\"1:12.497\" end=\"1:12.706\">lovin'</span> <span begin=\"1:12.706\" end=\"1:13.241\">hand</span> <span begin=\"1:13.241\" end=\"1:13.729\">out,</span> <span begin=\"1:13.729\" end=\"1:15.224\">baby</span></p>\n      <p begin=\"1:15.281\" end=\"1:18.561\" itunes:key=\"L20\" ttm:agent=\"v1\"><span begin=\"1:15.281\" end=\"1:15.524\">I'm</span> <span begin=\"1:15.524\" end=\"1:16.593\">beggin',</span> <span begin=\"1:16.666\" end=\"1:17.374\">beggin'</span> <span begin=\"1:17.374\" end=\"1:18.561\">you</span></p>\n      <p begin=\"1:18.827\" end=\"1:21.970\" itunes:key=\"L21\" ttm:agent=\"v1\"><span begin=\"1:18.827\" end=\"1:19.165\">And</span> <span begin=\"1:19.165\" end=\"1:19.421\">put</span> <span begin=\"1:19.421\" end=\"1:19.641\">your</span> <span begin=\"1:19.641\" end=\"1:19.944\">lovin'</span> <span begin=\"1:19.944\" end=\"1:20.331\">hand</span> <span begin=\"1:20.331\" end=\"1:20.807\">out,</span> <span begin=\"1:20.807\" end=\"1:21.970\">darlin'</span></p>\n    </div>\n    <div begin=\"1:21.971\" end=\"1:36.010\" itunes:songPart=\"Verse\">\n      <p begin=\"1:21.971\" end=\"1:24.906\" itunes:key=\"L22\" ttm:agent=\"v1\"><span begin=\"1:21.971\" end=\"1:22.339\">I</span> <span begin=\"1:22.339\" end=\"1:22.758\">need</span> <span begin=\"1:22.758\" end=\"1:23.120\">you</span> <span begin=\"1:23.323\" end=\"1:23.640\">to</span> <span begin=\"1:23.640\" end=\"1:24.906\">understand</span></p>\n      <p begin=\"1:25.437\" end=\"1:28.986\" itunes:key=\"L23\" ttm:agent=\"v1\"><span begin=\"1:25.437\" end=\"1:26.025\">Tried</span> <span begin=\"1:26.025\" end=\"1:26.346\">so</span> <span begin=\"1:26.346\" end=\"1:27.007\">hard</span> <span begin=\"1:27.007\" end=\"1:27.268\">to</span> <span begin=\"1:27.268\" end=\"1:27.643\">be</span> <span begin=\"1:27.643\" end=\"1:27.901\">your</span> <span begin=\"1:27.901\" end=\"1:28.986\">man</span></p>\n      <p begin=\"1:29.197\" end=\"1:31.987\" itunes:key=\"L24\" ttm:agent=\"v1\"><span begin=\"1:29.197\" end=\"1:29.426\">The</span> <span begin=\"1:29.426\" end=\"1:29.666\">kind</span> <span begin=\"1:29.666\" end=\"1:29.879\">of</span> <span begin=\"1:29.879\" end=\"1:30.492\">man</span> <span begin=\"1:30.492\" end=\"1:30.802\">you</span> <span begin=\"1:30.802\" end=\"1:31.015\">want</span> <span begin=\"1:31.015\" end=\"1:31.252\">in</span> <span begin=\"1:31.252\" end=\"1:31.466\">the</span> <span begin=\"1:31.466\" end=\"1:31.987\">end</span></p>\n      <p begin=\"1:31.994\" end=\"1:36.010\" itunes:key=\"L25\" ttm:agent=\"v1\"><span begin=\"1:31.994\" end=\"1:32.540\">Only</span> <span begin=\"1:32.540\" end=\"1:32.939\">then</span> <span begin=\"1:32.939\" end=\"1:33.290\">can</span> <span begin=\"1:33.290\" end=\"1:33.742\">I</span> <span begin=\"1:33.742\" end=\"1:34.170\">begin</span> <span begin=\"1:34.170\" end=\"1:34.402\">to</span> <span begin=\"1:34.402\" end=\"1:34.884\">live</span> <span begin=\"1:34.884\" end=\"1:36.010\">again</span></p>\n    </div>\n    <div begin=\"1:36.698\" end=\"1:50.152\" itunes:songPart=\"Verse\">\n      <p begin=\"1:36.698\" end=\"1:39.673\" itunes:key=\"L26\" ttm:agent=\"v1\"><span begin=\"1:36.698\" end=\"1:36.798\">An</span> <span begin=\"1:36.798\" end=\"1:37.334\">empty</span> <span begin=\"1:37.334\" end=\"1:38.073\">shell,</span> <span begin=\"1:38.529\" end=\"1:38.690\">I</span> <span begin=\"1:38.690\" end=\"1:39.023\">used</span> <span begin=\"1:39.023\" end=\"1:39.273\">to</span> <span begin=\"1:39.273\" end=\"1:39.673\">be</span></p>\n      <p begin=\"1:40.224\" end=\"1:43.310\" itunes:key=\"L27\" ttm:agent=\"v1\"><span begin=\"1:40.224\" end=\"1:40.460\">The</span> <span begin=\"1:40.460\" end=\"1:40.988\">shadow</span> <span begin=\"1:40.988\" end=\"1:41.353\">of</span> <span begin=\"1:41.353\" end=\"1:41.532\">my</span> <span begin=\"1:41.532\" end=\"1:41.925\">life</span> <span begin=\"1:41.925\" end=\"1:42.139\">was</span> <span begin=\"1:42.139\" end=\"1:42.457\">hangin'</span> <span begin=\"1:42.457\" end=\"1:42.885\">over</span> <span begin=\"1:42.885\" end=\"1:43.310\">me</span></p>\n      <p begin=\"1:43.754\" end=\"1:46.938\" itunes:key=\"L28\" ttm:agent=\"v1\"><span begin=\"1:43.754\" end=\"1:43.988\">A</span> <span begin=\"1:43.988\" end=\"1:44.572\">broken</span> <span begin=\"1:44.572\" end=\"1:45.299\">man</span> <span begin=\"1:45.699\" end=\"1:45.942\">that</span> <span begin=\"1:45.942\" end=\"1:46.145\">I</span> <span begin=\"1:46.145\" end=\"1:46.360\">don't</span> <span begin=\"1:46.360\" end=\"1:46.938\">know</span></p>\n      <p begin=\"1:47.472\" end=\"1:50.152\" itunes:key=\"L29\" ttm:agent=\"v1\"><span begin=\"1:47.472\" end=\"1:47.639\">Won't</span> <span begin=\"1:47.639\" end=\"1:48.204\">even</span> <span begin=\"1:48.204\" end=\"1:48.468\">stand</span> <span begin=\"1:48.468\" end=\"1:48.745\">the</span> <span begin=\"1:48.745\" end=\"1:49.103\">devil's</span> <span begin=\"1:49.103\" end=\"1:49.351\">dance</span> <span begin=\"1:49.351\" end=\"1:49.607\">to</span> <span begin=\"1:49.607\" end=\"1:49.809\">win</span> <span begin=\"1:49.809\" end=\"1:49.958\">my</span> <span begin=\"1:49.958\" end=\"1:50.152\">soul</span></p>\n    </div>\n    <div begin=\"1:50.179\" end=\"2:12.009\" itunes:songPart=\"Bridge\">\n      <p begin=\"1:50.179\" end=\"1:51.811\" itunes:key=\"L30\" ttm:agent=\"v1\"><span begin=\"1:50.179\" end=\"1:50.392\">What</span> <span begin=\"1:50.392\" end=\"1:50.527\">we</span> <span begin=\"1:50.527\" end=\"1:50.878\">doin'?</span> <span begin=\"1:51.003\" end=\"1:51.241\">What</span> <span begin=\"1:51.241\" end=\"1:51.391\">we</span> <span begin=\"1:51.391\" end=\"1:51.811\">chasin'?</span></p>\n      <p begin=\"1:51.947\" end=\"1:53.705\" itunes:key=\"L31\" ttm:agent=\"v1\"><span begin=\"1:51.947\" end=\"1:52.200\">Why</span> <span begin=\"1:52.200\" end=\"1:52.300\">the</span> <span begin=\"1:52.300\" end=\"1:52.662\">bottom?</span> <span begin=\"1:52.815\" end=\"1:52.981\">Why</span> <span begin=\"1:52.981\" end=\"1:53.112\">the</span> <span begin=\"1:53.112\" end=\"1:53.705\">basement?</span></p>\n      <p begin=\"1:53.737\" end=\"1:55.393\" itunes:key=\"L32\" ttm:agent=\"v1\"><span begin=\"1:53.737\" end=\"1:53.897\">Why</span> <span begin=\"1:53.897\" end=\"1:54.016\">we</span> <span begin=\"1:54.016\" end=\"1:54.236\">got</span> <span begin=\"1:54.236\" end=\"1:54.402\">good</span> <span begin=\"1:54.402\" end=\"1:54.658\">shit,</span> <span begin=\"1:54.658\" end=\"1:54.789\">don't</span> <span begin=\"1:54.789\" end=\"1:55.200\">embrace</span> <span begin=\"1:55.200\" end=\"1:55.393\">it?</span></p>\n      <p begin=\"1:55.523\" end=\"1:57.170\" itunes:key=\"L33\" ttm:agent=\"v1\"><span begin=\"1:55.523\" end=\"1:55.683\">Why</span> <span begin=\"1:55.683\" end=\"1:55.783\">the</span> <span begin=\"1:55.783\" end=\"1:56.004\">feel</span> <span begin=\"1:56.004\" end=\"1:56.147\">for</span> <span begin=\"1:56.147\" end=\"1:56.266\">the</span> <span begin=\"1:56.266\" end=\"1:56.480\">need</span> <span begin=\"1:56.480\" end=\"1:56.593\">to</span> <span begin=\"1:56.593\" end=\"1:56.991\">replace</span> <span begin=\"1:56.991\" end=\"1:57.170\">me?</span></p>\n      <p begin=\"1:57.291\" end=\"1:58.723\" itunes:key=\"L34\" ttm:agent=\"v1\"><span begin=\"1:57.291\" end=\"1:57.480\">You're</span> <span begin=\"1:57.480\" end=\"1:57.611\">the</span> <span begin=\"1:57.611\" end=\"1:57.867\">wrong</span> <span begin=\"1:57.867\" end=\"1:57.980\">way</span> <span begin=\"1:57.980\" end=\"1:58.319\">track</span> <span begin=\"1:58.319\" end=\"1:58.438\">from</span> <span begin=\"1:58.438\" end=\"1:58.563\">the</span> <span begin=\"1:58.563\" end=\"1:58.723\">good</span></p>\n      <p begin=\"1:58.896\" end=\"2:00.914\" itunes:key=\"L35\" ttm:agent=\"v1\"><span begin=\"1:58.896\" end=\"1:59.032\">I</span> <span begin=\"1:59.032\" end=\"1:59.132\">want</span> <span begin=\"1:59.132\" end=\"1:59.264\">to</span> <span begin=\"1:59.264\" end=\"1:59.383\">paint</span> <span begin=\"1:59.383\" end=\"1:59.508\">a</span> <span begin=\"1:59.508\" end=\"1:59.816\">picture</span> <span begin=\"1:59.816\" end=\"2:00.015\">tellin'</span> <span begin=\"2:00.015\" end=\"2:00.230\">where</span> <span begin=\"2:00.230\" end=\"2:00.391\">we</span> <span begin=\"2:00.391\" end=\"2:00.567\">could</span> <span begin=\"2:00.567\" end=\"2:00.751\">be</span> <span begin=\"2:00.751\" end=\"2:00.914\">at</span></p>\n      <p begin=\"2:00.920\" end=\"2:02.336\" itunes:key=\"L36\" ttm:agent=\"v1\"><span begin=\"2:00.920\" end=\"2:01.044\">Like</span> <span begin=\"2:01.044\" end=\"2:01.144\">a</span> <span begin=\"2:01.144\" end=\"2:01.365\">heart</span> <span begin=\"2:01.365\" end=\"2:01.465\">in</span> <span begin=\"2:01.465\" end=\"2:01.597\">the</span> <span begin=\"2:01.597\" end=\"2:01.835\">best</span> <span begin=\"2:01.835\" end=\"2:02.032\">way</span> <span begin=\"2:02.032\" end=\"2:02.336\">should</span></p>\n      <p begin=\"2:02.472\" end=\"2:04.500\" itunes:key=\"L37\" ttm:agent=\"v1\"><span begin=\"2:02.472\" end=\"2:02.572\">You</span> <span begin=\"2:02.572\" end=\"2:02.672\">can</span> <span begin=\"2:02.672\" end=\"2:02.772\">give</span> <span begin=\"2:02.772\" end=\"2:02.872\">it</span> <span begin=\"2:02.872\" end=\"2:03.179\">away,</span> <span begin=\"2:03.179\" end=\"2:03.316\">ya'</span> <span begin=\"2:03.316\" end=\"2:03.542\">had</span> <span begin=\"2:03.542\" end=\"2:03.642\">it</span> <span begin=\"2:03.642\" end=\"2:03.742\">and</span> <span begin=\"2:03.742\" end=\"2:03.893\">you</span> <span begin=\"2:03.893\" end=\"2:04.095\">took</span> <span begin=\"2:04.095\" end=\"2:04.244\">the</span> <span begin=\"2:04.244\" end=\"2:04.500\">pay</span></p>\n      <p begin=\"2:04.539\" end=\"2:06.729\" itunes:key=\"L38\" ttm:agent=\"v1\"><span begin=\"2:04.539\" end=\"2:04.693\">But</span> <span begin=\"2:04.693\" end=\"2:04.919\">I</span> <span begin=\"2:04.919\" end=\"2:05.270\">keep</span> <span begin=\"2:05.270\" end=\"2:05.609\">walkin'</span> <span begin=\"2:05.609\" end=\"2:05.759\">on,</span> <span begin=\"2:05.848\" end=\"2:06.061\">keep</span> <span begin=\"2:06.061\" end=\"2:06.501\">openin'</span> <span begin=\"2:06.501\" end=\"2:06.729\">doors</span></p>\n      <p begin=\"2:06.737\" end=\"2:08.417\" itunes:key=\"L39\" ttm:agent=\"v1\"><span begin=\"2:06.737\" end=\"2:07.022\">Keep</span> <span begin=\"2:07.022\" end=\"2:07.337\">hopin'</span> <span begin=\"2:07.337\" end=\"2:07.581\">for,</span> <span begin=\"2:07.678\" end=\"2:07.799\">now</span> <span begin=\"2:07.799\" end=\"2:07.931\">the</span> <span begin=\"2:07.931\" end=\"2:08.126\">door</span> <span begin=\"2:08.126\" end=\"2:08.252\">is</span> <span begin=\"2:08.252\" end=\"2:08.417\">yours</span></p>\n      <p begin=\"2:08.513\" end=\"2:09.365\" itunes:key=\"L40\" ttm:agent=\"v1\"><span begin=\"2:08.513\" end=\"2:08.726\">Keep</span> <span begin=\"2:08.726\" end=\"2:09.089\">also</span> <span begin=\"2:09.089\" end=\"2:09.365\">home</span></p>\n      <p begin=\"2:09.565\" end=\"2:12.009\" itunes:key=\"L41\" ttm:agent=\"v1\"><span begin=\"2:09.565\" end=\"2:09.665\">'Cause</span> <span begin=\"2:09.665\" end=\"2:09.765\">I</span> <span begin=\"2:09.765\" end=\"2:09.865\">don't</span> <span begin=\"2:09.865\" end=\"2:09.965\">want</span> <span begin=\"2:09.965\" end=\"2:10.082\">to</span> <span begin=\"2:10.082\" end=\"2:10.320\">live</span> <span begin=\"2:10.320\" end=\"2:10.420\">in</span> <span begin=\"2:10.420\" end=\"2:10.546\">a</span> <span begin=\"2:10.546\" end=\"2:10.909\">broken</span> <span begin=\"2:10.909\" end=\"2:11.164\">home,</span> <span begin=\"2:11.164\" end=\"2:11.331\">girl,</span> <span begin=\"2:11.331\" end=\"2:11.474\">I'm</span> <span begin=\"2:11.474\" end=\"2:12.009\">beggin'</span></p>\n    </div>\n    <div begin=\"2:12.888\" end=\"2:27.985\" itunes:songPart=\"Chorus\">\n      <p begin=\"2:12.888\" end=\"2:17.739\" itunes:key=\"L42\" ttm:agent=\"v1\"><span begin=\"2:12.888\" end=\"2:13.292\">Mmm,</span> <span begin=\"2:13.292\" end=\"2:14.047\">yeah-yeah,</span> <span begin=\"2:14.047\" end=\"2:14.414\">yeah,</span> <span begin=\"2:14.414\" end=\"2:14.638\">I'm</span> <span begin=\"2:14.638\" end=\"2:15.519\">beggin',</span> <span begin=\"2:15.709\" end=\"2:16.358\">beggin'</span> <span begin=\"2:16.358\" end=\"2:17.739\">you</span></p>\n      <p begin=\"2:17.894\" end=\"2:21.324\" itunes:key=\"L43\" ttm:agent=\"v1\"><span begin=\"2:17.894\" end=\"2:18.161\">So</span> <span begin=\"2:18.161\" end=\"2:18.405\">put</span> <span begin=\"2:18.405\" end=\"2:18.607\">your</span> <span begin=\"2:18.607\" end=\"2:19.006\">lovin'</span> <span begin=\"2:19.006\" end=\"2:19.565\">hand</span> <span begin=\"2:19.565\" end=\"2:20.005\">out,</span> <span begin=\"2:20.005\" end=\"2:21.324\">baby</span></p>\n      <p begin=\"2:21.470\" end=\"2:24.950\" itunes:key=\"L44\" ttm:agent=\"v1\"><span begin=\"2:21.470\" end=\"2:21.820\">I'm</span> <span begin=\"2:21.820\" end=\"2:22.707\">beggin',</span> <span begin=\"2:22.823\" end=\"2:23.582\">beggin'</span> <span begin=\"2:23.582\" end=\"2:24.950\">you</span></p>\n      <p begin=\"2:25.059\" end=\"2:27.985\" itunes:key=\"L45\" ttm:agent=\"v1\"><span begin=\"2:25.059\" end=\"2:25.314\">So</span> <span begin=\"2:25.314\" end=\"2:25.540\">put</span> <span begin=\"2:25.540\" end=\"2:25.736\">your</span> <span begin=\"2:25.736\" end=\"2:26.212\">lovin'</span> <span begin=\"2:26.212\" end=\"2:26.724\">hand</span> <span begin=\"2:26.724\" end=\"2:27.152\">out,</span> <span begin=\"2:27.152\" end=\"2:27.985\">darlin'</span></p>\n    </div>\n    <div begin=\"2:28.118\" end=\"2:42.318\" itunes:songPart=\"Verse\">\n      <p begin=\"2:28.118\" end=\"2:31.156\" itunes:key=\"L46\" ttm:agent=\"v1\"><span begin=\"2:28.118\" end=\"2:28.409\">I'm</span> <span begin=\"2:28.409\" end=\"2:28.938\">fightin'</span> <span begin=\"2:28.938\" end=\"2:29.557\">hard</span> <span begin=\"2:29.557\" end=\"2:29.902\">to</span> <span begin=\"2:29.902\" end=\"2:30.366\">hold</span> <span begin=\"2:30.366\" end=\"2:30.574\">my</span> <span begin=\"2:30.574\" end=\"2:31.156\">own</span></p>\n      <p begin=\"2:31.726\" end=\"2:35.158\" itunes:key=\"L47\" ttm:agent=\"v1\"><span begin=\"2:31.726\" end=\"2:32.250\">Just</span> <span begin=\"2:32.250\" end=\"2:32.629\">can't</span> <span begin=\"2:32.629\" end=\"2:32.921\">make</span> <span begin=\"2:32.921\" end=\"2:33.417\">it</span> <span begin=\"2:33.529\" end=\"2:33.902\">all</span> <span begin=\"2:33.902\" end=\"2:35.158\">alone</span></p>\n      <p begin=\"2:35.382\" end=\"2:38.350\" itunes:key=\"L48\" ttm:agent=\"v1\"><span begin=\"2:35.382\" end=\"2:35.655\">I'm</span> <span begin=\"2:35.655\" end=\"2:36.154\">holdin'</span> <span begin=\"2:36.154\" end=\"2:36.688\">on,</span> <span begin=\"2:36.839\" end=\"2:37.053\">I</span> <span begin=\"2:37.053\" end=\"2:37.511\">can't</span> <span begin=\"2:37.511\" end=\"2:37.755\">fall</span> <span begin=\"2:37.755\" end=\"2:38.350\">back</span></p>\n      <p begin=\"2:38.412\" end=\"2:42.318\" itunes:key=\"L49\" ttm:agent=\"v1\"><span begin=\"2:38.412\" end=\"2:38.812\">I'm</span> <span begin=\"2:38.812\" end=\"2:39.303\">just</span> <span begin=\"2:39.303\" end=\"2:39.553\">a</span> <span begin=\"2:39.553\" end=\"2:40.146\">calm</span> <span begin=\"2:40.146\" end=\"2:40.373\">'bout</span> <span begin=\"2:40.373\" end=\"2:40.505\">to</span> <span begin=\"2:40.505\" end=\"2:41.041\">fade</span> <span begin=\"2:41.041\" end=\"2:41.219\">to</span> <span begin=\"2:41.219\" end=\"2:42.318\">black</span></p>\n    </div>\n    <div begin=\"2:43.071\" end=\"2:57.189\" itunes:songPart=\"Chorus\">\n      <p begin=\"2:43.071\" end=\"2:46.343\" itunes:key=\"L50\" ttm:agent=\"v1\"><span begin=\"2:43.071\" end=\"2:43.278\">I'm</span> <span begin=\"2:43.278\" end=\"2:44.248\">beggin',</span> <span begin=\"2:44.357\" end=\"2:45.152\">beggin'</span> <span begin=\"2:45.152\" end=\"2:46.343\">you</span></p>\n      <p begin=\"2:46.782\" end=\"2:50.016\" itunes:key=\"L51\" ttm:agent=\"v1\"><span begin=\"2:46.782\" end=\"2:47.109\">Put</span> <span begin=\"2:47.109\" end=\"2:47.287\">your</span> <span begin=\"2:47.287\" end=\"2:47.773\">loving</span> <span begin=\"2:47.906\" end=\"2:48.443\">hand</span> <span begin=\"2:48.443\" end=\"2:48.645\">out,</span> <span begin=\"2:48.645\" end=\"2:50.016\">baby</span></p>\n      <p begin=\"2:50.164\" end=\"2:53.500\" itunes:key=\"L52\" ttm:agent=\"v1\"><span begin=\"2:50.164\" end=\"2:50.407\">I'm</span> <span begin=\"2:50.407\" end=\"2:51.316\">beggin',</span> <span begin=\"2:51.483\" end=\"2:52.245\">beggin'</span> <span begin=\"2:52.245\" end=\"2:53.500\">you</span></p>\n      <p begin=\"2:53.682\" end=\"2:57.189\" itunes:key=\"L53\" ttm:agent=\"v1\"><span begin=\"2:53.682\" end=\"2:54.003\">So</span> <span begin=\"2:54.003\" end=\"2:54.306\">put</span> <span begin=\"2:54.306\" end=\"2:54.520\">your</span> <span begin=\"2:54.520\" end=\"2:54.918\">loving</span> <span begin=\"2:55.075\" end=\"2:55.587\">hand</span> <span begin=\"2:55.587\" end=\"2:55.873\">out,</span> <span begin=\"2:55.873\" end=\"2:57.189\">darlin'</span></p>\n    </div>\n    <div begin=\"2:57.306\" end=\"3:11.359\" itunes:songPart=\"Chorus\">\n      <p begin=\"2:57.306\" end=\"3:00.718\" itunes:key=\"L54\" ttm:agent=\"v1\"><span begin=\"2:57.306\" end=\"2:57.537\">I'm</span> <span begin=\"2:57.537\" end=\"2:58.661\">beggin',</span> <span begin=\"2:58.661\" end=\"2:59.393\">beggin'</span> <span begin=\"2:59.393\" end=\"3:00.718\">you</span></p>\n      <p begin=\"3:00.876\" end=\"3:04.299\" itunes:key=\"L55\" ttm:agent=\"v1\"><span begin=\"3:00.876\" end=\"3:01.214\">So</span> <span begin=\"3:01.214\" end=\"3:01.446\">put</span> <span begin=\"3:01.446\" end=\"3:01.642\">your</span> <span begin=\"3:01.642\" end=\"3:02.071\">lovin'</span> <span begin=\"3:02.071\" end=\"3:02.588\">hand</span> <span begin=\"3:02.588\" end=\"3:03.035\">out,</span> <span begin=\"3:03.035\" end=\"3:04.299\">baby</span></p>\n      <p begin=\"3:04.532\" end=\"3:07.952\" itunes:key=\"L56\" ttm:agent=\"v1\"><span begin=\"3:04.532\" end=\"3:04.900\">I'm</span> <span begin=\"3:04.900\" end=\"3:05.846\">beggin',</span> <span begin=\"3:05.846\" end=\"3:06.542\">beggin'</span> <span begin=\"3:06.542\" end=\"3:07.952\">you</span></p>\n      <p begin=\"3:08.041\" end=\"3:11.359\" itunes:key=\"L57\" ttm:agent=\"v1\"><span begin=\"3:08.041\" end=\"3:08.355\">So</span> <span begin=\"3:08.355\" end=\"3:08.575\">put</span> <span begin=\"3:08.575\" end=\"3:08.796\">your</span> <span begin=\"3:08.796\" end=\"3:09.129\">loving</span> <span begin=\"3:09.129\" end=\"3:09.747\">hand</span> <span begin=\"3:09.747\" end=\"3:10.182\">out,</span> <span begin=\"3:10.182\" end=\"3:11.359\">darlin'</span></p>\n    </div>\n    <div begin=\"3:11.659\" end=\"3:26.071\" itunes:songPart=\"Outro\">\n      <p begin=\"3:11.659\" end=\"3:15.131\" itunes:key=\"L58\" ttm:agent=\"v1\"><span begin=\"3:11.659\" end=\"3:11.938\">I'm</span> <span begin=\"3:11.938\" end=\"3:12.893\">beggin',</span> <span begin=\"3:13.047\" end=\"3:13.705\">beggin'</span> <span begin=\"3:13.705\" end=\"3:15.131\">you</span></p>\n      <p begin=\"3:15.280\" end=\"3:18.696\" itunes:key=\"L59\" ttm:agent=\"v1\"><span begin=\"3:15.280\" end=\"3:15.529\">So</span> <span begin=\"3:15.529\" end=\"3:15.761\">put</span> <span begin=\"3:15.761\" end=\"3:15.963\">your</span> <span begin=\"3:15.963\" end=\"3:16.308\">loving</span> <span begin=\"3:16.308\" end=\"3:16.921\">hand</span> <span begin=\"3:16.921\" end=\"3:17.349\">out,</span> <span begin=\"3:17.349\" end=\"3:18.696\">baby</span></p>\n      <p begin=\"3:18.878\" end=\"3:22.246\" itunes:key=\"L60\" ttm:agent=\"v1\"><span begin=\"3:18.878\" end=\"3:19.143\">I'm</span> <span begin=\"3:19.143\" end=\"3:20.099\">beggin',</span> <span begin=\"3:20.227\" end=\"3:20.982\">beggin'</span> <span begin=\"3:20.982\" end=\"3:22.246\">you</span></p>\n      <p begin=\"3:22.393\" end=\"3:26.071\" itunes:key=\"L61\" ttm:agent=\"v1\"><span begin=\"3:22.393\" end=\"3:22.642\">So</span> <span begin=\"3:22.642\" end=\"3:23.035\">put</span> <span begin=\"3:23.035\" end=\"3:23.362\">your</span> <span begin=\"3:23.362\" end=\"3:24.254\">loving</span> <span begin=\"3:24.254\" end=\"3:24.748\">hand</span> <span begin=\"3:24.748\" end=\"3:26.071\">out</span></p>\n    </div>\n  </body>\n</tt>\n",
+  "source": "gdrive_cache",
+  "cached_at": "2026-05-25T18:40:50.317Z"
+}

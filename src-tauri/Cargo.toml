@@ -27,6 +27,11 @@ native-audio = []
 [build-dependencies]
 tauri-build = { version = "~2.6.0", features = [] }
 
+# Generates Rust bindings for Microsoft.Windows.Widgets.Providers from the
+# vendored .winmd ΓÇö see build.rs for details. Only invoked on Windows.
+[target.'cfg(target_os = "windows")'.build-dependencies]
+windows-bindgen = "0.62"
+
 [dependencies]
 tauri = { version = "~2.11.0", features = ["protocol-asset", "devtools", "tray-icon", "image-png"] }
 tauri-plugin-opener = "2"
@@ -172,7 +177,7 @@ notify-rust = { version = "4", features = ["preview-macos-un"] }
 # notify_rust's windows backend does not support hero image. calling winrt for that
 [target.'cfg(target_os = "windows")'.dependencies]
 tauri-winrt-notification = "0.7"
-windows = { version = "0.61.3", features = [
+windows = { version = "0.62.2", features = [
     "Win32_Foundation",
     "Win32_System_Com",
     "Win32_UI_Shell",
@@ -181,7 +186,27 @@ windows = { version = "0.61.3", features = [
     "Win32_Storage_EnhancedStorage",
     "Win32_Storage_FileSystem",
     "Win32_UI_WindowsAndMessaging",
+    # Needed for the Widgets Board COM local-server (class factory
+    # registration/revocation, message pump for the provider thread).
+    "Win32_System_Com_StructuredStorage",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Threading",
+    # Needed for CreateIconIndirect/ICONINFO (windows_thumbar.rs) — these
+    # are re-exported under Win32::UI::WindowsAndMessaging but gated
+    # behind this feature since the actual types (HBITMAP etc.) live in
+    # Win32::Graphics::Gdi.
+    "Win32_Graphics_Gdi",
+    # Needed for windows::Foundation::Collections::StringMap. The Widgets
+    # Board bindings (widgets_bindings.rs) reference this type, but
+    # windows-bindgen's default namespace mapping points the whole
+    # Windows.Foundation.Collections namespace at the windows-collections
+    # crate, which only has the generic IMap/IVector/etc. interfaces, not
+    # concrete classes like StringMap. build.rs post-processes the
+    # generated bindings to redirect that one reference here instead.
+    "Foundation_Collections",
 ] }
+windows-core = "0.62"
+windows-collections = "0.3.2"
 raw-window-handle = "0.6"
 
 [patch.crates-io]

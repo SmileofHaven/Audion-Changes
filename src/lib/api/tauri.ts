@@ -1431,3 +1431,27 @@ export async function setAutostartEnabled(enabled: boolean): Promise<void> {
     if (isAndroid()) return;
     return await invoke('set_autostart_enabled', { enabled });
 }
+
+// ====================================================================
+// Windows Widgets Board provider => windows only
+// see src-tauri/src/integrations/widget_provider.rs
+// ====================================================================
+
+/**
+ * whether the Widgets Board provider is currently registered (live COM
+ * class factory), not just whether the setting is checked in the UI.
+ * always resolves to false off-Windows.
+ */
+export async function widgetGetStatus(): Promise<boolean> {
+    if (!(await detectWindows())) return false;
+    return await invoke('widget_get_status');
+}
+
+/**
+ * enable or disable the Widgets Board provider. persists across restarts
+ * (see widget_provider.rs::widget_set_enabled). no-op off-Windows.
+ */
+export async function widgetSetEnabled(enabled: boolean): Promise<void> {
+    if (!(await detectWindows())) return;
+    return await invoke('widget_set_enabled', { enabled });
+}

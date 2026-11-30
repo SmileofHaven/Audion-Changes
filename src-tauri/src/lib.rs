@@ -23,7 +23,7 @@ use std::path::PathBuf;
 use std::sync::atomic::{AtomicBool, Ordering};
 use tauri::{Emitter, Listener, Manager, WindowEvent};
 #[cfg(desktop)]
-use crate::integrations::{discord, smtc};
+use crate::integrations::{discord, smtc, widget_provider};
 #[cfg(desktop)]
 use tauri::{
     menu::{CheckMenuItem, IconMenuItem, Menu, MenuItem, PredefinedMenuItem},
@@ -110,6 +110,20 @@ struct PendingPlayTrack(pub std::sync::Mutex<Option<String>>);
 
 #[tauri::command]
 fn get_pending_play_track(state: tauri::State<'_, PendingPlayTrack>) -> Option<String> {
+    let mut pending = state.0.lock().unwrap();
+    pending.take()
+}
+
+// mirrors PendingPlayTrack: on a cold start via a widget transport button
+// (Widgets Board activating our COM class factory, which launches the app
+// if it wasn't already running) OnActionInvoked's emit is just as prone to
+// being silently dropped as the jump list's -- the frontend listener isn't
+// attached yet. Stash the event type here so the frontend can pull it once
+// initSmtcIntegration() is actually live, same as get_pending_play_track.
+pub(crate) struct PendingWidgetAction(pub std::sync::Mutex<Option<String>>);
+
+#[tauri::command]
+fn get_pending_widget_action(state: tauri::State<'_, PendingWidgetAction>) -> Option<String> {
     let mut pending = state.0.lock().unwrap();
     pending.take()
 }
@@ -427,6 +441,41 @@ pub fn run() {
 
     tracing::info!("Audion starting up");
 
+    // Detect a COM-activation launch. When Widgets Board needs our
+    // IWidgetProvider and no already-running process currently has the
+    // CLSID registered (see widget_provider.rs's com:ExeServer in
+    // AppxManifest.xml.template), Windows' SCM spawns a *new* process of
+    // this exact exe with "-Embedding" on the command line -- that's a
+    // COM convention, not something Tauri or this app invented. That
+    // freshly spawned process's entire job is to reach setup() and call
+    // CoRegisterClassObject so it can answer the pending activation.
+    //
+    // The single-instance plugin below is built to do the opposite of
+    // that on purpose: on any second launch it forwards argv to the
+    // already-running instance and tears this process down before
+    // setup() ever runs. For a normal double-click or deep link that's
+    // exactly right. For a -Embedding launch it's exactly wrong -- it
+    // silently kills the one process Windows is waiting on to service
+    // the widget activation, which is why widget_provider's CreateWidget
+    // has never been observed firing despite CoRegisterClassObject
+    // succeeding on ordinary launches.
+    //
+    // is_com_activation_launch skips registering the single-instance
+    // plugin entirely for this process when true, so it runs the normal
+    // builder pipeline uninterrupted through to widget_provider::init()/
+    // set_enabled(). Whether it should also skip creating the visible
+    // main window is a separate UX question, not addressed here -- this
+    // only fixes the actual blocker (the process being killed before it
+    // can register COM).
+    let is_com_activation_launch = std::env::args().any(|a| a.eq_ignore_ascii_case("-Embedding"));
+    if is_com_activation_launch {
+        tracing::info!(
+            "Launched with -Embedding -- this is COM/SCM activating our widget provider, \
+             not a user double-click. Skipping single-instance so this process can reach \
+             setup() and register the class factory instead of being forwarded/killed."
+        );
+    }
+
     // Initialize security audit logging
     security::init_logger();
 
@@ -439,8 +488,10 @@ pub fn run() {
 
     // 1. Single-instance plugin (MUST be first): routes deep links to existing
     //    window on Windows/Linux instead of spawning a new process.
+    //    Skipped entirely for -Embedding launches -- see
+    //    is_com_activation_launch above for why.
     #[cfg(desktop)]
-    {
+    if !is_com_activation_launch {
         builder = builder.plugin(tauri_plugin_single_instance::init(|app, argv, _cwd| {
             tracing::info!(
                 "Single instance: another instance launched with args: {:?}",
@@ -574,6 +625,8 @@ pub fn run() {
 
             app.manage(PendingPluginInstall(std::sync::Mutex::new(None)));
             app.manage(PendingPlayTrack(std::sync::Mutex::new(None)));
+            #[cfg(desktop)]
+            app.manage(PendingWidgetAction(std::sync::Mutex::new(None)));
 
             // Initialize Discord RPC state (desktop only)
             #[cfg(desktop)]
@@ -603,6 +656,9 @@ pub fn run() {
             {
                 tracing::info!("Registering SMTC state");
                 app.manage(smtc::SmtcState::uninitialized());
+
+                tracing::info!("Registering widget provider state");
+                app.manage(widget_provider::WidgetProviderState::uninitialized());
             }
 
             // =============================================================================
@@ -724,6 +780,20 @@ pub fn run() {
                 // the main window block above has confirmed the window exists
                 if let Err(e) = smtc::init(app.handle().clone()) {
                     tracing::warn!("SMTC initialization failed (non-fatal): {}", e);
+                }
+
+                // Widgets Board provider: no HWND dependency, but we still wait
+                // until here so it starts alongside the other desktop integrations.
+                // Only auto-starts the live COM registration if the user had it
+                // on last session ΓÇö see widget_provider.rs for what "enabled"
+                // actually toggles.
+                widget_provider::init(app.handle());
+                let widget_was_enabled =
+                    commands::app_settings::load_app_settings(app.handle()).widget_enabled;
+                if widget_was_enabled {
+                    if let Err(e) = widget_provider::set_enabled(app.handle(), true) {
+                        tracing::warn!("Widget provider auto-start failed (non-fatal): {}", e);
+                    }
                 }
             }
 
@@ -1083,6 +1153,8 @@ pub fn run() {
                     integrations::smtc::smtc_set_metadata,
                     integrations::smtc::smtc_set_playback,
                     integrations::smtc::smtc_set_volume,
+                    integrations::widget_provider::widget_set_enabled,
+                    integrations::widget_provider::widget_get_status,
                     tray_update_playback,
                     tray_update_toggles,
                     commands::proxy_fetch_bytes,
@@ -1102,6 +1174,7 @@ pub fn run() {
                     integrations::window::confirm_close,
                     get_pending_plugin_install,
                     get_pending_play_track,
+                    get_pending_widget_action,
                 ]
             }
             #[cfg(mobile)]

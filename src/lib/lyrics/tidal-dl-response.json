@@ -1,0 +1,10 @@
+{
+  "creator": "@PaxSenix",
+  "ok": false,
+  "message": "Quality that you've input is not available!",
+  "qualities": [
+    "LOW",
+    "HIGH",
+    "LOSSLESS"
+  ]
+}

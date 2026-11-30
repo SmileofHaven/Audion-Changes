@@ -37,6 +37,11 @@ pub struct AppSettings {
     pub artist_split_rules: ArtistSplitRules,
     #[serde(default)]
     pub album_artist_mode: AlbumArtistMode,
+    /// Windows Widgets Board provider toggle. Windows-only; ignored elsewhere.
+    /// Read at startup (see lib.rs setup()) to decide whether to register the
+    /// COM widget provider, and written whenever the user flips the setting.
+    #[serde(default)]
+    pub widget_enabled: bool,
 }
 
 fn get_config_path(app_handle: &AppHandle) -> Option<PathBuf> {

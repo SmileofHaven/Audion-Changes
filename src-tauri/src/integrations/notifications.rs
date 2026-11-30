@@ -98,7 +98,9 @@ fn to_short_path(path: &str) -> String {
             "GetShortPathNameW failed for notification image path {path:?} ({:?}); \
              falling back to the original path, which may fail to render if it \
              contains spaces or unicode",
-            windows::core::Error::from_win32()
+            windows::core::Error::from_hresult(windows::core::HRESULT::from_win32(unsafe {
+                windows::Win32::Foundation::GetLastError().0
+            }))
         );
         return path.to_string();
     }

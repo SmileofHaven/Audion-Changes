@@ -43,6 +43,112 @@
       </uap:VisualElements>
 
 {{EXTENSIONS}}
+
+      <!--
+        Windows Widgets Board provider registration.
+
+        Executable is intentionally the same {{EXECUTABLE}} as the main app
+        (see src/integrations/widget_provider.rs) ΓÇö no second binary. The
+        CLSID here MUST match WIDGET_PROVIDER_CLSID in widget_provider.rs
+        exactly. Whether a live class factory answers for this CLSID at any
+        given moment is controlled at runtime by the app's own toggle; this
+        manifest block is just the static, package-time declaration that the
+        capability exists.
+
+        CAVEAT: if {{EXTENSIONS}} above is itself substituted with a full
+        <Extensions>...</Extensions> wrapper by msixbundle-cli (need to
+        confirm this against its actual output ΓÇö see Step 1 note from
+        earlier in the conversation), having a second <Extensions> block
+        here is invalid; the com:Extension/uap3:Extension children below
+        would need to be merged INTO that block instead. Verify against a
+        rendered manifest before relying on this as written.
+
+        CORRECTION (this replaces earlier, INCORRECT assumptions in this
+        comment about the uap3:Properties schema):
+
+        The real schema, per learn.microsoft.com/windows/apps/develop/
+        widgets/widget-provider-manifest, wraps everything in a
+        WidgetProvider root element:
+          WidgetProvider
+            ProviderIcons/Icon           ; provider's own icon (picker row)
+            Activation/CreateInstance    ; ClassId attribute, NOT a bare
+                                              <CLSID> element
+            Definitions/Definition
+              Capabilities/Capability/Size; NOT a flat <Sizes><Size> list
+              ThemeResources/Icons/Icon    ; widget's attribution icon
+              ThemeResources/Screenshots/Screenshot; REQUIRED per docs;
+                                              its absence is the most likely
+                                              reason the widget picker never
+                                              listed this provider even
+                                              after AppExtension catalog
+                                              registration succeeded.
+
+        DONE:
+          - CLSID matches WIDGET_PROVIDER_CLSID in widget_provider.rs.
+          - ProviderAssets\WidgetIcon.png, WidgetIconSmall.png,
+            WidgetScreenshot.png staged and referenced below (all copied
+            from existing app icons/logos as placeholders; swap for real
+            widget-specific artwork before shipping; the screenshot in
+            particular should be an actual rendering of the widget, not a
+            square app icon, since Widgets Board displays it at a
+            landscape aspect ratio in the Add Widgets dialog).
+          - tauri.windows.conf.json bundle.resources maps ProviderAssets
+            into the AppxContent staging directory (previously missing;
+            confirmed via Get-ChildItem on target/appx/x64/ProviderAssets
+            and Test-Path against the installed WindowsApps path).
+
+        STILL TODO before shipping:
+          - This corrected schema has not yet been round-tripped through a
+            real makeappx/install/Widgets Board picker check. Verify next.
+          - Design real widget screenshot art (ideally light/dark variants
+            via optional DarkMode/LightMode elements) instead of the
+            placeholder square logo.
+      -->
+      <Extensions>
+        <com:Extension Category="windows.comServer">
+          <com:ComServer>
+            <com:ExeServer Executable="{{EXECUTABLE}}" DisplayName="{{DISPLAY_NAME}}">
+              <com:Class Id="55DB1861-7616-460D-89DF-5C30DE137F7B" DisplayName="{{DISPLAY_NAME}} Widget Provider" />
+            </com:ExeServer>
+          </com:ComServer>
+        </com:Extension>
+        <uap3:Extension Category="windows.appExtension">
+          <uap3:AppExtension Name="com.microsoft.windows.widgets" Id="AudionWidgets" PublicFolder="ProviderAssets" DisplayName="{{DISPLAY_NAME}} Widgets">
+            <uap3:Properties>
+              <WidgetProvider>
+                <ProviderIcons>
+                  <Icon Path="ProviderAssets\WidgetIcon.png" />
+                </ProviderIcons>
+                <Activation>
+                  <!-- App exports COM interface which implements IWidgetProvider -->
+                  <CreateInstance ClassId="55DB1861-7616-460D-89DF-5C30DE137F7B" />
+                </Activation>
+                <Definitions>
+                  <Definition
+                    Id="AudionNowPlaying"
+                    DisplayName="{{DISPLAY_NAME}} Now Playing"
+                    Description="Shows what's currently playing in {{DISPLAY_NAME}}."
+                    AllowMultiple="false">
+                    <Capabilities>
+                      <Capability>
+                        <Size Name="medium" />
+                      </Capability>
+                    </Capabilities>
+                    <ThemeResources>
+                      <Icons>
+                        <Icon Path="ProviderAssets\WidgetIconSmall.png" />
+                      </Icons>
+                      <Screenshots>
+                        <Screenshot Path="ProviderAssets\WidgetScreenshot.png" DisplayAltText="{{DISPLAY_NAME}} now playing widget preview" />
+                      </Screenshots>
+                    </ThemeResources>
+                  </Definition>
+                </Definitions>
+              </WidgetProvider>
+            </uap3:Properties>
+          </uap3:AppExtension>
+        </uap3:Extension>
+      </Extensions>
     </Application>
   </Applications>
 

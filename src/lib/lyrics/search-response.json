@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1405725169",
+    "songName": "Genius (feat. Sia, Diplo & Labrinth) [Banx & Ranx Remix]",
+    "artistName": "LSD",
+    "albumName": "Genius (feat. Sia, Diplo & Labrinth) [Banx & Ranx Remixes] - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/53/2b/fd/532bfd61-c68d-12c3-643b-dbc2db663f00/886447199114.jpg/{w}x{h}bb.{f}",
+    "releaseDate": "2018-07-06",
+    "duration": 177440,
+    "isrc": "USQX91801195",
+    "url": "https://music.apple.com/au/album/genius-feat-sia-diplo-labrinth-banx-ranx-remix/1405724939?i=1405725169&l=en-GB",
+    "contentRating": null,
+    "albumId": "1405724939"
+  },
+  {
+    "id": "1405725170",
+    "songName": "Genius (feat. Sia, Diplo & Labrinth) [Banx & Ranx Reggae Remix]",
+    "artistName": "LSD",
+    "albumName": "Genius (feat. Sia, Diplo & Labrinth) [Banx & Ranx Remixes] - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/53/2b/fd/532bfd61-c68d-12c3-643b-dbc2db663f00/886447199114.jpg/{w}x{h}bb.{f}",
+    "releaseDate": "2018-07-06",
+    "duration": 194880,
+    "isrc": "USQX91801531",
+    "url": "https://music.apple.com/au/album/genius-feat-sia-diplo-labrinth-banx-ranx-reggae-remix/1405724939?i=1405725170&l=en-GB",
+    "contentRating": null,
+    "albumId": "1405724939"
+  },
+  {
+    "id": "1448545274",
+    "songName": "Genius (feat. Lil Wayne, Sia, Diplo & Labrinth) [Lil Wayne Remix]",
+    "artistName": "LSD",
+    "albumName": "Genius (feat. Lil Wayne, Sia, Diplo & Labrinth) [Lil Wayne Remix] - Single",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/22/a2/87/22a28794-c0d7-e39e-d0a2-2372e30392d6/886447482896.jpg/{w}x{h}bb.{f}",
+    "releaseDate": "2019-01-17",
+    "duration": 162920,
+    "isrc": "USQX91803486",
+    "url": "https://music.apple.com/au/album/genius-feat-lil-wayne-sia-diplo-labrinth-lil-wayne-remix/1448544994?i=1448545274&l=en-GB",
+    "contentRating": null,
+    "albumId": "1448544994"
+  },
+  {
+    "id": "1455271210",
+    "songName": "Genius (feat. Sia, Diplo & Labrinth)",
+    "artistName": "LSD",
+    "albumName": "LABRINTH, SIA & DIPLO PRESENT... LSD",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f5/07/bd/f507bda5-d4d9-814b-876e-8d06ed54b523/886447603130.jpg/{w}x{h}bb.{f}",
+    "releaseDate": "2018-05-04",
+    "duration": 213719,
+    "isrc": "USQX91800836",
+    "url": "https://music.apple.com/au/album/genius-feat-sia-diplo-labrinth/1455271201?i=1455271210&l=en-GB",
+    "contentRating": null,
+    "albumId": "1455271201"
+  },
+  {
+    "id": "1455271392",
+    "songName": "Genius (feat. Lil Wayne, Sia, Diplo & Labrinth) [Lil Wayne Remix]",
+    "artistName": "LSD",
+    "albumName": "LABRINTH, SIA & DIPLO PRESENT... LSD",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f5/07/bd/f507bda5-d4d9-814b-876e-8d06ed54b523/886447603130.jpg/{w}x{h}bb.{f}",
+    "releaseDate": "2019-01-17",
+    "duration": 162912,
+    "isrc": "USQX91803486",
+    "url": "https://music.apple.com/au/album/genius-feat-lil-wayne-sia-diplo-labrinth-lil-wayne-remix/1455271201?i=1455271392&l=en-GB",
+    "contentRating": null,
+    "albumId": "1455271201"
+  }
+]

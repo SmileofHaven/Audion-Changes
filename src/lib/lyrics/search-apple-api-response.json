@@ -1,0 +1,2416 @@
+{
+  "creator": "@PaxSenix",
+  "ok": true,
+  "message": "I hope you love my work!",
+  "results": [
+    {
+      "albumName": "The Hunger Games: Mockingjay, Pt. 1 (Original Motion Picture Score)",
+      "artistName": "James Newton Howard",
+      "artistUrl": "https://music.apple.com/us/artist/james-newton-howard/914753",
+      "artwork": {
+        "bgColor": "000000",
+        "hasP3": false,
+        "height": 1500,
+        "textColor1": "dc9738",
+        "textColor2": "e87e2a",
+        "textColor3": "b0782d",
+        "textColor4": "b96521",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/27/d7/2e/27d72e87-c40a-ca9b-61c8-4fc132fafa3d/14UMGIM54436.rgb.jpg/300x300bb.jpg",
+        "width": 1500
+      },
+      "audioLocale": "zxx",
+      "audioTraits": [
+        "hi-res-lossless",
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Suzanne Collins & Wesley Schultz",
+      "discNumber": 1,
+      "durationInMillis": 218520,
+      "genreNames": [
+        "Soundtrack",
+        "Music",
+        "Original Score",
+        "Classical",
+        "Soundtrack"
+      ],
+      "hasLyrics": false,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": true,
+      "isMasteredForItunes": true,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USUG11401803",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1443130507",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c8/3c/a0/c83ca071-91d0-1174-6876-7d0faed7f902/mzaf_2027308328823792278.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2014-11-17",
+      "trackNumber": 11,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1443129889?i=1443130507"
+    },
+    {
+      "albumName": "The Hunger Games: The Ballad of Songbirds & Snakes (Music From & Inspired By)",
+      "artistName": "Rachel Zegler",
+      "artistUrl": "https://music.apple.com/us/artist/rachel-zegler/1567468305",
+      "artwork": {
+        "bgColor": "2b1608",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "e7b651",
+        "textColor2": "daa24f",
+        "textColor3": "c19642",
+        "textColor4": "b78641",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/17/5c/8e/175c8ec4-a8fd-6a14-5a1e-ea5917a1e687/23UM1IM46888.rgb.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Suzanne Collins & Wesley Schultz",
+      "discNumber": 1,
+      "durationInMillis": 143988,
+      "genreNames": [
+        "Soundtrack",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": true,
+      "isMasteredForItunes": true,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USUM72315358",
+      "name": "The Hanging Tree (from The Hunger Games: The Ballad of Songbirds & Snakes)",
+      "playParams": {
+        "id": "1714727691",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/54/2b/7b542b73-c93e-7be3-0b06-ca8d1daa667d/mzaf_16511199762925586704.plus.aac.p.m4a"
+        }
+      ],
+      "releaseDate": "2023-11-05",
+      "trackNumber": 2,
+      "url": "https://music.apple.com/us/album/the-hanging-tree-from-the-hunger-games-the/1714727603?i=1714727691"
+    },
+    {
+      "albumName": "The Hanging Tree (Rebel Remix) [From \"The Hunger Games: Mockingjay, Pt. 1\"] [feat. Jennifer Lawrence] - Single",
+      "artistName": "James Newton Howard",
+      "artistUrl": "https://music.apple.com/us/artist/james-newton-howard/914753",
+      "artwork": {
+        "bgColor": "180000",
+        "hasP3": false,
+        "height": 1500,
+        "textColor1": "dc9d63",
+        "textColor2": "fc7b34",
+        "textColor3": "b57d4f",
+        "textColor4": "ce622a",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cd/64/e8/cd64e854-a5ea-9875-0543-2daf85230a43/14UMGIM63407.rgb.jpg/300x300bb.jpg",
+        "width": 1500
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Suzanne Collins & Wesley Schultz",
+      "discNumber": 1,
+      "durationInMillis": 147787,
+      "genreNames": [
+        "Soundtrack",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": true,
+      "isrc": "USUG11402063",
+      "name": "The Hanging Tree (Rebel Remix) [From \"The Hunger Games: Mockingjay, Pt. 1\"] [feat. Jennifer Lawrence] [feat. Jennifer Lawrence]",
+      "playParams": {
+        "id": "1445304367",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/76/5d/a6/765da62c-2bd4-d5a3-69f2-a0aea5e9091e/mzaf_2355976567533725271.plus.aac.p.m4a"
+        }
+      ],
+      "releaseDate": "2015-01-05",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree-rebel-remix-from-the-hunger/1445304363?i=1445304367"
+    },
+    {
+      "albumName": "Music from the Hunger Games Saga",
+      "artistName": "Jen Brown",
+      "artistUrl": "https://music.apple.com/us/artist/jen-brown/555996348",
+      "artwork": {
+        "bgColor": "992100",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "f9f3f2",
+        "textColor2": "f8b750",
+        "textColor3": "e6c9c1",
+        "textColor4": "e59940",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6f/06/a4/6f06a473-d044-2e5e-cc24-a3902e3a9bfd/22UMGIM25185.rgb.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Suzanne Collins, Jeremy Fraites & Wesley Schultz",
+      "discNumber": 1,
+      "durationInMillis": 217262,
+      "genreNames": [
+        "Soundtrack",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "GBAJC1600063",
+      "name": "The Hanging Tree (From \"The Hunger Games: Mockingjay, Pt. 1\")",
+      "playParams": {
+        "id": "1657147123",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/e3/af/f3/e3aff365-0d7e-05bb-4de4-1daafe94bab7/mzaf_1273684855789897285.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2016-06-24",
+      "trackNumber": 10,
+      "url": "https://music.apple.com/us/album/the-hanging-tree-from-the-hunger-games-mockingjay-pt-1/1657146646?i=1657147123"
+    },
+    {
+      "albumName": "Keep Colm And Cover Up",
+      "artistName": "Colm R. McGuinness",
+      "artistUrl": "https://music.apple.com/us/artist/colm-r-mcguinness/1476844665",
+      "artwork": {
+        "bgColor": "775c44",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "fbf7e7",
+        "textColor2": "ece1d2",
+        "textColor3": "e0d8c6",
+        "textColor4": "d4c6b6",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/af/03/53af03fd-019b-4cad-1a9e-14c661d8b51d/686327.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Wesley Schultz & Jeremiah Fraites",
+      "discNumber": 1,
+      "durationInMillis": 175922,
+      "genreNames": [
+        "Folk",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "QZMER2126081",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1809031245",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/25/93/28259369-2415-d1f8-63ce-4f92b31284e9/mzaf_5792474515837338628.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2021-09-20",
+      "trackNumber": 9,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1809031225?i=1809031245"
+    },
+    {
+      "albumName": "The Hanging Tree (Rebel Remix) - Single",
+      "artistName": "Mia Love",
+      "artistUrl": "https://music.apple.com/us/artist/mia-love/964776903",
+      "artwork": {
+        "bgColor": "ac7234",
+        "hasP3": false,
+        "height": 1440,
+        "textColor1": "030100",
+        "textColor2": "040200",
+        "textColor3": "25170a",
+        "textColor4": "25190b",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/da/34/1c/da341c7b-833d-d8d6-f1b5-b8f3e68a9e8a/Mia_Love_The_Hanging_Tree.jpg/300x300bb.jpg",
+        "width": 1440
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Suzanne Collins, Jeremy Fraites & Wesley Schultz",
+      "contentRating": "clean",
+      "discNumber": 1,
+      "durationInMillis": 146054,
+      "genreNames": [
+        "Pop",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "ZAC011303277",
+      "name": "The Hanging Tree (Rebel Remix)",
+      "playParams": {
+        "id": "969425498",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b9/b6/ef/b9b6ef9e-e097-4e73-88a9-8871961bd737/mzaf_6982342682441109332.plus.aac.p.m4a"
+        }
+      ],
+      "releaseDate": "2015-02-19",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree-rebel-remix/969425496?i=969425498"
+    },
+    {
+      "albumName": "The Hanging Tree - Single",
+      "artistName": "Peter Hollens",
+      "artistUrl": "https://music.apple.com/us/artist/peter-hollens/377178143",
+      "artwork": {
+        "bgColor": "b69357",
+        "hasP3": false,
+        "height": 1500,
+        "textColor1": "120f0e",
+        "textColor2": "1b1713",
+        "textColor3": "332a1d",
+        "textColor4": "3a3021",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/61/86/1f/61861f67-a124-c678-dcba-b633a979496c/6a811168-bf4d-4251-b9eb-1a40f41cc371.jpg/300x300bb.jpg",
+        "width": 1500
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "discNumber": 1,
+      "durationInMillis": 203207,
+      "genreNames": [
+        "Pop",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USQX91500146",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1194875692",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b1/3a/06/b13a068d-e318-0ffc-b7a5-47a455e07230/mzaf_12082961146605857301.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2015-02-16",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1194875682?i=1194875692"
+    },
+    {
+      "albumName": "The Hanging Tree - Single",
+      "artistName": "Angus & Julia Stone",
+      "artistUrl": "https://music.apple.com/us/artist/angus-julia-stone/169843517",
+      "artwork": {
+        "bgColor": "f3e7d7",
+        "hasP3": false,
+        "height": 1500,
+        "textColor1": "262220",
+        "textColor2": "2b231b",
+        "textColor3": "4f4944",
+        "textColor4": "534a41",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/34/3a/97/343a9767-4354-ec5f-9c48-797c3a9ae00c/00602547257246.rgb.jpg/300x300bb.jpg",
+        "width": 1500
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Suzanne Collins & Wesley Schultz",
+      "discNumber": 1,
+      "durationInMillis": 171587,
+      "genreNames": [
+        "Alternative",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": true,
+      "isrc": "USUM71501892",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1445312400",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d6/c2/ab/d6c2ab53-6c91-8997-f6e7-95c483f9ebfc/mzaf_783324476604058974.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2014-02-24",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1445312396?i=1445312400"
+    },
+    {
+      "albumName": "The Hunger Games: Mockingjay, Pt. 1 (Original Motion Picture Soundtrack)",
+      "artistName": "James Newton Howard",
+      "artistUrl": "https://music.apple.com/us/artist/james-newton-howard/914753",
+      "artwork": {
+        "bgColor": "000100",
+        "hasP3": false,
+        "height": 1500,
+        "textColor1": "eba13c",
+        "textColor2": "e07e32",
+        "textColor3": "bc8130",
+        "textColor4": "b36528",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/95/f4/a1/95f4a1e8-0c9c-3953-cadf-fbabd3c3654b/14UMGIM51157.rgb.jpg/300x300bb.jpg",
+        "width": 1500
+      },
+      "audioLocale": "zxx",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Suzanne Collins & Wesley Schultz",
+      "discNumber": 1,
+      "durationInMillis": 218520,
+      "genreNames": [
+        "Soundtrack",
+        "Music"
+      ],
+      "hasLyrics": false,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": true,
+      "isMasteredForItunes": true,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USUG11401803",
+      "name": "The Hanging Tree (feat. Jennifer Lawrence)",
+      "playParams": {
+        "id": "1440859825",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/58/bc/fe/58bcfe65-e874-e4da-36a4-3124f936e667/mzaf_8513534528717301860.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2014-11-17",
+      "trackNumber": 15,
+      "url": "https://music.apple.com/us/album/the-hanging-tree-feat-jennifer-lawrence/1440859463?i=1440859825"
+    },
+    {
+      "albumName": "Gunfighter Ballads and Trail Songs",
+      "artistName": "Marty Robbins",
+      "artistUrl": "https://music.apple.com/us/artist/marty-robbins/208369",
+      "artwork": {
+        "bgColor": "a81a2c",
+        "hasP3": false,
+        "height": 600,
+        "textColor1": "f6e8e9",
+        "textColor2": "eabe8b",
+        "textColor3": "e6bec4",
+        "textColor4": "dd9d78",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/5a/d6/3c/mzi.gkdvgkge.jpg/300x300bb.jpg",
+        "width": 600
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Mack David & Jerry Livingston",
+      "discNumber": 1,
+      "durationInMillis": 170400,
+      "genreNames": [
+        "Country",
+        "Music",
+        "Honky Tonk",
+        "Urban Cowboy",
+        "Traditional Country",
+        "Rock",
+        "Pop"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USSM15800992",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "158517980",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ad/3c/69/ad3c69ef-87c2-8109-98d2-a800250062c6/mzaf_7068559274999697223.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "1959-01-01",
+      "trackNumber": 13,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/158516933?i=158517980"
+    },
+    {
+      "albumName": "Firefly",
+      "artistName": "Uriah Heep",
+      "artistUrl": "https://music.apple.com/us/artist/uriah-heep/139775",
+      "artwork": {
+        "bgColor": "283c77",
+        "hasP3": false,
+        "height": 4000,
+        "textColor1": "efbb8f",
+        "textColor2": "f6a465",
+        "textColor3": "c7a28a",
+        "textColor4": "cd8f68",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/26/95/c1/2695c17d-c474-16c7-0790-f6bee4355ce8/5414939544972.jpg/300x300bb.jpg",
+        "width": 4000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Jack Williams & Ken Hensley",
+      "discNumber": 1,
+      "durationInMillis": 221240,
+      "genreNames": [
+        "Rock",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": true,
+      "isrc": "GBAJE7700009",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1441026933",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/12/10/aa1210a5-f0b9-89a0-6e4e-c1be9dee1386/mzaf_15691682230547215772.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "1977-02-01",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1441026932?i=1441026933"
+    },
+    {
+      "albumName": "The Best of... Pt. 2",
+      "artistName": "Uriah Heep",
+      "artistUrl": "https://music.apple.com/us/artist/uriah-heep/139775",
+      "artwork": {
+        "bgColor": "161d26",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "cfdcf0",
+        "textColor2": "c2d6ee",
+        "textColor3": "aab5c8",
+        "textColor4": "a0b1c6",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/56/40/d7/5640d75d-f1e6-8e66-6cc5-592f5e55924e/5414939547577.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Jack Williams & Ken Hensley",
+      "discNumber": 1,
+      "durationInMillis": 222893,
+      "genreNames": [
+        "Rock",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": true,
+      "isrc": "GBAJE7700009",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1433900878",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/41/01/e5/4101e5c9-8854-ecec-4f72-fd42e6a5f7fb/mzaf_5298474971829396309.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "1977-02-01",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1433900863?i=1433900878"
+    },
+    {
+      "albumName": "The Hanging Tree (feat. Jessie Daniels)",
+      "artistName": "Taliesin Orchestra",
+      "artistUrl": "https://music.apple.com/us/artist/taliesin-orchestra/5300728",
+      "artwork": {
+        "bgColor": "6e83a0",
+        "hasP3": false,
+        "height": 1448,
+        "textColor1": "030404",
+        "textColor2": "111113",
+        "textColor3": "181d23",
+        "textColor4": "24282f",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/b6/26/70/b626706a-1605-dd3e-16bc-4ee76764e1a8/015095780263.jpg/300x300bb.jpg",
+        "width": 1448
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "discNumber": 1,
+      "durationInMillis": 166897,
+      "genreNames": [
+        "New Age",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "US5ED1200045",
+      "name": "The Hanging Tree (feat. Jessie Daniels)",
+      "playParams": {
+        "id": "553322857",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c5/c6/b5/c5c6b59e-d015-d721-2746-136acaae07a0/mzaf_1078911751306907992.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2012-08-14",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree-feat-jessie-daniels/553322852?i=553322857"
+    },
+    {
+      "albumName": "The Hanging Tree - Single",
+      "artistName": "The Hound + The Fox",
+      "artistUrl": "https://music.apple.com/us/artist/the-hound-the-fox/701207412",
+      "artwork": {
+        "bgColor": "262626",
+        "hasP3": false,
+        "height": 1500,
+        "textColor1": "f4f4f4",
+        "textColor2": "e9e9e9",
+        "textColor3": "cacaca",
+        "textColor4": "c2c2c2",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/67/05/21/67052165-3df9-ede3-127c-178bcc6ee007/aSbHa.png/300x300bb.jpg",
+        "width": 1500
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "discNumber": 1,
+      "durationInMillis": 160207,
+      "genreNames": [
+        "Alternative",
+        "Music",
+        "Pop"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USE830962284",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "963843734",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d2/3b/90/d23b9001-4053-eb15-7fb8-aaa3476cb024/mzaf_13641866990551188025.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2015-02-01",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/963843733?i=963843734"
+    },
+    {
+      "albumName": "The Hanging Tree (from The Hunger Games: The Ballad of Songbirds & Snakes) - Single",
+      "artistName": "Rachel Zegler",
+      "artistUrl": "https://music.apple.com/us/artist/rachel-zegler/1567468305",
+      "artwork": {
+        "bgColor": "3e2a0a",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "ecaf3a",
+        "textColor2": "eaa727",
+        "textColor3": "c99531",
+        "textColor4": "c88e21",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/31/09/e5/3109e5d1-3951-b1fd-420d-2fcf638b4784/23UM1IM21959.rgb.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "hi-res-lossless",
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Suzanne Collins & Wesley Schultz",
+      "discNumber": 1,
+      "durationInMillis": 143988,
+      "genreNames": [
+        "Soundtrack",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": true,
+      "isMasteredForItunes": true,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USUM72315358",
+      "name": "The Hanging Tree (from The Hunger Games: The Ballad of Songbirds & Snakes)",
+      "playParams": {
+        "id": "1711743768",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/fe/2b/69/fe2b6928-02d7-a170-e26e-3eadf55d929f/mzaf_500603189152718972.plus.aac.p.m4a"
+        }
+      ],
+      "releaseDate": "2023-11-05",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree-from-the-hunger-games-the/1711743766?i=1711743768"
+    },
+    {
+      "albumName": "The Hanging Tree - Single",
+      "artistName": "NOISETIME & Robin White",
+      "artistUrl": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewCollaboration?cc=us&ids=1554893928-1564668295",
+      "artwork": {
+        "bgColor": "271715",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "f1830d",
+        "textColor2": "fb6606",
+        "textColor3": "c96d0f",
+        "textColor4": "d15609",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/2e/0e/de2e0eac-4743-dbe9-b31f-40808e005a8b/199066117347.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Wesley Keith Schultz, Jeremy Caleb Fraites & Suzanne M Collins",
+      "discNumber": 1,
+      "durationInMillis": 136404,
+      "genreNames": [
+        "Dance",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "QMFME2458722",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1783378617",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/9c/cc/469cccd0-d678-1eb8-67bf-cbeb64392479/mzaf_3246015748505074426.plus.aac.p.m4a"
+        }
+      ],
+      "releaseDate": "2024-12-20",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1783378612?i=1783378617"
+    },
+    {
+      "albumName": "The Essential Marty Robbins (1951-1982)",
+      "artistName": "Marty Robbins",
+      "artistUrl": "https://music.apple.com/us/artist/marty-robbins/208369",
+      "artwork": {
+        "bgColor": "000000",
+        "hasP3": false,
+        "height": 600,
+        "textColor1": "f1dfcd",
+        "textColor2": "eabbb1",
+        "textColor3": "c1b2a4",
+        "textColor4": "bb968e",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/ff/b7/ec/mzi.apfeujew.jpg/300x300bb.jpg",
+        "width": 600
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Mack David & Jerry Livingston",
+      "discNumber": 1,
+      "durationInMillis": 170760,
+      "genreNames": [
+        "Country",
+        "Music",
+        "Rock",
+        "Urban Cowboy",
+        "Honky Tonk",
+        "Pop",
+        "Rock & Roll",
+        "Rockabilly",
+        "Traditional Country"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USSM15800992",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "202211581",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b9/83/ad/b983ad20-9415-f8c4-c021-c064b366b4a4/mzaf_15716911090795005704.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "1959-01-01",
+      "trackNumber": 18,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/202211123?i=202211581"
+    },
+    {
+      "albumName": "One Lonely Shadow",
+      "artistName": "Blue Moon Rising",
+      "artistUrl": "https://music.apple.com/us/artist/blue-moon-rising/213304094",
+      "artwork": {
+        "bgColor": "dac49f",
+        "hasP3": false,
+        "height": 1448,
+        "textColor1": "181513",
+        "textColor2": "202225",
+        "textColor3": "3f382f",
+        "textColor4": "45423e",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/fd/72/e0/mzi.qqiqceij.jpg/300x300bb.jpg",
+        "width": 1448
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "discNumber": 1,
+      "durationInMillis": 231384,
+      "genreNames": [
+        "Singer/Songwriter",
+        "Music",
+        "Country",
+        "Contemporary Bluegrass",
+        "Bluegrass"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USP4A0801202",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "352293418",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fa/51/67/fa5167f8-152e-4dae-e83e-0af7f6354c58/mzaf_954968147716035865.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2008-07-29",
+      "trackNumber": 2,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/352293416?i=352293418"
+    },
+    {
+      "albumName": "The Hanging Tree - Single",
+      "artistName": "Adriana Figueroa",
+      "artistUrl": "https://music.apple.com/us/artist/adriana-figueroa/511765994",
+      "artwork": {
+        "bgColor": "c8bc96",
+        "hasP3": false,
+        "height": 1500,
+        "textColor1": "1e0621",
+        "textColor2": "351128",
+        "textColor3": "402b38",
+        "textColor4": "52333e",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c1/4c/2d/c14c2d28-c4ca-37a8-de43-3698c0330036/6TZaz.png/300x300bb.jpg",
+        "width": 1500
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Adriana Figueroa & Suzanne Collins",
+      "discNumber": 1,
+      "durationInMillis": 121626,
+      "genreNames": [
+        "Soundtrack",
+        "Music",
+        "Vocal"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USE830947107",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "943684568",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/65/26/c7/6526c782-84c1-17f5-edee-d2f24b41cf2c/mzaf_10610732354136617619.plus.aac.p.m4a"
+        }
+      ],
+      "releaseDate": "2014-11-19",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/943684561?i=943684568"
+    },
+    {
+      "albumName": "The Hanging Tree - Single",
+      "artistName": "Tyler Ward",
+      "artistUrl": "https://music.apple.com/us/artist/tyler-ward/266414855",
+      "artwork": {
+        "bgColor": "010101",
+        "hasP3": false,
+        "height": 1500,
+        "textColor1": "f2b20b",
+        "textColor2": "e49a08",
+        "textColor3": "c28f09",
+        "textColor4": "b67b06",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/7b/dc/20/7bdc2049-bf42-7924-6d4d-3b15e26461fc/AT6zt.png/300x300bb.jpg",
+        "width": 1500
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "discNumber": 1,
+      "durationInMillis": 208422,
+      "genreNames": [
+        "Pop",
+        "Music",
+        "Rock"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USE830951465",
+      "name": "Hanging Tree",
+      "playParams": {
+        "id": "950931163",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a2/43/d6/a243d6dd-1993-19ef-143e-1d7b8fe3ec8d/mzaf_6236193637819065537.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2014-12-05",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/hanging-tree/950931073?i=950931163"
+    },
+    {
+      "albumName": "On the Rebound: 40th Anniversary Anthology",
+      "artistName": "Uriah Heep",
+      "artistUrl": "https://music.apple.com/us/artist/uriah-heep/139775",
+      "artwork": {
+        "bgColor": "081a13",
+        "hasP3": false,
+        "height": 1400,
+        "textColor1": "bfd3ae",
+        "textColor2": "dab990",
+        "textColor3": "9bae8f",
+        "textColor4": "b09977",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/3f/8c/1c/3f8c1c35-f4cc-e49f-c980-560141a782c4/5414939494970.jpg/300x300bb.jpg",
+        "width": 1400
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Jack Williams & Uriah Heep",
+      "discNumber": 2,
+      "durationInMillis": 220427,
+      "genreNames": [
+        "Hard Rock",
+        "Music",
+        "Rock"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": true,
+      "isrc": "GBAJE7700009",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1439522648",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4d/4b/15/4d4b152f-cdd5-46f7-5f69-77c3c59f776b/mzaf_8819505331592208252.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "1977-02-01",
+      "trackNumber": 10,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1439522469?i=1439522648"
+    },
+    {
+      "albumName": "The Hanging Tree - Single",
+      "artistName": "Jack Villa",
+      "artistUrl": "https://music.apple.com/us/artist/jack-villa/1500678808",
+      "artwork": {
+        "bgColor": "1c1c1f",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "ced5e5",
+        "textColor2": "c6c7cf",
+        "textColor3": "aab0bd",
+        "textColor4": "a4a5ac",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/f9/01/88f9012f-c408-d756-95ec-8a419b67c667/5063766088359_cover.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Jeremy Fraites, James Howard, Wesley Schultz & Suzanne Collins",
+      "discNumber": 1,
+      "durationInMillis": 238397,
+      "genreNames": [
+        "Dance",
+        "Music",
+        "Electronic"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": true,
+      "isrc": "SE5BU2072810",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1823907519",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/9b/c4/be9bc453-4241-5739-bea9-6d6510b98850/mzaf_408760594388111248.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2020-02-25",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1823907518?i=1823907519"
+    },
+    {
+      "albumName": "Covers, Vol. III",
+      "artistName": "Peter Hollens",
+      "artistUrl": "https://music.apple.com/us/artist/peter-hollens/377178143",
+      "artwork": {
+        "bgColor": "231326",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "f0b6a8",
+        "textColor2": "e3997f",
+        "textColor3": "c7968e",
+        "textColor4": "bd7e6d",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/73/51/43/73514323-4227-4e50-49a4-2b0ef001e026/a1c07967-a6d5-4362-87c5-85a7166a23c6.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "discNumber": 1,
+      "durationInMillis": 203207,
+      "genreNames": [
+        "Pop",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USQX91500146",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1249859003",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d1/dd/b0/d1ddb070-a416-ab0a-2bd0-7ae580adc5e3/mzaf_5630840667643383855.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2015-02-16",
+      "trackNumber": 2,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1249859001?i=1249859003"
+    },
+    {
+      "albumName": "Songs from Lucy Gray Baird, Volume 3 - Single",
+      "artistName": "Maiah Wynne",
+      "artistUrl": "https://music.apple.com/us/artist/maiah-wynne/1077058119",
+      "artwork": {
+        "bgColor": "313131",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "f3f3f3",
+        "textColor2": "d2d2d2",
+        "textColor3": "cccccc",
+        "textColor4": "b2b2b2",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e9/42/55/e94255e5-244a-ebf5-167f-8cbb14d9e2f8/artwork.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "hi-res-lossless",
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "James Newton Howard",
+      "discNumber": 1,
+      "durationInMillis": 164078,
+      "genreNames": [
+        "Folk",
+        "Music",
+        "Singer/Songwriter"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "QZHN52169710",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1566306104",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d8/58/50/d8585056-f393-193b-999b-0478960ecbe5/mzaf_1407383790215061154.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2020-06-25",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1566306101?i=1566306104"
+    },
+    {
+      "albumName": "The Hanging Tree - Single",
+      "artistName": "Maddie Wilson",
+      "artistUrl": "https://music.apple.com/us/artist/maddie-wilson/379425449",
+      "artwork": {
+        "bgColor": "3a322a",
+        "hasP3": false,
+        "height": 1500,
+        "textColor1": "dfc29a",
+        "textColor2": "d1bdaa",
+        "textColor3": "bea584",
+        "textColor4": "b2a191",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/5b/c4/f3/5bc4f3d5-7c06-8740-5aef-f8f969484d90/Tbnms.png/300x300bb.jpg",
+        "width": 1500
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "discNumber": 1,
+      "durationInMillis": 142429,
+      "genreNames": [
+        "Alternative",
+        "Music",
+        "Pop"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USE830958002",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "958796205",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/52/57/b0/5257b00a-1bf0-414e-2f34-74e4a549eee2/mzaf_9249672333518648018.plus.aac.p.m4a"
+        }
+      ],
+      "releaseDate": "2015-01-14",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/958796204?i=958796205"
+    },
+    {
+      "albumName": "Marty Robbins' All-Time Greatest Hits",
+      "artistName": "Marty Robbins",
+      "artistUrl": "https://music.apple.com/us/artist/marty-robbins/208369",
+      "artwork": {
+        "bgColor": "639797",
+        "hasP3": false,
+        "height": 586,
+        "textColor1": "05100e",
+        "textColor2": "08110c",
+        "textColor3": "182b29",
+        "textColor4": "1a2c28",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Features/57/61/f0/dj.vslltgfw.jpg/300x300bb.jpg",
+        "width": 600
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "M. David & Jay Livingston",
+      "discNumber": 1,
+      "durationInMillis": 171333,
+      "genreNames": [
+        "Country",
+        "Music",
+        "Rock",
+        "Traditional Country",
+        "Urban Cowboy",
+        "Pop",
+        "Rockabilly",
+        "Honky Tonk"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USSM19905583",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "192657782",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c0/b9/b4/c0b9b425-baa3-0698-341a-9330aa763f67/mzaf_4597478765529496436.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "1972-01-01",
+      "trackNumber": 13,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/192657211?i=192657782"
+    },
+    {
+      "albumName": "Freya, Vol. 1 - EP",
+      "artistName": "Freya Catherine & Jack Victor",
+      "artistUrl": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewCollaboration?cc=us&ids=972006019-1412761063",
+      "artwork": {
+        "bgColor": "fffff6",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "100804",
+        "textColor2": "231603",
+        "textColor3": "403a34",
+        "textColor4": "4f4533",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fc/52/6e/fc526e05-36d0-3d88-33aa-77d9fb3c2722/841234104085_cover.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "discNumber": 1,
+      "durationInMillis": 129140,
+      "genreNames": [
+        "Pop",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USE830962959",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1555133853",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/b9/51/73/b95173de-f528-46ed-b6d0-1850163b336c/mzaf_9799912198773345950.plus.aac.p.m4a"
+        }
+      ],
+      "releaseDate": "2015-02-27",
+      "trackNumber": 4,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1555133848?i=1555133853"
+    },
+    {
+      "albumName": "Hell Bent For Leather!",
+      "artistName": "Frankie Laine",
+      "artistUrl": "https://music.apple.com/us/artist/frankie-laine/238471",
+      "artwork": {
+        "bgColor": "645336",
+        "hasP3": false,
+        "height": 3600,
+        "textColor1": "f5df99",
+        "textColor2": "e4c486",
+        "textColor3": "d8c385",
+        "textColor4": "caad76",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/4f/c2/ed/4fc2ed23-cc6d-0a55-809a-31f753e36bc5/886446288611.jpg/300x300bb.jpg",
+        "width": 3600
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Mac David & Jerry Livingston",
+      "discNumber": 1,
+      "durationInMillis": 136973,
+      "genreNames": [
+        "Pop",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USSM16001169",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1378711292",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5b/ca/65/5bca659f-6f28-2c78-ce33-9f613f68f793/mzaf_3144359637089555575.plus.aac.p.m4a"
+        }
+      ],
+      "releaseDate": "1961-01-01",
+      "trackNumber": 11,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1378710725?i=1378711292"
+    },
+    {
+      "albumName": "Metamorphosis",
+      "artistName": "The Dark Side of the Moon",
+      "artistUrl": "https://music.apple.com/us/artist/the-dark-side-of-the-moon/1577812052",
+      "artwork": {
+        "bgColor": "140b0e",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "b7d7e2",
+        "textColor2": "aeced8",
+        "textColor3": "96aeb7",
+        "textColor4": "8fa7b0",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/7a/95/b37a958b-66dc-3b2a-98ef-34cbbdc3175e/840588177882.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Schultz Wesley Keith, Fraites Jeremy Caleb & COLLINS SUZANNE M",
+      "discNumber": 1,
+      "durationInMillis": 236427,
+      "genreNames": [
+        "Metal",
+        "Music",
+        "Rock"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": true,
+      "isrc": "ATN262109219",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1674234823",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/fc/54/17fc543e-3b3c-3f33-fd3e-5e817569e65a/mzaf_15778051749537151877.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2023-05-12",
+      "trackNumber": 10,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1674233408?i=1674234823"
+    },
+    {
+      "albumName": "Best of Piano Movie Themes No.4",
+      "artistName": "Jonas Kvarnström",
+      "artistUrl": "https://music.apple.com/us/artist/jonas-kvarnstr%C3%B6m/521073242",
+      "artwork": {
+        "bgColor": "d9d1cb",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "010000",
+        "textColor2": "39302a",
+        "textColor3": "2c2a28",
+        "textColor4": "59504a",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/04/00/04040049-6e34-ff4e-8607-4075845ebf00/artwork.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Jeremiah Fraites Wesley Schultz Suzanne Collins",
+      "discNumber": 1,
+      "durationInMillis": 180047,
+      "genreNames": [
+        "Worldwide",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "DEY691500030",
+      "name": "The Hanging Tree (From \"The Hunger Games: Mockingjay, Pt. 1\") (feat. Zo) [Orchestral & Choral Version]",
+      "playParams": {
+        "id": "1863725927",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/ee/4d/38ee4df0-09d2-b454-56ff-eccd1ffb3fc0/mzaf_4864366038757597256.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2015-02-11",
+      "trackNumber": 2,
+      "url": "https://music.apple.com/us/album/the-hanging-tree-from-the-hunger-games-mockingjay-pt/1863725925?i=1863725927"
+    },
+    {
+      "albumName": "The Hanging Tree - Single",
+      "artistName": "Braaheim, ILYAA & EMMY",
+      "artistUrl": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewCollaboration?cc=us&ids=1356377051-1244270710-1145382280",
+      "artwork": {
+        "bgColor": "37363b",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "e3dae5",
+        "textColor2": "dfd3db",
+        "textColor3": "c0b9c3",
+        "textColor4": "bdb3bb",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/c1/8c/4ec18cdf-b7ab-7ff7-b6d0-008b0e3051c1/5063561669395_cover.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Jeremiah Fraites, Suzanne Collins & Wesley Schultz",
+      "discNumber": 1,
+      "durationInMillis": 113147,
+      "genreNames": [
+        "Electronic",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": true,
+      "isrc": "NLT2H2401090",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1762007486",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/af/88/87af8888-4ef2-72d8-f41f-b15ba46570c2/mzaf_14272840535438946959.plus.aac.p.m4a"
+        }
+      ],
+      "releaseDate": "2024-09-05",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1762007483?i=1762007486"
+    },
+    {
+      "albumName": "Reader of the Runes - Rapture",
+      "artistName": "Elvenking",
+      "artistUrl": "https://music.apple.com/us/artist/elvenking/80081895",
+      "artwork": {
+        "bgColor": "323636",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "ceddde",
+        "textColor2": "bdcdcd",
+        "textColor3": "afbbbc",
+        "textColor4": "a1afaf",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e5/63/57/e56357c5-4142-3673-873c-573f854b9b7d/cover.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Davide Moras, Aydan & Mattia Carli",
+      "discNumber": 1,
+      "durationInMillis": 267240,
+      "genreNames": [
+        "Metal",
+        "Music",
+        "Rock"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": true,
+      "isrc": "DEU602310320",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1655641848",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/b1/c5/d9/b1c5d925-c14d-3fd2-b5e0-01abc57a0143/mzaf_9469178174460733498.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2023-04-28",
+      "trackNumber": 2,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1655641603?i=1655641848"
+    },
+    {
+      "albumName": "A Lifetime of Song",
+      "artistName": "Marty Robbins",
+      "artistUrl": "https://music.apple.com/us/artist/marty-robbins/208369",
+      "artwork": {
+        "bgColor": "271111",
+        "hasP3": false,
+        "height": 600,
+        "textColor1": "e6b899",
+        "textColor2": "dea47a",
+        "textColor3": "c0977e",
+        "textColor4": "b98765",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/d8/4c/3a/mzi.nkwlvxix.jpg/300x300bb.jpg",
+        "width": 600
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Mack David & Jerry Livingston",
+      "discNumber": 1,
+      "durationInMillis": 172667,
+      "genreNames": [
+        "Country",
+        "Music",
+        "Rock",
+        "Traditional Country",
+        "Honky Tonk",
+        "Urban Cowboy",
+        "Rockabilly",
+        "Pop"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USSM15800992",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "201411058",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fa/dd/83/fadd8337-c97b-81b2-172e-7f53a04ee2af/mzaf_12464336042684319890.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "1983-01-01",
+      "trackNumber": 13,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/201407530?i=201411058"
+    },
+    {
+      "albumName": "The Hanging Tree - Single",
+      "artistName": "Ginny Di",
+      "artistUrl": "https://music.apple.com/us/artist/ginny-di/933403070",
+      "artwork": {
+        "bgColor": "121019",
+        "hasP3": false,
+        "height": 1500,
+        "textColor1": "dbbc86",
+        "textColor2": "dfad71",
+        "textColor3": "b39a70",
+        "textColor4": "b68d60",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/d5/29/ff/d529ff73-b76c-ef01-8d51-fc35eb95e51c/FYn5h.png/300x300bb.jpg",
+        "width": 1500
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "discNumber": 1,
+      "durationInMillis": 125202,
+      "genreNames": [
+        "Soundtrack",
+        "Music",
+        "Vocal"
+      ],
+      "hasLyrics": false,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USE830949180",
+      "name": "The Hanging Tree (feat. Matt Hocker)",
+      "playParams": {
+        "id": "947067329",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/84/e8/a1/84e8a1fe-f972-ab75-0b8a-1e7139b3c9fd/mzaf_18431007215609446503.plus.aac.p.m4a"
+        }
+      ],
+      "releaseDate": "2014-11-24",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree-feat-matt-hocker/947067322?i=947067329"
+    },
+    {
+      "albumName": "The Hanging Tree (From \"The Hunger Games: Mockingjay, Pt. 1\") (feat. ZO) [Orchestral & Choral Version] - Single",
+      "artistName": "Jonas Kvarnström",
+      "artistUrl": "https://music.apple.com/us/artist/jonas-kvarnstr%C3%B6m/521073242",
+      "artwork": {
+        "bgColor": "000203",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "dbb525",
+        "textColor2": "f67606",
+        "textColor3": "af911e",
+        "textColor4": "c55e05",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/ef/2d/c0ef2df3-1ef0-d270-988a-df884367d529/artwork.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Wesley Schultz Jeremiah Fraites Suzanne Collins",
+      "discNumber": 1,
+      "durationInMillis": 180047,
+      "genreNames": [
+        "Soundtrack",
+        "Music",
+        "Worldwide"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "DEY691500030",
+      "name": "The Hanging Tree (From \"The Hunger Games: Mockingjay, Pt. 1\") (feat. ZO) [Orchestral & Choral Version]",
+      "playParams": {
+        "id": "1863984325",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/66/ab/de66ab75-b9de-4648-7b7f-cf104664ee9d/mzaf_1270770036792134210.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2015-02-11",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree-from-the-hunger-games-mockingjay-pt/1863984324?i=1863984325"
+    },
+    {
+      "albumName": "Berlin",
+      "artistName": "Jamie-Lee Kriewitz",
+      "artistUrl": "https://music.apple.com/us/artist/jamie-lee-kriewitz/1098608814",
+      "artwork": {
+        "bgColor": "090d0e",
+        "hasP3": false,
+        "height": 1500,
+        "textColor1": "d9d9db",
+        "textColor2": "e37da2",
+        "textColor3": "afb0b2",
+        "textColor4": "b76784",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/57/43/6f/57436f85-c0ea-7850-9da6-03a62c6779d8/00602547771254.rgb.jpg/300x300bb.jpg",
+        "width": 1500
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Suzanne M Collins, Jeremiah Fraites, James Newton Howard & Wesley Keith Schultz",
+      "discNumber": 1,
+      "durationInMillis": 144733,
+      "genreNames": [
+        "Pop",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "DEUM71601192",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1442691915",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/53/15/d4/5315d43a-00e5-28e7-06a6-cf0db9cdcf85/mzaf_3714269621318499546.plus.aac.p.m4a"
+        }
+      ],
+      "releaseDate": "2016-04-29",
+      "trackNumber": 7,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1442691290?i=1442691915"
+    },
+    {
+      "albumName": "The Hanging Tree - Single",
+      "artistName": "Hunger Game",
+      "artistUrl": "https://music.apple.com/us/artist/hunger-game/960189456",
+      "artwork": {
+        "bgColor": "ffffff",
+        "hasP3": false,
+        "height": 1999,
+        "textColor1": "303111",
+        "textColor2": "103c1f",
+        "textColor3": "595a40",
+        "textColor4": "40634b",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/e9/35/5b/e9355be5-0f91-3b62-7c60-cdd98f4a1403/cover_10085462.jpg/300x300bb.jpg",
+        "width": 1999
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Jeremiah Caleb Fraites & Wesley Keith Schultz",
+      "discNumber": 1,
+      "durationInMillis": 218520,
+      "genreNames": [
+        "Pop",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "DEZ921500021",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "960189459",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/3a/22/30/3a2230d6-f648-cdcf-0c6f-01e41c0e64c8/mzaf_6798471415943033160.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2015-01-22",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/960189273?i=960189459"
+    },
+    {
+      "albumName": "The Visitor Remastered",
+      "artistName": "Arena",
+      "artistUrl": "https://music.apple.com/us/artist/arena/1123782833",
+      "artwork": {
+        "bgColor": "0d221a",
+        "hasP3": false,
+        "height": 1400,
+        "textColor1": "d4f4e4",
+        "textColor2": "b6d3cb",
+        "textColor3": "accabb",
+        "textColor4": "94b0a8",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ba/33/bc/ba33bc97-c028-8a6e-3f08-a9824f34ef78/5060486620203.jpg/300x300bb.jpg",
+        "width": 1400
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Clive Nolan, John Mitchell, John Jowitt & Michael James Pointer",
+      "discNumber": 1,
+      "durationInMillis": 429662,
+      "genreNames": [
+        "Rock",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": true,
+      "isrc": "USCGH1892059",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1349929033",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3c/ad/c3/3cadc38c-341e-f59d-7188-d596b476ec92/mzaf_8651392202289008485.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "1998-10-12",
+      "trackNumber": 5,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1349928958?i=1349929033"
+    },
+    {
+      "albumName": "The Hanging Tree (Reynor Remix) - Single",
+      "artistName": "Jack Villa",
+      "artistUrl": "https://music.apple.com/us/artist/jack-villa/1500678808",
+      "artwork": {
+        "bgColor": "201d1c",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "f9c272",
+        "textColor2": "e7ab62",
+        "textColor3": "cea160",
+        "textColor4": "bf8e54",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/c7/a3/04c7a321-d4c5-cd7e-a65f-a78cc1760da1/5063785035419_cover.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Jeremy Fraites, James Howard, Wesley Schultz & Suzanne Collins",
+      "discNumber": 1,
+      "durationInMillis": 154223,
+      "genreNames": [
+        "Dance",
+        "Music",
+        "Electronic"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": true,
+      "isrc": "GX8KD2372273",
+      "name": "The Hanging Tree (Reynor Remix)",
+      "playParams": {
+        "id": "1823908499",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/5d/2b/3f5d2b79-6746-2884-e808-7ec5d0f18bd9/mzaf_922079718890336885.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2023-03-24",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree-reynor-remix/1823908493?i=1823908499"
+    },
+    {
+      "albumName": "The Hanging Tree - Single",
+      "artistName": "Taylor Davis",
+      "artistUrl": "https://music.apple.com/us/artist/taylor-davis/538215725",
+      "artwork": {
+        "bgColor": "13131c",
+        "hasP3": false,
+        "height": 1500,
+        "textColor1": "d0cab4",
+        "textColor2": "f6b08d",
+        "textColor3": "aaa696",
+        "textColor4": "c99176",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/c9/d9/9d/c9d99d82-64d3-315e-4baf-a730fb1c1e90/7ekVw.png/300x300bb.jpg",
+        "width": 1500
+      },
+      "audioLocale": "zxx",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "discNumber": 1,
+      "durationInMillis": 152038,
+      "genreNames": [
+        "Soundtrack",
+        "Music",
+        "Pop"
+      ],
+      "hasLyrics": false,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USE830954576",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "954654175",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a9/9d/fa/a99dfa0f-079c-fcd9-a63b-ced8f2d789d8/mzaf_12204242166904647100.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2014-12-30",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/954654174?i=954654175"
+    },
+    {
+      "albumName": "The Hanging Tree - Single",
+      "artistName": "aeseaes",
+      "artistUrl": "https://music.apple.com/us/artist/aeseaes/1300372817",
+      "artwork": {
+        "bgColor": "8f9ca4",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "050404",
+        "textColor2": "050404",
+        "textColor3": "202224",
+        "textColor4": "202324",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/fb/60/67fb606e-089e-d100-7b11-2d9e6cd9008b/199891256167_cover.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Wesley Schultz",
+      "discNumber": 1,
+      "durationInMillis": 108093,
+      "genreNames": [
+        "Folk",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "QZZEB2559656",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1864736480",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/1e/46/751e46bd-a42d-bebc-3cec-e9b71afaa56f/mzaf_3471887699744488231.plus.aac.p.m4a"
+        }
+      ],
+      "releaseDate": "2026-01-16",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1864736479?i=1864736480"
+    },
+    {
+      "albumName": "Hollywood Gala",
+      "artistName": "Danish National Junior Choir, Ludwig Wicki, Danish National Symphony Orchestra, Andrea Lykke & Diluckshan Jeyaratnam",
+      "artistUrl": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewCollaboration?cc=us&ids=204418499-459458485-61898722-1570747828-858364868",
+      "artwork": {
+        "bgColor": "1e1e1c",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "cfd0e7",
+        "textColor2": "b7c5e8",
+        "textColor3": "abacbe",
+        "textColor4": "98a4bf",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1a/7b/33/1a7b3353-305c-2a32-8763-d90faa69f117/880242692207.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "attribution": "James Newton Howard",
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "atmos",
+        "lossless",
+        "lossy-stereo",
+        "spatial"
+      ],
+      "composerName": "James Newton Howard",
+      "discNumber": 1,
+      "durationInMillis": 222281,
+      "genreNames": [
+        "Classical Crossover",
+        "Music",
+        "Classical"
+      ],
+      "hasLyrics": false,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": true,
+      "isMasteredForItunes": true,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "DEU901501586",
+      "movementCount": 0,
+      "movementName": "The Hanging Tree",
+      "movementNumber": 0,
+      "name": "The Hanging Tree (From \"The Hunger Games: Mockingjay\")",
+      "playParams": {
+        "id": "1649878052",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/0e/62/f90e629c-fa28-3011-2a98-2a5c7f6dcaac/mzaf_1125425929260972945.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2022-11-25",
+      "trackNumber": 16,
+      "url": "https://music.apple.com/us/album/the-hanging-tree-from-the-hunger-games-mockingjay/1649877454?i=1649878052",
+      "workName": "The Hanging Tree"
+    },
+    {
+      "albumName": "The Hanging Tree - Single",
+      "artistName": "Amistat",
+      "artistUrl": "https://music.apple.com/us/artist/amistat/673837315",
+      "artwork": {
+        "bgColor": "f5d9b6",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "100602",
+        "textColor2": "0e0806",
+        "textColor3": "3d3026",
+        "textColor4": "3c3129",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/bf/ae/9e/bfae9e21-cabb-9720-56a1-94d1dca595f3/067003444163.png/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Jeremy Caleb Fraites, Wesley Keith Schultz & Suzanne M Collins",
+      "discNumber": 1,
+      "durationInMillis": 148358,
+      "genreNames": [
+        "Singer/Songwriter",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "AUWOB2100001",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1659917203",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/a0/91/55/a0915541-690d-4647-bc6b-0fed7e196a93/mzaf_10377320190463341223.plus.aac.p.m4a"
+        }
+      ],
+      "releaseDate": "2021-02-26",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1659917199?i=1659917203"
+    },
+    {
+      "albumName": "Songs from Lucy Gray Baird",
+      "artistName": "Maiah Wynne",
+      "artistUrl": "https://music.apple.com/us/artist/maiah-wynne/1077058119",
+      "artwork": {
+        "bgColor": "141617",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "e7cbb3",
+        "textColor2": "dcbea2",
+        "textColor3": "bca794",
+        "textColor4": "b49c86",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/04/c5/13/04c513c2-45b8-104f-fbb4-bbf3cef3a286/artwork.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "hi-res-lossless",
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Suzanne Collins Wesley Schultz",
+      "discNumber": 1,
+      "durationInMillis": 164078,
+      "genreNames": [
+        "Folk",
+        "Music",
+        "Singer/Songwriter"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "QZHN52169710",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "1719595639",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/8b/6a/82/8b6a8202-0745-b1e1-13ed-189237e7f4ed/mzaf_10453726169734202282.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2020-06-25",
+      "trackNumber": 9,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/1719595441?i=1719595639"
+    },
+    {
+      "albumName": "The Hanging Tree (Workout Mix) - Single",
+      "artistName": "The Workout Crew",
+      "artistUrl": "https://music.apple.com/us/artist/the-workout-crew/923382334",
+      "artwork": {
+        "bgColor": "0b0905",
+        "hasP3": false,
+        "height": 1500,
+        "textColor1": "d5d6d5",
+        "textColor2": "c7c4b6",
+        "textColor3": "adadab",
+        "textColor4": "a19e92",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/d5/f7/1f/d5f71fad-1a86-34d7-4a4f-6ef758f64274/cover.jpg/300x300bb.jpg",
+        "width": 1500
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "Suzanne Collins, Jeremiah Caleb Fraites & Wesley Schultz",
+      "discNumber": 1,
+      "durationInMillis": 181034,
+      "genreNames": [
+        "Fitness & Workout",
+        "Music"
+      ],
+      "hasLyrics": true,
+      "hasTimeSyncedLyrics": true,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": true,
+      "isrc": "DEY691400155",
+      "name": "The Hanging Tree (Workout Mix)",
+      "playParams": {
+        "id": "957372769",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/96/ab/25/96ab2505-d8dc-63a5-884b-5d5a1fe1fe06/mzaf_3591495115803137978.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2015-01-12",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree-workout-mix/957372767?i=957372769"
+    },
+    {
+      "albumName": "35 Top Hits, Vol. 9 - Workout Mixes (Unmixed Workout Music Ideal for Gym, Jogging, Running, Cycling, Cardio and Fitness)",
+      "artistName": "Power Music Workout",
+      "artistUrl": "https://music.apple.com/us/artist/power-music-workout/112115157",
+      "artwork": {
+        "bgColor": "f56237",
+        "hasP3": false,
+        "height": 2400,
+        "textColor1": "05090c",
+        "textColor2": "002126",
+        "textColor3": "351b14",
+        "textColor4": "312e29",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/65/9c/26/659c2681-3a67-50c9-9701-da155a3a60eb/35TopHitsWorkout9_2400.jpg/300x300bb.jpg",
+        "width": 2400
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "discNumber": 1,
+      "durationInMillis": 222046,
+      "genreNames": [
+        "Fitness & Workout",
+        "Music",
+        "Dance"
+      ],
+      "hasLyrics": false,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USCBK1510117",
+      "name": "The Hanging Tree (Workout Mix 140 BPM)",
+      "playParams": {
+        "id": "967415097",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/83/01/60/8301605c-5a83-483e-4856-ea5959acdb5a/mzaf_3684832460096012110.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2015-02-17",
+      "trackNumber": 23,
+      "url": "https://music.apple.com/us/album/the-hanging-tree-workout-mix-140-bpm/967414564?i=967415097"
+    },
+    {
+      "albumName": "The Hanging Tree - Single",
+      "artistName": "Juggernoud1 & Karliene",
+      "artistUrl": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewCollaboration?cc=us&ids=572735498-666276824",
+      "artwork": {
+        "bgColor": "2d2d2d",
+        "hasP3": false,
+        "height": 1500,
+        "textColor1": "e7e7e7",
+        "textColor2": "d1d1d1",
+        "textColor3": "c1c1c1",
+        "textColor4": "b0b0b0",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/a6/45/e8/a645e83e-430f-3764-7dcb-16639a413a60/7YzC7.png/300x300bb.jpg",
+        "width": 1500
+      },
+      "audioLocale": "en-US",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "discNumber": 1,
+      "durationInMillis": 211700,
+      "genreNames": [
+        "Soundtrack",
+        "Music",
+        "Pop"
+      ],
+      "hasLyrics": false,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USE830959956",
+      "name": "The Hanging Tree (Duet)",
+      "playParams": {
+        "id": "960805911",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/51/17/c6/5117c6bc-7104-93f8-23af-3e4660d0f706/mzaf_9799942691889581440.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2015-01-22",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree-duet/960805910?i=960805911"
+    },
+    {
+      "albumName": "The Hanging Tree (Instrumental) - Single",
+      "artistName": "Taylor Davis",
+      "artistUrl": "https://music.apple.com/us/artist/taylor-davis/538215725",
+      "artwork": {
+        "bgColor": "14141c",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "dddddf",
+        "textColor2": "cfc8b4",
+        "textColor3": "b5b5b8",
+        "textColor4": "a9a496",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/bf/9f/07/bf9f0754-8941-16f3-ef4a-2de20189221b/artwork.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "audioLocale": "zxx",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "composerName": "James Newton Howard",
+      "discNumber": 1,
+      "durationInMillis": 150091,
+      "genreNames": [
+        "Pop",
+        "Music",
+        "Worldwide"
+      ],
+      "hasLyrics": false,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "QZARB1867603",
+      "name": "The Hanging Tree (Instrumental)",
+      "playParams": {
+        "id": "1349879819",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/85/56/af/8556af2f-37ad-331d-65fa-7fb63881d392/mzaf_16605628248774085628.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2018-02-16",
+      "trackNumber": 1,
+      "url": "https://music.apple.com/us/album/the-hanging-tree-instrumental/1349879816?i=1349879819"
+    },
+    {
+      "albumName": "Cinéma",
+      "artistName": "Esther Abrami, The City of Prague Philharmonic Orchestra & Ben Palmer",
+      "artistUrl": "https://music.apple.com/WebObjects/MZStore.woa/wa/viewCollaboration?cc=us&ids=1310973207-73417501-1451239094",
+      "artwork": {
+        "bgColor": "66aea9",
+        "hasP3": false,
+        "height": 3000,
+        "textColor1": "0e0a0f",
+        "textColor2": "161c20",
+        "textColor3": "1f2b2e",
+        "textColor4": "26393b",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0c/52/bc/0c52bc0e-90e0-c28b-49fd-f0d507daf965/196589679086.jpg/300x300bb.jpg",
+        "width": 3000
+      },
+      "attribution": "James Newton Howard",
+      "audioLocale": "zxx",
+      "audioTraits": [
+        "atmos",
+        "lossless",
+        "lossy-stereo",
+        "spatial"
+      ],
+      "composerName": "James Newton Howard",
+      "discNumber": 1,
+      "durationInMillis": 193208,
+      "genreNames": [
+        "Classical Crossover",
+        "Music",
+        "Classical"
+      ],
+      "hasLyrics": false,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": true,
+      "isMasteredForItunes": true,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "DEE862300590",
+      "movementCount": 0,
+      "movementName": "The Hanging Tree (From \"The Hunger Games: Mockingjay, Pt. 1\")",
+      "movementNumber": 0,
+      "name": "The Hanging Tree (From \"The Hunger Games: Mockingjay, Pt. 1\")",
+      "playParams": {
+        "id": "1681152662",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/73/db/3073dbac-bf16-f2b2-f585-0cfda5f75d63/mzaf_2591786576516262468.plus.aac.ep.m4a"
+        }
+      ],
+      "releaseDate": "2023-09-22",
+      "trackNumber": 8,
+      "url": "https://music.apple.com/us/album/the-hanging-tree-from-the-hunger-games-mockingjay-pt-1/1681152494?i=1681152662",
+      "workName": "The Hanging Tree (From \"The Hunger Games: Mockingjay, Pt. 1\")"
+    },
+    {
+      "albumName": "The Greatest Western Themes",
+      "artistName": "The Ghost Rider Orchestra",
+      "artistUrl": "https://music.apple.com/us/artist/the-ghost-rider-orchestra/26088668",
+      "artwork": {
+        "bgColor": "2c170f",
+        "hasP3": false,
+        "height": 600,
+        "textColor1": "eeb253",
+        "textColor2": "e3a751",
+        "textColor3": "c79345",
+        "textColor4": "be8a43",
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/b7/ed/9f/b7ed9f00-b7c7-b7a2-0c09-bce93aa5db19/dj.hufibpws.jpg/300x300bb.jpg",
+        "width": 600
+      },
+      "audioLocale": "zxx",
+      "audioTraits": [
+        "lossless",
+        "lossy-stereo"
+      ],
+      "discNumber": 1,
+      "durationInMillis": 132621,
+      "genreNames": [
+        "Country",
+        "Music",
+        "Classical",
+        "Easy Listening",
+        "Soundtrack",
+        "Jazz"
+      ],
+      "hasLyrics": false,
+      "hasTimeSyncedLyrics": false,
+      "isAppleDigitalMaster": false,
+      "isMasteredForItunes": false,
+      "isVocalAttenuationAllowed": false,
+      "isrc": "USDEI8603114",
+      "name": "The Hanging Tree",
+      "playParams": {
+        "id": "26088744",
+        "kind": "song"
+      },
+      "previews": [
+        {
+          "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/05/96/e3/0596e3cc-dc53-ae46-8fd2-25968bf2108d/mzaf_7803608416811155280.plus.aac.p.m4a"
+        }
+      ],
+      "releaseDate": "1986-01-01",
+      "trackNumber": 11,
+      "url": "https://music.apple.com/us/album/the-hanging-tree/26088749?i=26088744"
+    }
+  ]
+}
