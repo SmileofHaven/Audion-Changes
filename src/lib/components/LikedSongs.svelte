@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { getLikedTracks, exportLikedSongsZip, type Track } from "$lib/api/tauri";
+    import { getLikedTracks, exportLikedSongsZip, exportLikedSongsM3u, exportLikedSongsFolder, type Track } from "$lib/api/tauri";
     import { likedTrackIds } from "$lib/stores/liked";
     import { playTracks, shuffle, addToQueue } from "$lib/stores/player";
     import { contextMenu } from "$lib/stores/ui";
@@ -63,6 +63,36 @@
         }
     }
 
+    async function handleExportM3u() {
+        if (tracks.length === 0) return;
+        try {
+            addToast("Exporting…", "info");
+            const result = await exportLikedSongsM3u();
+            if (!result) return; // user cancelled picker
+            addToast(`Exported ${result.track_count} track${result.track_count === 1 ? "" : "s"}`, "success");
+        } catch (err) {
+            console.error("[LikedSongs] exportM3u failed:", err);
+            addToast(`Export failed: ${err}`, "error");
+        }
+    }
+
+    async function handleExportFolder() {
+        if (tracks.length === 0) return;
+        try {
+            addToast("Exporting…", "info");
+            const result = await exportLikedSongsFolder();
+            if (!result) return; // user cancelled picker
+            const exported = result.trackCount - result.skippedCount;
+            const skippedMsg = result.skippedCount > 0
+                ? ` (${result.skippedCount} streaming-only track${result.skippedCount === 1 ? "" : "s"} skipped)`
+                : "";
+            addToast(`Exported ${exported} track${exported === 1 ? "" : "s"} to ${result.destDir}${skippedMsg}`, "success");
+        } catch (err) {
+            console.error("[LikedSongs] exportFolder failed:", err);
+            addToast(`Export failed: ${err}`, "error");
+        }
+    }
+
     function handleHeaderContextMenu(e: MouseEvent) {
         e.preventDefault();
         contextMenu.set({
@@ -76,6 +106,8 @@
                     if (tracks.length > 0) addToQueue(tracks);
                 },
                 onExportZip: handleExportZip,
+                onExportM3u: handleExportM3u,
+                onExportFolder: handleExportFolder,
                 t: $_,
             }),
         });

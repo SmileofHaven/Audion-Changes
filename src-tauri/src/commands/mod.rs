@@ -14,6 +14,10 @@ pub mod playlist;
 pub mod plugin;
 pub mod sync;
 pub mod export;
+pub mod import;
+pub mod m3u;
+pub mod folder_export;
+pub mod pipeline;
 
 pub use activity::*;
 pub use app_settings::*;
@@ -30,3 +34,6 @@ pub use plugin::*;
 pub use covers::*;
 pub use sync::*;
 pub use export::*;
+pub use import::*;
+pub use m3u::*;
+pub use folder_export::*;

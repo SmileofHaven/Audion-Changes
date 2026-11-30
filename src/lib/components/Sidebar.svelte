@@ -41,6 +41,9 @@
         deletePlaylist,
         type Playlist,
         getPlaylistTracks,
+        exportPlaylistZip,
+        exportPlaylistM3u,
+        exportPlaylistFolder,
     } from "$lib/api/tauri";
     import { playlistCovers } from "$lib/stores/playlistCovers";
     import { progressiveScan } from "$lib/stores/progressiveScan";
@@ -289,9 +292,53 @@
                 onAddToQueue: () => handleAddToQueue(playlist.id),
                 // no onRename: factory falls back to inline prompt + renamePlaylist
                 onDelete: () => handleDeletePlaylist(playlist.id, playlist.name),
+                onExportZip: () => handleExportZip(playlist),
+                onExportM3u: () => handleExportM3u(playlist),
+                onExportFolder: () => handleExportFolder(playlist),
                 t: $_,
             }),
         });
+    }
+
+    async function handleExportZip(playlist: Playlist) {
+        try {
+            addToast("Exporting…", "info");
+            const result = await exportPlaylistZip(playlist.id, playlist.name);
+            if (!result) return; // user cancelled
+            const exported = result.track_count - result.skipped_count;
+            const skippedMsg = result.skipped_count > 0
+                ? ` (${result.skipped_count} streaming-only track${result.skipped_count === 1 ? "" : "s"} skipped)`
+                : "";
+            addToast(`Exported ${exported} track${exported === 1 ? "" : "s"}${skippedMsg}`, "success");
+        } catch (err) {
+            addToast(`Export failed: ${err}`, "error");
+        }
+    }
+
+    async function handleExportM3u(playlist: Playlist) {
+        try {
+            addToast("Exporting…", "info");
+            const result = await exportPlaylistM3u(playlist.id, playlist.name);
+            if (!result) return; // user cancelled
+            addToast(`Exported ${result.track_count} track${result.track_count === 1 ? "" : "s"}`, "success");
+        } catch (err) {
+            addToast(`Export failed: ${err}`, "error");
+        }
+    }
+
+    async function handleExportFolder(playlist: Playlist) {
+        try {
+            addToast("Exporting…", "info");
+            const result = await exportPlaylistFolder(playlist.id);
+            if (!result) return; // user cancelled
+            const exported = result.trackCount - result.skippedCount;
+            const skippedMsg = result.skippedCount > 0
+                ? ` (${result.skippedCount} streaming-only track${result.skippedCount === 1 ? "" : "s"} skipped)`
+                : "";
+            addToast(`Exported ${exported} track${exported === 1 ? "" : "s"} to ${result.destDir}${skippedMsg}`, "success");
+        } catch (err) {
+            addToast(`Export failed: ${err}`, "error");
+        }
     }
 
     // Playlist pinning logic

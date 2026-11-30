@@ -636,8 +636,123 @@ export async function exportLikedSongsZip(): Promise<ExportPlaylistResult | null
     );
 }
 
+export async function exportLikedSongsM3u(): Promise<ExportPlaylistM3uResult | null> {
+    return exportM3u(
+        'Liked Songs.m3u8',
+        'Export Liked Songs as M3U',
+        'export_liked_songs_m3u',
+    );
+}
+
+export async function exportLikedSongsFolder(): Promise<ExportPlaylistFolderResult | null> {
+    const destDir = await pickFolder();
+    if (!destDir) return null;
+    return await invoke('export_liked_songs_folder', { destDir });
+}
+
 export async function beginFolderImport(folderPath: string): Promise<number> {
     return await invoke('begin_folder_import', { folderPath });
+}
+
+export interface ImportPlaylistZipResult {
+    playlistId: number;
+    trackCount: number;
+    addedCount: number;
+    matchedCount: number;
+    skippedCount: number;
+    failedCount: number;
+}
+
+export async function importPlaylistZip(zipPath: string): Promise<ImportPlaylistZipResult> {
+    return await invoke('import_playlist_zip', { zipPath });
+}
+
+export interface ExportPlaylistM3uResult {
+    track_count: number;
+}
+
+async function exportM3u(
+    defaultName: string,
+    title: string,
+    cmd: string,
+    cmdArgs: Record<string, unknown> = {},
+): Promise<ExportPlaylistM3uResult | null> {
+    if (isAndroid()) {
+        const uri = await saveFile({
+            platform: 'android',
+            defaultPath: defaultName,
+            mimeType: 'audio/x-mpegurl',
+        });
+        if (!uri) return null;
+
+        const tempPath = await invoke<string>('get_export_temp_path', { name: defaultName });
+        const result = await invoke<ExportPlaylistM3uResult>(cmd, { ...cmdArgs, destPath: tempPath });
+
+        const ok = await commitAndroidSave(tempPath, uri);
+        if (!ok) {
+            throw new Error('Failed to copy exported file to the selected location');
+        }
+        return result;
+    }
+
+    const destPath = await saveFile({
+        platform: 'desktop',
+        title,
+        defaultPath: defaultName,
+        filters: [{ name: 'M3U Playlist', extensions: ['m3u8', 'm3u'] }],
+    });
+    if (!destPath) return null;
+    return await invoke(cmd, { ...cmdArgs, destPath });
+}
+
+export async function exportPlaylistM3u(
+    playlistId: number,
+    playlistName = 'playlist',
+): Promise<ExportPlaylistM3uResult | null> {
+    return exportM3u(
+        `${playlistName}.m3u8`,
+        'Export playlist as M3U',
+        'export_playlist_m3u',
+        { playlistId },
+    );
+}
+
+export interface ImportPlaylistM3uResult {
+    playlistId: number;
+    trackCount: number;
+    addedCount: number;
+    matchedCount: number;
+    skippedCount: number;
+    failedCount: number;
+}
+
+export async function importPlaylistFolder(folderPath: string): Promise<
+    | { matched: true; playlistId: number; trackCount: number; addedCount: number; matchedCount: number; skippedCount: number; failedCount: number }
+    | { matched: false }
+> {
+    return await invoke('import_playlist_folder', { folderPath });
+}
+
+export async function importPlaylistM3u(m3uPath: string): Promise<ImportPlaylistM3uResult> {
+    return await invoke('import_playlist_m3u', { m3uPath });
+}
+
+export interface ExportPlaylistFolderResult {
+    destDir: string;
+    trackCount: number;
+    skippedCount: number;
+}
+
+/**
+ * exports a playlist as a plain folder (<picked dir>/<Playlist Name>/) containing
+ * the audio files plus a playlist.m3u8 that references them by bare filename —
+ * self-contained and portable. desktop-only (uses pickFolder + real fs paths,
+ * same as folder import).
+ */
+export async function exportPlaylistFolder(playlistId: number): Promise<ExportPlaylistFolderResult | null> {
+    const destDir = await pickFolder();
+    if (!destDir) return null;
+    return await invoke('export_playlist_folder', { playlistId, destDir });
 }
 
 
@@ -763,6 +878,25 @@ async function _pickFolderAndroid(): Promise<string | null> {
 
 export async function pickFolder(): Promise<string | null> {
     return isAndroid() ? _pickFolderAndroid() : _pickFolderDesktop();
+}
+
+/**
+ * single file picker restricted to the given extensions (e.g. ['zip'], ['m3u', 'm3u8']).
+ * returns the real filesystem path on desktop; on Android falls back to the same
+ * dialog plugin, which resolves to a content:// URI our commands don't accept —
+ * so this is desktop-only for now (mirrors the fact that zip/m3u import is a
+ * desktop-first feature, same as the underlying file-path-based Tauri commands).
+ */
+export async function pickFile(extensions: string[], title?: string): Promise<string | null> {
+    await ensureTauriLoaded();
+    const selected = await openFunc!({
+        directory: false,
+        multiple: false,
+        title,
+        filters: [{ name: extensions.join('/').toUpperCase(), extensions }],
+    });
+    if (!selected) return null;
+    return typeof selected === "string" ? selected : (selected as string[])[0] ?? null;
 }
 
 // save file dialog

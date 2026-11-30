@@ -4,7 +4,7 @@
   import { currentTrack, addToQueue } from "$lib/stores/player";
   import { contextMenu, toggleFullScreen } from "$lib/stores/ui";
   import { likedTrackIds } from "$lib/stores/liked";
-  import { playlists, loadLibrary } from "$lib/stores/library";
+  import { playlists, loadLibrary, adjustPlaylistTrackCount } from "$lib/stores/library";
   import { confirm } from "$lib/stores/dialogs";
   import { addToast } from "$lib/stores/toast";
   import { wsStore } from "$lib/stores/websocket";
@@ -43,6 +43,7 @@
       action: async () => {
         try {
           await addTrackToPlaylist(playlist.id, track.id);
+          adjustPlaylistTrackCount(playlist.id, 1);
           addToast(`Added to ${playlist.name}`, "success");
         } catch (error) {
           console.error("Failed to add track to playlist:", error);

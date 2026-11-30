@@ -9,7 +9,15 @@
         renamePlaylist,
         beginFolderImport,
         pickFolder,
+        pickFile,
+        importPlaylistZip,
+        importPlaylistM3u,
+        importPlaylistFolder,
+        exportPlaylistZip,
+        exportPlaylistM3u,
+        exportPlaylistFolder,
     } from "$lib/api/tauri";
+    import { addToast } from "$lib/stores/toast";
     import { playlistCovers } from "$lib/stores/playlistCovers";
     import { contextMenu } from "$lib/stores/ui";
     import { buildPlaylistContextMenu } from "$lib/menus/contextMenus";
@@ -152,9 +160,53 @@
                 onAddToQueue: () => handleAddToQueue(playlist.id),
                 onRename: () => startRename(playlist),
                 onDelete: () => handleDeletePlaylist(playlist.id, playlist.name),
+                onExportZip: () => handleExportZip(playlist),
+                onExportM3u: () => handleExportM3u(playlist),
+                onExportFolder: () => handleExportFolder(playlist),
                 t: $_,
             }),
         });
+    }
+
+    async function handleExportZip(playlist: Playlist) {
+        try {
+            addToast("Exporting…", "info");
+            const result = await exportPlaylistZip(playlist.id, playlist.name);
+            if (!result) return; // user cancelled
+            const exported = result.track_count - result.skipped_count;
+            const skippedMsg = result.skipped_count > 0
+                ? ` (${result.skipped_count} streaming-only track${result.skipped_count === 1 ? "" : "s"} skipped)`
+                : "";
+            addToast(`Exported ${exported} track${exported === 1 ? "" : "s"}${skippedMsg}`, "success");
+        } catch (err) {
+            addToast(`Export failed: ${err}`, "error");
+        }
+    }
+
+    async function handleExportM3u(playlist: Playlist) {
+        try {
+            addToast("Exporting…", "info");
+            const result = await exportPlaylistM3u(playlist.id, playlist.name);
+            if (!result) return; // user cancelled
+            addToast(`Exported ${result.track_count} track${result.track_count === 1 ? "" : "s"}`, "success");
+        } catch (err) {
+            addToast(`Export failed: ${err}`, "error");
+        }
+    }
+
+    async function handleExportFolder(playlist: Playlist) {
+        try {
+            addToast("Exporting…", "info");
+            const result = await exportPlaylistFolder(playlist.id);
+            if (!result) return; // user cancelled
+            const exported = result.trackCount - result.skippedCount;
+            const skippedMsg = result.skippedCount > 0
+                ? ` (${result.skippedCount} streaming-only track${result.skippedCount === 1 ? "" : "s"} skipped)`
+                : "";
+            addToast(`Exported ${exported} track${exported === 1 ? "" : "s"} to ${result.destDir}${skippedMsg}`, "success");
+        } catch (err) {
+            addToast(`Export failed: ${err}`, "error");
+        }
     }
 
     // Cover helpers
@@ -231,11 +283,56 @@
         }
     }
 
+    // Import menu (Folder / Zip / M3U)
+    let importMenuOpen = false;
+    let importMenuTriggerEl: HTMLButtonElement;
+    let isImporting = false;
+
+    function toggleImportMenu() {
+        importMenuOpen = !importMenuOpen;
+    }
+
+    function closeImportMenu() {
+        if (!importMenuOpen) return;
+        importMenuOpen = false;
+        importMenuTriggerEl?.focus();
+    }
+
+    function handleImportMenuKeydown(e: KeyboardEvent) {
+        if (!importMenuOpen) return;
+        if (e.key === "Escape") {
+            closeImportMenu();
+        }
+    }
+
     async function handleImportFolder() {
+        closeImportMenu();
+        if (isImporting) return;
         try {
             const path = await pickFolder();
             if (!path) return;
 
+            // if this folder was produced by our own "Export as Folder" (i.e. it has
+            // a bundled playlist.m3u8 sitting directly inside it), import it via the
+            // same fast, ordered/tagged path as a direct M3U import instead of the
+            // generic recursive folder scan below.
+            isImporting = true;
+            const folderResult = await importPlaylistFolder(path);
+            isImporting = false;
+
+            if (folderResult.matched) {
+                await loadPlaylists();
+                const parts: string[] = [];
+                if (folderResult.addedCount) parts.push(`${folderResult.addedCount} added`);
+                if (folderResult.matchedCount) parts.push(`${folderResult.matchedCount} already in library`);
+                if (folderResult.skippedCount) parts.push(`${folderResult.skippedCount} not found`);
+                if (folderResult.failedCount) parts.push(`${folderResult.failedCount} failed`);
+                const detail = parts.length ? ` (${parts.join(", ")})` : "";
+                addToast(`Imported ${folderResult.trackCount} track${folderResult.trackCount === 1 ? "" : "s"}${detail}`, "success");
+                return;
+            }
+
+            // no bundled m3u — fall back to the generic recursive folder scan
             // 1. Register listeners before the backend can fire events
             await progressiveScan.prepareImport();
 
@@ -269,7 +366,62 @@
         } catch (err) {
             console.error('Failed to import folder as playlist:', err);
         } finally {
+            isImporting = false;
             progressiveScan.reset();
+        }
+    }
+
+    async function handleImportZip() {
+        closeImportMenu();
+        if (isImporting) return;
+        try {
+            const path = await pickFile(["zip"], "Select a playlist ZIP");
+            if (!path) return;
+
+            isImporting = true;
+            const result = await importPlaylistZip(path);
+            await loadPlaylists();
+
+            const parts: string[] = [];
+            if (result.addedCount) parts.push(`${result.addedCount} added`);
+            if (result.matchedCount) parts.push(`${result.matchedCount} already in library`);
+            if (result.skippedCount) parts.push(`${result.skippedCount} streaming-only skipped`);
+            if (result.failedCount) parts.push(`${result.failedCount} failed`);
+            const detail = parts.length ? ` (${parts.join(", ")})` : "";
+
+            addToast(`Imported ${result.trackCount} track${result.trackCount === 1 ? "" : "s"}${detail}`, "success");
+        } catch (err) {
+            console.error("Failed to import playlist zip:", err);
+            addToast(`Import failed: ${err}`, "error");
+        } finally {
+            isImporting = false;
+        }
+    }
+
+    async function handleImportM3u() {
+        closeImportMenu();
+        if (isImporting) return;
+        try {
+            const path = await pickFile(["m3u", "m3u8"], "Select an M3U playlist");
+            if (!path) return;
+
+            isImporting = true;
+            const result = await importPlaylistM3u(path);
+            await loadPlaylists();
+
+            const parts: string[] = [];
+            if (result.addedCount) parts.push(`${result.addedCount} added`);
+            if (result.matchedCount) parts.push(`${result.matchedCount} already in library`);
+            if (result.skippedCount) parts.push(`${result.skippedCount} not found`);
+            if (result.failedCount) parts.push(`${result.failedCount} failed`);
+            const detail = parts.length ? ` (${parts.join(", ")})` : "";
+
+            addToast(`Imported ${result.trackCount} track${result.trackCount === 1 ? "" : "s"}${detail}`, "success");
+        } catch (err) {
+            console.error("Failed to import playlist m3u:", err);
+            addToast(`Import failed: ${err}`, "error");
+        } finally {
+            isImporting = false;
         }
     }
 
@@ -293,15 +445,48 @@
     <header class="view-header">
         <h1>Playlists</h1>
         <div class="header-actions">
-            <button
-                class="btn-secondary"
-                on:click={handleImportFolder}
-            >
-                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
-                    <path d="M10 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/>
-                </svg>
-                Import Folder
-            </button>
+            <div class="menu-wrapper" role="presentation" on:keydown={handleImportMenuKeydown}>
+                <button
+                    class="btn-secondary"
+                    on:click={toggleImportMenu}
+                    bind:this={importMenuTriggerEl}
+                    aria-haspopup="menu"
+                    aria-expanded={importMenuOpen}
+                    disabled={isImporting}
+                >
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
+                        <path d="M10 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/>
+                    </svg>
+                    {isImporting ? "Importing…" : "Import"}
+                    <svg class="chevron" viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true">
+                        <path d="M7 10l5 5 5-5z"/>
+                    </svg>
+                </button>
+
+                {#if importMenuOpen}
+                    <div class="menu-backdrop" role="presentation" on:click={closeImportMenu}></div>
+                    <div class="dropdown-menu" role="menu">
+                        <button class="dropdown-item" role="menuitem" on:click={handleImportFolder}>
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true">
+                                <path d="M10 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/>
+                            </svg>
+                            Folder
+                        </button>
+                        <button class="dropdown-item" role="menuitem" on:click={handleImportZip}>
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true">
+                                <path d="M20 6h-2.18c.07-.44.18-.88.18-1a3 3 0 0 0-6 0c0 .12.11.56.18 1H10V4c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-8-1c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm8 15H4V8h16v12z"/>
+                            </svg>
+                            ZIP
+                        </button>
+                        <button class="dropdown-item" role="menuitem" on:click={handleImportM3u}>
+                            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true">
+                                <path d="M15 6H3v2h12V6zm0 4H3v2h12v-2zM3 16h8v-2H3v2zM17 6v8.18c-.31-.11-.65-.18-1-.18-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3V8h3V6h-5z"/>
+                            </svg>
+                            M3U
+                        </button>
+                    </div>
+                {/if}
+            </div>
             <button
             class="btn-secondary"
             on:click={() => (showCreateForm = !showCreateForm)}
@@ -446,6 +631,56 @@
         display: flex;
         align-items: center;
         gap: var(--spacing-sm);
+    }
+
+    .menu-wrapper {
+        position: relative;
+    }
+
+    .chevron {
+        margin-left: -4px;
+        opacity: 0.7;
+    }
+
+    .menu-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 20;
+    }
+
+    .dropdown-menu {
+        position: absolute;
+        top: calc(100% + 6px);
+        left: 0;
+        z-index: 30;
+        min-width: 160px;
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-color);
+        border-radius: var(--radius-md);
+        box-shadow: var(--shadow-lg);
+        padding: var(--spacing-xs) 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .dropdown-item {
+        display: flex;
+        align-items: center;
+        gap: var(--spacing-sm);
+        padding: var(--spacing-sm) var(--spacing-md);
+        font-size: 0.9rem;
+        color: var(--text-secondary);
+        background: none;
+        border: none;
+        text-align: left;
+        cursor: pointer;
+        transition: background-color var(--transition-fast), color var(--transition-fast);
+        width: 100%;
+    }
+
+    .dropdown-item:hover {
+        background-color: var(--bg-elevated);
+        color: var(--text-primary);
     }
 
     .create-form {

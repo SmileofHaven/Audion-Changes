@@ -13,6 +13,7 @@
         artists,
         addTrackToLibrary,
         pushPendingTrack,
+        adjustPlaylistTrackCount,
     } from "$lib/stores/library";
     import { isScanning } from "$lib/stores/progressiveScan";
     import {
@@ -145,6 +146,7 @@
         if (view.type !== "playlist-detail" || !view.id) return;
         try {
             await addTrackToPlaylist(view.id, track.id);
+            adjustPlaylistTrackCount(view.id, 1);
             pushPendingTrack(view.id, track);
         } catch (e) {
             console.warn("[DND] addTrackToPlaylist failed", e);

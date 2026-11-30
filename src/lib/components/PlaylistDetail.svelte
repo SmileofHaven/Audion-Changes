@@ -6,6 +6,8 @@
         deletePlaylist,
         renamePlaylist,
         exportPlaylistZip,
+        exportPlaylistM3u,
+        exportPlaylistFolder,
         formatDuration,
     } from "$lib/api/tauri";
     import { confirm } from "$lib/stores/dialogs";
@@ -289,6 +291,8 @@
                 onRename: startEditing,
                 onDelete: handleDelete,
                 onExportZip: handleExportZip,
+                onExportM3u: handleExportM3u,
+                onExportFolder: handleExportFolder,
                 coverInput,
                 t: $_,
             }),
@@ -304,14 +308,17 @@
 
     let menuOpen = false;
     let menuTriggerEl: HTMLButtonElement;
+    let exportSubOpen = false;
 
     function toggleMenu() {
         menuOpen = !menuOpen;
+        exportSubOpen = false;
     }
 
     function closeMenu() {
         if (!menuOpen) return;
         menuOpen = false;
+        exportSubOpen = false;
         // return focus to the trigger so keyboard users don't lose their place
         menuTriggerEl?.focus();
     }
@@ -340,6 +347,42 @@
                 ? ` (${skipped_count} streaming-only track${skipped_count === 1 ? "" : "s"} skipped)`
                 : "";
             addToast(`Exported ${exported} track${exported === 1 ? "" : "s"}${skippedMsg}`, "success");
+        } catch (e) {
+            addToast(`Export failed: ${e}`, "error");
+        }
+    }
+
+    async function handleExportM3u() {
+        closeMenu();
+        if (!playlist) return;
+
+        try {
+            addToast("Exporting…", "info");
+
+            const result = await exportPlaylistM3u(playlistId, playlist.name);
+            if (!result) return; // user cancelled
+
+            addToast(`Exported ${result.track_count} track${result.track_count === 1 ? "" : "s"}`, "success");
+        } catch (e) {
+            addToast(`Export failed: ${e}`, "error");
+        }
+    }
+
+    async function handleExportFolder() {
+        closeMenu();
+        if (!playlist) return;
+
+        try {
+            addToast("Exporting…", "info");
+
+            const result = await exportPlaylistFolder(playlistId);
+            if (!result) return; // user cancelled
+
+            const exported = result.trackCount - result.skippedCount;
+            const skippedMsg = result.skippedCount > 0
+                ? ` (${result.skippedCount} streaming-only track${result.skippedCount === 1 ? "" : "s"} skipped)`
+                : "";
+            addToast(`Exported ${exported} track${exported === 1 ? "" : "s"} to ${result.destDir}${skippedMsg}`, "success");
         } catch (e) {
             addToast(`Export failed: ${e}`, "error");
         }
@@ -385,12 +428,36 @@
                                 </svg>
                                 {$_('contextMenu.rename')}
                             </button>
-                            <button class="dropdown-item" role="menuitem" on:click={handleExportZip}>
+                            <div
+                                class="dropdown-item has-submenu"
+                                role="menuitem"
+                                tabindex="0"
+                                on:mouseenter={() => exportSubOpen = true}
+                                on:mouseleave={() => exportSubOpen = false}
+                                on:click={() => exportSubOpen = !exportSubOpen}
+                                on:keydown={(e) => { if (e.key === 'Enter' || e.key === ' ') exportSubOpen = !exportSubOpen; }}
+                            >
                                 <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
                                     <path d="M20 6h-2.18c.07-.44.18-.88.18-1a3 3 0 0 0-6 0c0 .12.11.56.18 1H10V4c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-8-1c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm8 15H4V8h16v12z"/>
                                 </svg>
-                                {$_('contextMenu.exportToZip')}
-                            </button>
+                                <span class="dropdown-item-label">{$_('contextMenu.export')}</span>
+                                <svg class="submenu-chevron" viewBox="0 0 24 24" fill="currentColor" width="14" height="14" aria-hidden="true">
+                                    <path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/>
+                                </svg>
+                                {#if exportSubOpen}
+                                    <div class="submenu" role="menu">
+                                        <button class="dropdown-item" role="menuitem" on:click|stopPropagation={handleExportZip}>
+                                            {$_('contextMenu.exportToZip')}
+                                        </button>
+                                        <button class="dropdown-item" role="menuitem" on:click|stopPropagation={handleExportM3u}>
+                                            {$_('contextMenu.exportToM3u')}
+                                        </button>
+                                        <button class="dropdown-item" role="menuitem" on:click|stopPropagation={handleExportFolder}>
+                                            {$_('contextMenu.exportAsFolder')}
+                                        </button>
+                                    </div>
+                                {/if}
+                            </div>
                             <div class="dropdown-separator"></div>
                             <button class="dropdown-item danger" role="menuitem" on:click={() => { closeMenu(); handleDelete(); }}>
                                 <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
@@ -771,6 +838,35 @@
     .dropdown-item.danger:hover {
         background-color: rgba(241, 94, 108, 0.1);
         color: var(--error-color, #f15e6c);
+    }
+
+    .dropdown-item.has-submenu {
+        position: relative;
+        cursor: pointer;
+    }
+
+    .dropdown-item-label {
+        flex: 1;
+    }
+
+    .submenu-chevron {
+        opacity: 0.6;
+        flex-shrink: 0;
+    }
+
+    .submenu {
+        position: absolute;
+        top: -6px;
+        right: calc(100% + 4px);
+        min-width: 160px;
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-color);
+        border-radius: var(--radius-md);
+        box-shadow: var(--shadow-lg);
+        padding: var(--spacing-xs) 0;
+        display: flex;
+        flex-direction: column;
+        z-index: 31;
     }
 
     .dropdown-separator {

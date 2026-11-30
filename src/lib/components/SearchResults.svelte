@@ -21,17 +21,28 @@
         getTrackCoverSrc,
         getAlbumCoverSrc,
         formatDuration,
+        getPlaylistTracks,
+        deletePlaylist,
+        exportPlaylistZip,
+        exportPlaylistM3u,
+        exportPlaylistFolder,
+        type Playlist,
     } from "$lib/api/tauri";
     import {
         albums,
         getAlbumCoverFromTracks,
+        loadPlaylists,
     } from "$lib/stores/library";
     import { contextMenu } from "$lib/stores/ui";
     import { playlistCovers } from "$lib/stores/playlistCovers";
+    import { addToast } from "$lib/stores/toast";
+    import { confirm } from "$lib/stores/dialogs";
+    import { addToQueue } from "$lib/stores/player";
     import {
         buildTrackContextMenu,
         buildAlbumContextMenu,
         buildArtistContextMenu,
+        buildPlaylistContextMenu,
         isTrackUnavailable,
     } from "$lib/menus/contextMenus";
     import { _ } from "svelte-i18n";
@@ -205,6 +216,100 @@
             items: buildArtistContextMenu({
                 artist,
                 showPlay: false,
+                t: $_,
+            }),
+        });
+    }
+
+    async function handlePlayPlaylist(playlistId: number) {
+        try {
+            const tracks = await getPlaylistTracks(playlistId);
+            if (tracks.length > 0) playTracks(tracks, 0);
+        } catch (err) {
+            console.error('[SearchResults] Failed to play playlist:', err);
+        }
+    }
+
+    async function handleAddPlaylistToQueue(playlistId: number) {
+        try {
+            const tracks = await getPlaylistTracks(playlistId);
+            if (tracks.length > 0) addToQueue(tracks);
+        } catch (err) {
+            console.error('[SearchResults] Failed to queue playlist:', err);
+        }
+    }
+
+    async function handleDeletePlaylist(playlistId: number, name: string) {
+        const ok = await confirm(`Delete "${name}"? This cannot be undone.`, {
+            title: 'Delete Playlist',
+            confirmLabel: 'Delete',
+            danger: true,
+        });
+        if (!ok) return;
+        try {
+            await deletePlaylist(playlistId);
+            await loadPlaylists();
+        } catch (err) {
+            console.error('[SearchResults] Failed to delete playlist:', err);
+        }
+    }
+
+    async function handleExportPlaylistZip(playlist: Playlist) {
+        try {
+            addToast("Exporting…", "info");
+            const result = await exportPlaylistZip(playlist.id, playlist.name);
+            if (!result) return; // user cancelled
+            const exported = result.track_count - result.skipped_count;
+            const skippedMsg = result.skipped_count > 0
+                ? ` (${result.skipped_count} streaming-only track${result.skipped_count === 1 ? "" : "s"} skipped)`
+                : "";
+            addToast(`Exported ${exported} track${exported === 1 ? "" : "s"}${skippedMsg}`, "success");
+        } catch (err) {
+            addToast(`Export failed: ${err}`, "error");
+        }
+    }
+
+    async function handleExportPlaylistM3u(playlist: Playlist) {
+        try {
+            addToast("Exporting…", "info");
+            const result = await exportPlaylistM3u(playlist.id, playlist.name);
+            if (!result) return; // user cancelled
+            addToast(`Exported ${result.track_count} track${result.track_count === 1 ? "" : "s"}`, "success");
+        } catch (err) {
+            addToast(`Export failed: ${err}`, "error");
+        }
+    }
+
+    async function handleExportPlaylistFolder(playlist: Playlist) {
+        try {
+            addToast("Exporting…", "info");
+            const result = await exportPlaylistFolder(playlist.id);
+            if (!result) return; // user cancelled
+            const exported = result.trackCount - result.skippedCount;
+            const skippedMsg = result.skippedCount > 0
+                ? ` (${result.skippedCount} streaming-only track${result.skippedCount === 1 ? "" : "s"} skipped)`
+                : "";
+            addToast(`Exported ${exported} track${exported === 1 ? "" : "s"} to ${result.destDir}${skippedMsg}`, "success");
+        } catch (err) {
+            addToast(`Export failed: ${err}`, "error");
+        }
+    }
+
+    function handlePlaylistContextMenu(e: MouseEvent, playlist: Playlist) {
+        e.preventDefault();
+        contextMenu.set({
+            visible: true,
+            x: e.clientX,
+            y: e.clientY,
+            items: buildPlaylistContextMenu({
+                playlist,
+                variant: "search",
+                onPlay: () => handlePlayPlaylist(playlist.id),
+                onAddToQueue: () => handleAddPlaylistToQueue(playlist.id),
+                onDelete: () => handleDeletePlaylist(playlist.id, playlist.name),
+                onExportZip: () => handleExportPlaylistZip(playlist),
+                onExportM3u: () => handleExportPlaylistM3u(playlist),
+                onExportFolder: () => handleExportPlaylistFolder(playlist),
                 t: $_,
             }),
         });
@@ -447,6 +552,7 @@
                                 <button
                                     class="playlist-card"
                                     on:click={() => handlePlaylistClick(playlist.id, playlist.name)}
+                                    on:contextmenu={(e) => handlePlaylistContextMenu(e, playlist)}
                                 >
                                     <div class="playlist-cover">
                                         <img

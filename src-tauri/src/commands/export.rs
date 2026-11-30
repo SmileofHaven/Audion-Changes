@@ -2,17 +2,20 @@
 //
 // 2 step to avoid holding the DB mutex during file I/O:
 //   1 : short lock: load all playlist/track metadata into Vec
-//   2 : no lock:    open each file and stream it into the zip
+//   2 : no lock:    a background reader thread prefetches each track's bytes
+//                    one file ahead while this thread writes the previous
+//                    file into the zip (see pipeline.rs)
 //
-// peak memory: one BufReader buffer (8 KB) per track)
-// zip is written entry-by-entry directly to the destination file
+// peak memory: ~2 tracks' worth of bytes in flight at once (current write +
+// next prefetch), traded for hiding disk-read latency behind the zip write
 
 use rusqlite::{params, Connection};
 use serde::Serialize;
-use std::io::{BufReader, Write};
+use std::io::Write;
 use std::path::{Path, PathBuf};
 use zip::{write::SimpleFileOptions, CompressionMethod, ZipWriter};
 use tauri::Manager;
+use super::pipeline::prefetch_reader;
 
 // serialisable types (written into playlist.json) =================================
 #[derive(Serialize)]
@@ -203,6 +206,18 @@ fn write_zip(
 
         zip.add_directory("files/", options).map_err(|e| e.to_string())?;
 
+        // one background thread reads each track's bytes one file ahead of us
+        // while we write the previous file into the zip — see pipeline.rs for
+        // why this is a single reader, not a pool of them.
+        let read_paths: Vec<PathBuf> = entries
+            .iter()
+            .filter_map(|e| match (&e.local_path, &e.export.zip_path) {
+                (Some(p), Some(_)) => Some(p.clone()),
+                _ => None,
+            })
+            .collect();
+        let prefetch_rx = prefetch_reader(read_paths);
+
         for entry in &entries {
             let (file_path, zip_name) = match (&entry.local_path, &entry.export.zip_path) {
                 (Some(p), Some(n)) => (p, n),
@@ -211,13 +226,15 @@ fn write_zip(
 
             zip.start_file(zip_name, options).map_err(|e| e.to_string())?;
 
-            let f = std::fs::File::open(file_path)
-                .map_err(|e| format!("Cannot open {}: {e}", file_path.display()))?;
+            let prefetched = prefetch_rx
+                .recv()
+                .map_err(|_| "Reader thread ended unexpectedly".to_string())?;
+            debug_assert_eq!(&prefetched.path, file_path, "prefetch reader got out of sync");
+            let data = prefetched
+                .data
+                .map_err(|e| format!("IO error reading {}: {e}", file_path.display()))?;
 
-            // BufReader pulls 8 KB at a time; io::copy feeds it into
-            // the ZipWriter => BufWriter => file
-            let mut reader = BufReader::new(f);
-            std::io::copy(&mut reader, &mut zip)
+            zip.write_all(&data)
                 .map_err(|e| format!("IO error writing {}: {e}", file_path.display()))?;
         }
 

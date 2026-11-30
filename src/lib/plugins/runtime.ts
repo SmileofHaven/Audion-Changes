@@ -20,7 +20,7 @@ import {
   reorderQueue,
   clearUpcoming
 } from '$lib/stores/player';
-import { tracks, playlists, loadLibrary, refreshAll } from '$lib/stores/library';
+import { tracks, playlists, loadLibrary, refreshAll, adjustPlaylistTrackCount } from '$lib/stores/library';
 import { PluginStorage } from './plugin-storage';
 import { RateLimiter, RATE_LIMITS } from './rate-limiter';
 import type { EventListener } from './event-emitter';
@@ -746,7 +746,10 @@ export class PluginRuntime {
       case 'library.addTrackToPlaylist':
         // args: [playlistId, trackId]
         if (typeof args[0] !== 'number' || typeof args[1] !== 'number') return false;
-        return invoke('add_track_to_playlist', { playlistId: args[0], trackId: args[1] });
+        return invoke('add_track_to_playlist', { playlistId: args[0], trackId: args[1] }).then((result) => {
+          adjustPlaylistTrackCount(args[0], 1);
+          return result;
+        });
 
       case 'library.updatePlaylistCover':
         // args: [playlistId, coverUrl]

@@ -4,7 +4,7 @@
     import { tracks as allTracks } from "$lib/stores/library";
     import { multiSelect } from "$lib/stores/multiselect";
     import { goToPlaylistDetail } from "$lib/stores/view";
-    import { loadPlaylists, playlists } from "$lib/stores/library";
+    import { loadPlaylists, playlists, adjustPlaylistTrackCount } from "$lib/stores/library";
     import { addTracksToPlaylist } from "$lib/services/playlistHelpers";
     import { addToast } from "$lib/stores/toast";
     import { isMobile } from "$lib/stores/mobile";
@@ -64,6 +64,7 @@
             const result = await addTracksToPlaylist(playlistId, trackIds);
 
             if (result.success > 0) {
+                adjustPlaylistTrackCount(playlistId, result.success);
                 addToast(
                     `Added ${result.success} track${result.success !== 1 ? "s" : ""} to playlist`,
                     "success"

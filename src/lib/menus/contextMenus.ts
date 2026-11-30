@@ -213,6 +213,34 @@ function buildChangeCoverItem(
     };
 }
 
+/**
+ * shared "Export" item with a Zip / M3U / Folder submenu, mirroring how
+ * Change Artwork / Change Cover collapse their sub-choices. any handler that
+ * isn't provided is simply omitted from the submenu. returns null when none
+ * of the three are provided, so callers can conditionally splice it in.
+ */
+function buildExportSubmenu(
+    t: Tfn,
+    isEmpty: boolean,
+    onExportZip?: () => void,
+    onExportM3u?: () => void,
+    onExportFolder?: () => void,
+): ContextMenuItem | null {
+    if (!onExportZip && !onExportM3u && !onExportFolder) return null;
+
+    const submenu: ContextMenuItem[] = [
+        ...(onExportZip ? [{ label: t('contextMenu.exportToZip'), action: onExportZip }] : []),
+        ...(onExportM3u ? [{ label: t('contextMenu.exportToM3u'), action: onExportM3u }] : []),
+        ...(onExportFolder ? [{ label: t('contextMenu.exportAsFolder'), action: onExportFolder }] : []),
+    ];
+
+    return {
+        label: t('contextMenu.export'),
+        disabled: isEmpty,
+        submenu,
+    };
+}
+
 function buildAddToPlaylistItem(
     t: Tfn,
     onSelect: (playlistId: number) => void,
@@ -354,6 +382,10 @@ export interface LikedSongsMenuOptions {
     onAfterUnlikeAll?: () => void;
     /** called to export all liked songs as a ZIP archive */
     onExportZip?: () => void;
+    /** called to export all liked songs as an M3U playlist */
+    onExportM3u?: () => void;
+    /** called to export all liked songs as a self-contained folder (audio + m3u8) */
+    onExportFolder?: () => void;
     t: Tfn;
 }
 export interface PlaylistMenuOptions {
@@ -372,8 +404,10 @@ export interface PlaylistMenuOptions {
      * grid    => grid card menu (PlaylistView)
      * sidebar => compact sidebar entry (Sidebar). rename falls back to
      *             inline prompt when onRename is not provided
+     * search  => playlist result card (SearchResults). rename falls back
+     *             to inline prompt, same as sidebar
      */
-    variant?: 'detail' | 'grid' | 'sidebar';
+    variant?: 'detail' | 'grid' | 'sidebar' | 'search';
     onPlay?: () => void;
     onAddToQueue?: () => void;
     /**
@@ -384,6 +418,10 @@ export interface PlaylistMenuOptions {
     onDelete?: () => void;
     /** called to export the playlist as a ZIP archive (detail variant only) */
     onExportZip?: () => void;
+    /** called to export the playlist as an M3U playlist file (detail variant only) */
+    onExportM3u?: () => void;
+    /** called to export the playlist as a self-contained folder — audio files + m3u8 (detail variant only) */
+    onExportFolder?: () => void;
     /** pass a bound <input> element from the template (PlaylistDetail only) */
     coverInput?: HTMLInputElement | null;
     t: Tfn;
@@ -733,6 +771,8 @@ export function buildPlaylistContextMenu(opts: PlaylistMenuOptions): ContextMenu
         onRename,
         onDelete,
         onExportZip,
+        onExportM3u,
+        onExportFolder,
         coverInput = null,
         t,
     } = opts;
@@ -765,18 +805,13 @@ export function buildPlaylistContextMenu(opts: PlaylistMenuOptions): ContextMenu
             },
         };
 
+    const exportItem = buildExportSubmenu(t, isEmpty, onExportZip, onExportM3u, onExportFolder);
+
     return [
         { label: t('contextMenu.play'), action: onPlay, disabled: isEmpty },
         { label: t('contextMenu.addToQueue'), action: onAddToQueue, disabled: isEmpty },
         SEP,
-        ...(onExportZip ? [
-            {
-                label: t('contextMenu.exportToZip'),
-                disabled: isEmpty,
-                action: onExportZip,
-            },
-            SEP,
-        ] : []),
+        ...(exportItem ? [exportItem, SEP] : []),
         buildPinItem(t, 'playlist', playlist.id),
         SEP,
         renameItem,
@@ -792,19 +827,15 @@ export function buildPlaylistContextMenu(opts: PlaylistMenuOptions): ContextMenu
 
 // liked songs
 export function buildLikedSongsContextMenu(opts: LikedSongsMenuOptions): ContextMenuItem[] {
-    const { tracks, onPlay, onAddToQueue, t } = opts;
+    const { tracks, onPlay, onAddToQueue, onExportZip, onExportM3u, onExportFolder, t } = opts;
     const isEmpty = tracks.length === 0;
+    const exportItem = buildExportSubmenu(t, isEmpty, onExportZip, onExportM3u, onExportFolder);
 
     return [
         { label: t('contextMenu.play'), action: onPlay, disabled: isEmpty },
         { label: t('contextMenu.addToQueue'), action: onAddToQueue, disabled: isEmpty },
         SEP,
-        {
-            label: t('contextMenu.exportToZip'),
-            disabled: isEmpty,
-            action: () => opts.onExportZip?.(),
-        },
-        SEP,
+        ...(exportItem ? [exportItem, SEP] : []),
         {
             label: t('contextMenu.unlikeAll'),
             danger: true,
